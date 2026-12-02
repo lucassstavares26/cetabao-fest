@@ -93,7 +93,7 @@ fbq('track', 'PageView');
 
   /* ---------- topo: after movie ---------- */
   .hero { position: relative; background: #000; }
-  .hero-midia { position: relative; overflow: hidden; aspect-ratio: 9 / 16; max-height: calc(100svh - var(--faixa-h)); margin-inline: auto; background: #000; }
+  .hero-midia { position: relative; overflow: hidden; width: 100%; aspect-ratio: 9 / 16; background: #000; } /* largura inteira sempre (02/12: o limite de altura fazia borda preta dos lados no celular) */
   .hero-midia video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
   .som {
     position: absolute; z-index: 3; right: 12px; bottom: 14px; display: inline-flex; align-items: center; gap: 7px;
