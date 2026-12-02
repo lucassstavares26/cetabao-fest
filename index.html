@@ -3,20 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
-<title>Ingressos · Cê Tá Bão Fest · 28/11 · Passos-MG</title>
-<meta name="description" content="Site oficial de ingressos do Cê Tá Bão Fest — sábado, 28/11, em Passos-MG. Setor VIP e Open Bar, sem taxa no Pix ou no cartão à vista — ou em até 4x no cartão.">
+<title>Cê Tá Bão Fest · Site oficial</title>
+<meta name="description" content="Cê Tá Bão Fest: 10 horas de festa, Palco 360° e grandes atrações. Passos-MG tremeu em 28/11/2026, e vem aí novas cidades.">
 <link rel="canonical" href="https://www.cetabaofest.com.br/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.cetabaofest.com.br/">
-<meta property="og:title" content="Ingressos · Cê Tá Bão Fest · Passos-MG">
-<meta property="og:description" content="Sábado, 28/11. Setor VIP e Open Bar — sem taxa no Pix ou no cartão à vista.">
+<meta property="og:title" content="Cê Tá Bão Fest · Site oficial">
+<meta property="og:description" content="Passos-MG tremeu! Vem aí o Cê Tá Bão Fest em novas cidades.">
 <meta property="og:image" content="https://www.cetabaofest.com.br/img/compartilhar.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="800">
 <meta property="og:image:height" content="1052">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Ingressos · Cê Tá Bão Fest · Passos-MG">
-<meta name="twitter:description" content="Sábado, 28/11. Setor VIP e Open Bar — sem taxa no Pix ou no cartão à vista.">
+<meta name="twitter:title" content="Cê Tá Bão Fest · Site oficial">
+<meta name="twitter:description" content="Passos-MG tremeu! Vem aí o Cê Tá Bão Fest em novas cidades.">
 <meta name="twitter:image" content="https://www.cetabaofest.com.br/img/compartilhar.jpg">
 <meta name="theme-color" content="#003c86">
 <meta name="format-detection" content="telephone=no">
@@ -24,13 +24,10 @@
 <link rel="apple-touch-icon" href="/img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preconnect" href="https://cetabao-painel.vercel.app">
 <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/estilo.css">
 <script src="/sem-zoom.js"></script>
-<!-- Pixel do Meta: PageView aqui; AddToCart no "Comprar ingressos"; InitiateCheckout
-     ao abrir o checkout; AddPaymentInfo quando o Pix/cartão é gerado; Purchase na
-     página do pedido, quando aprova. -->
+<!-- Pixel do Meta: só PageView (02/12: o site virou página informativa, sem venda). -->
 <script>
 !function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -116,22 +113,6 @@ fbq('track', 'PageView');
   .placa-festa b { font: 400 clamp(21px, 6.6vw, 28px)/1 var(--placa); white-space: nowrap; }
   .placa-festa span { font: 800 14px/1 var(--estreita); letter-spacing: .14em; text-transform: uppercase; color: var(--engradado-escuro); }
   .placa-festa i { width: 3px; align-self: stretch; border-radius: 2px; background: var(--engradado); opacity: .35; }
-
-  /* ---------- faixa da URB (Lucas, 25/11): só no link do cupom (?cupom=URB / URBSUPORTE), em cima da compra ---------- */
-  .faixa-urb {
-    display: grid; grid-template-columns: auto 1fr; align-items: center; gap: clamp(10px, 3.4vw, 16px);
-    margin: 0 0 34px; padding: 16px clamp(12px, 4vw, 18px); border-radius: 16px;
-    background: radial-gradient(120% 140% at 0% 0%, #1d1d1d, #050505 70%); color: #fff;
-    border: 2px solid var(--sol); box-shadow: 0 6px 0 var(--sol-sombra), 0 16px 30px rgba(0, 0, 0, .4);
-  }
-  .faixa-urb[hidden] { display: none; }
-  .faixa-urb img { display: block; width: auto; height: clamp(42px, 14vw, 62px); }
-  .faixa-urb > div { min-width: 0; container-type: inline-size; }
-  /* "Patrocinadora oficial do evento" sempre numa linha (Lucas, 25/11): a letra acompanha a largura do texto (cqw), até 13px */
-  .faixa-urb small { display: block; font: 800 min(13px, 6.1cqw)/1 var(--estreita); letter-spacing: .14em; text-transform: uppercase; white-space: nowrap; color: var(--sol); }
-  .faixa-urb p { margin-top: 7px; font: 400 clamp(15px, 4.4vw, 19px)/1.25 var(--placa); text-transform: uppercase; }
-  .faixa-urb mark { padding: 0 5px; border-radius: 4px; background: var(--sol); color: #050505; white-space: nowrap; }
-
   /* ---------- mapa ---------- */
   .mapa { padding: 34px var(--lado) 36px; background: #000; }
   .mapa .rotulo { color: var(--sol-claro); }
@@ -141,224 +122,6 @@ fbq('track', 'PageView');
   .legenda { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 14px; margin-top: 16px; font: 700 14px/1.2 var(--estreita); letter-spacing: .06em; text-transform: uppercase; }
   .legenda span { display: inline-flex; align-items: center; gap: 7px; }
   .legenda i { width: 14px; height: 14px; border-radius: 4px; }
-
-  /* ---------- compra ---------- */
-  .compra {
-    padding: 44px var(--lado) 48px;
-    background: repeating-linear-gradient(90deg, rgba(0, 0, 0, .08) 0 3px, transparent 3px 48px), linear-gradient(180deg, var(--engradado), #9c0e0e);
-  }
-  .cartao h2 { font-size: clamp(23px, 6.6vw, 27px); color: var(--ceu); }
-  /* "Escolha seu ingresso" sempre numa linha (pedido do Lucas, 15/10): a letra encolhe com a tela */
-  #t-compra { white-space: nowrap; font-size: min(27px, calc((100vw - 76px) / 13.4)); }
-  @media (min-width: 480px) { #t-compra { font-size: 27px; } }
-  .cartao .sub { margin-top: 6px; font-size: 15.5px; color: var(--tinta-suave); }
-
-  /* minmax(0, 1fr): conteúdo que não quebra linha nunca alarga a coluna (23/10: a promo empurrava todos os cartões pra fora do branco) */
-  .setores { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; margin-top: 22px; text-align: left; }
-  .setor { position: relative; border: 3px solid transparent; border-radius: 18px; transition: transform .15s, opacity .2s, border-color .2s; }
-  .setor-pista { background: linear-gradient(140deg, #ffe55c, var(--sol) 50%, #f0a800); color: #3b2300; box-shadow: 0 5px 0 var(--sol-sombra); }
-  .setor-open { background: linear-gradient(140deg, #3d8bff, var(--open) 55%, var(--open-escuro)); color: #fff; box-shadow: 0 5px 0 #062466; }
-  .setor-camarote { background: linear-gradient(140deg, #f2434a, var(--brasa) 55%, var(--engradado)); color: #fff; box-shadow: 0 5px 0 var(--engradado-escuro); }
-  .setor-topo {
-    display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 6px 12px;
-    width: 100%; padding: 16px 16px 15px; border: 0; background: none;
-    text-align: left; font: inherit; color: inherit;
-  }
-  .setor small { grid-column: 1 / -1; display: flex; align-items: center; gap: 8px; font: 800 11px/1 var(--estreita); letter-spacing: .18em; text-transform: uppercase; }
-  .setor small .rot { opacity: .75; }
-  .lote-tag { display: inline-block; padding: 4px 8px 3px; border-radius: 6px; background: var(--engradado); color: #fff; font: 800 11px/1 var(--estreita); letter-spacing: .1em; box-shadow: 0 2px 0 var(--engradado-escuro); }
-  .setor-topo strong { font: 400 clamp(21px, 6.3vw, 25px)/1 var(--placa); white-space: nowrap; }
-  .setor .preco {
-    padding: 7px 9px 5px; border-radius: 10px; background: #fff; color: var(--engradado);
-    font: 400 clamp(17px, 5vw, 21px)/1 var(--placa); white-space: nowrap; text-align: right; box-shadow: 0 3px 0 rgba(0, 0, 0, .22);
-  }
-  .setor .preco.em-breve { background: none; box-shadow: none; padding: 0; color: inherit; }
-  .setor .preco.em-breve { font: 800 14px/1.1 var(--estreita); letter-spacing: .06em; text-transform: uppercase; }
-  .setor .desc { grid-column: 1 / -1; font: 700 15.5px/1.35 var(--estreita); letter-spacing: .02em; }
-  .setor .rodape-card { grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: center; gap: 8px; }
-  .setor .tipo { display: inline-flex; padding: 5px 10px 4px; border-radius: 999px; background: rgba(0, 0, 0, .14); font: 800 12px/1 var(--estreita); letter-spacing: .1em; text-transform: uppercase; }
-  .setor .abrir { margin-left: auto; display: inline-flex; align-items: center; gap: 6px; font: 800 13px/1 var(--estreita); letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; }
-  .setor .abrir::after { content: "▾"; font-size: 15px; transition: transform .2s; }
-  button.setor-topo { cursor: pointer; touch-action: manipulation; }
-  /* fechado: só o que é (nome, lote, preço); clicou, abre o que tem + a quantidade */
-  .setor:not(.expandido) .desc, .setor:not(.expandido) .setor-opcoes { display: none; }
-  .setor.expandido .abrir::after { transform: rotate(180deg); }
-  .setor .resta { grid-column: 1 / -1; font: 800 12px/1 var(--estreita); letter-spacing: .06em; text-transform: uppercase; }
-  /* camarotes e mesas: cada opção com o seu botão de reservar */
-  .premium { padding: 14px; border-radius: 14px; background: rgba(255, 255, 255, .96); color: var(--tinta); }
-  .premium-topo { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
-  .premium-topo b { font: 400 clamp(19px, 5.6vw, 22px)/1 var(--placa); color: var(--engradado); }
-  .premium-preco { font: 400 clamp(18px, 5.2vw, 21px)/1 var(--placa); color: var(--ceu); white-space: nowrap; }
-  .premium ul { list-style: none; display: grid; gap: 4px; margin: 10px 0 12px; padding: 0; font: 700 15.5px/1.3 var(--estreita); letter-spacing: .02em; }
-  /* "Reservar no WhatsApp" sempre numa linha (Lucas, 23/10): a letra acompanha a largura da caixinha (cqw) */
-  .premium { container-type: inline-size; }
-  .premium .btn { min-height: 50px; padding: 12px; gap: 8px; white-space: nowrap; font-size: min(17px, calc((min(100vw, 480px) - 208px) / 10.4)); font-size: min(17px, calc((100cqw - 58px) / 10.4)); }
-  @media (max-width: 345px) { .premium { padding: 12px 10px; } }
-  .premium .btn + .btn { margin-top: 10px; }
-  .premium .btn-zap.secundario { min-height: 44px; font-size: 15px; background: #fff; color: var(--verde-escuro); border: 2px solid var(--verde); box-shadow: none; }
-  .setor.aberto { border-color: var(--tinta); transform: translateY(-2px); }
-  .setor.aberto::after {
-    content: "✓"; position: absolute; top: -10px; right: -8px; width: 30px; height: 30px; display: grid; place-items: center;
-    border-radius: 50%; background: var(--verde); color: #fff; font: 900 15px/1 var(--texto); border: 3px solid #fff;
-  }
-  .setor.esgotado { opacity: .45; }
-
-  /* promo da Setor VIP (23/10): pacotes de 2, 3 e 4 inteiras com desconto. Só aparece com a promo ligada no painel. */
-  /* 23/10 (3ª versão, pedido do Lucas): topo BRANCO, pacotes no AMARELO da Setor VIP e "20% OFF" na mesma linha do título */
-  /* As letras da promo acompanham a LARGURA DO CARTÃO (cqw = 1% dela), pra nada vazar da borda em tela nenhuma.
-     A linha de antes de cada cqw é a reserva pra navegador antigo (cartão ≈ min(100vw, 480px) − 82px). */
-  .setor-promo { container-type: inline-size; background: #fff; color: var(--tinta); border-color: var(--sol); box-shadow: 0 5px 0 var(--sol-sombra); }
-  .setor-promo .setor-topo { grid-template-columns: minmax(0, 1fr) auto; gap: 6px 10px; padding-bottom: 6px; }
-  .setor-promo .setor-opcoes { padding: 6px 10px 12px; }
-  .promo-tempo { display: inline-flex; align-items: center; gap: 6px; padding: 5px 9px 4px; border-radius: 999px; background: var(--brasa); color: #fff; letter-spacing: .12em; animation: promo-pisca 1.6s ease-in-out infinite; }
-  @keyframes promo-pisca { 50% { background: var(--engradado); } }
-  @media (prefers-reduced-motion: reduce) { .promo-tempo { animation: none; } }
-  /* "Promo Setor VIP" + "20% OFF" sempre numa linha: a letra do título encolhe com a tela (mesmo truque do #t-compra) */
-  .setor-promo .setor-topo strong { color: var(--ceu); white-space: nowrap; font-size: min(25px, calc((min(100vw, 480px) - 142px) / 12.25)); font-size: min(25px, calc((100cqw - 60px) / 12.25)); }
-  .promo-off { padding: .45em .55em .38em; border-radius: 9px; background: var(--sol); color: var(--engradado); font: 400 16px/1 var(--placa); white-space: nowrap; box-shadow: 0 3px 0 var(--sol-sombra); }
-  .promo-off { font-size: min(16px, calc((min(100vw, 480px) - 142px) / 19.8)); font-size: min(16px, calc((100cqw - 60px) / 19.8)); }
-  .promo-off span { margin-left: .25em; }
-  .setor-promo .desc { color: var(--tinta-suave); }
-  .pacote { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 8px; width: 100%; padding: 11px 10px; border: 3px solid transparent; border-radius: 14px; background: linear-gradient(140deg, #ffe55c, var(--sol) 50%, #f0a800); color: #3b2300; box-shadow: 0 3px 0 var(--sol-sombra); font: inherit; text-align: left; cursor: pointer; touch-action: manipulation; }
-  .pacote:disabled { opacity: .4; cursor: not-allowed; }
-  /* tamanho dos pacotes: "2 INGRESSOS" + "POR R$ 152,00" cabem em (cartão − 84px) */
-  .pacote { --f: min(21px, calc((min(100vw, 480px) - 166px) / 13.2)); --f: min(21px, calc((100cqw - 84px) / 13.2)); }
-  .pacote .marca { flex: none; width: 22px; height: 22px; border-radius: 50%; border: 3px solid var(--sol-sombra); background: #fff; }
-  .pacote b { display: block; font: 800 min(19px, var(--f))/1.05 var(--estreita); letter-spacing: .03em; text-transform: uppercase; white-space: nowrap; }
-  .pacote small { display: block; margin-top: 3px; font: 700 min(14px, calc(var(--f) * .8))/1.2 var(--texto); letter-spacing: 0; text-transform: none; white-space: nowrap; color: #6b4a00; }
-  .pacote .de-por { text-align: right; white-space: nowrap; }
-  .pacote s { display: block; font-size: min(14px, calc(var(--f) * .8)); font-weight: 600; color: #6b4a00; }
-  .pacote .por { display: block; margin-top: 2px; font: 400 var(--f)/1 var(--placa); color: var(--engradado); }
-  /* escolhido (Lucas, 23/10): só o pacote fica verde, com a sombra verde acompanhando a borda; sem o ✓ no canto do cartão da promo */
-  .pacote[aria-pressed="true"] { border-color: var(--verde); box-shadow: 0 3px 0 var(--verde-escuro); }
-  .setor-promo.aberto::after { display: none; }
-  .setor-promo.aberto { transform: none; border-color: var(--sol); }
-  .pacote[aria-pressed="true"] .marca { border-color: var(--verde); background: var(--verde) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / 14px no-repeat; }
-  .promo-regra { padding: 2px 4px 0; font-size: 13px; line-height: 1.35; color: var(--tinta-suave); }
-
-  /* quantidade dentro do cartão aberto */
-  .setor-opcoes { display: grid; gap: 8px; padding: 0 12px 14px; }
-  .opcao { display: flex; align-items: center; gap: 10px; padding: 10px 10px 10px 14px; border-radius: 14px; background: rgba(255, 255, 255, .94); color: var(--tinta); }
-  .opcao div { flex: 1; min-width: 0; }
-  .opcao b { display: block; font: 800 18px/1.1 var(--estreita); letter-spacing: .03em; text-transform: uppercase; }
-  .opcao span { display: block; margin-top: 2px; font-size: 16.5px; font-weight: 700; letter-spacing: -.01em; white-space: nowrap; color: var(--tinta-suave); }
-  .opcao button { width: 44px; height: 44px; flex: none; border-radius: 12px; border: 0; background: var(--ceu); color: #fff; font: 700 24px/1 var(--texto); cursor: pointer; touch-action: manipulation; }
-  .opcao button:disabled { opacity: .22; cursor: not-allowed; }
-  .opcao.esgotada b { opacity: .5; text-decoration: line-through; }
-  .opcao.esgotada em { flex: none; font: 800 15px/1 var(--estreita); letter-spacing: .04em; text-transform: uppercase; font-style: normal; color: var(--brasa, #c0392b); padding-right: 6px; }
-  .opcao output { width: 30px; text-align: center; font: 400 24px/1 var(--placa); color: var(--ceu); }
-  /* ===================== CARTÕES "CLEAN" (modelo de 22/10, aprovado pelo Lucas em 23/10) =====================
-     Brancos, com uma faixa fina na cor do setor à esquerda. O cartão da PROMO fica de fora (visual que ele aprovou à parte). */
-  .setores { gap: 12px; }
-  .setor:not(.setor-promo) {
-    background: #fff; color: var(--tinta); border: 1.5px solid #e2e7f1; border-radius: 16px;
-    box-shadow: 0 1px 2px rgba(18, 34, 74, .06), 0 8px 20px rgba(18, 34, 74, .07);
-  }
-  .setor-pista { --cor-setor: var(--sol); --cor-texto: #8a6400; --cor-preco: #3b2300; --cor-sombra: var(--sol-sombra); }
-  .setor-open { --cor-setor: var(--open); --cor-texto: var(--open); --cor-preco: #fff; --cor-sombra: var(--open-escuro); }
-  .setor-camarote { --cor-setor: var(--brasa); --cor-texto: var(--brasa); --cor-preco: #fff; --cor-sombra: var(--engradado-escuro); }
-  /* copo oficial vendido sozinho (09/11): laranja da logo, foto + botão que leva pra /copo/ (só Pix) */
-  /* preço do copo no quadro igual ao da Setor VIP, no amarelo do "Comprar ingressos" (Lucas, 09/11) */
-  .setor-copo { --cor-setor: var(--sol); --cor-texto: var(--engradado); --cor-preco: var(--engradado); --cor-sombra: var(--sol-sombra); }
-  /* Card do copo no mesmo jeito do copo do checkout (Lucas, 09/11): fundo creme, borda tracejada amarela,
-     copo recortado pequeno à esquerda e textos alinhados à esquerda. Baixinho, pra não tomar a tela. */
-  .setores .setor.setor-copo { background: #fff8df; border: 2px dashed var(--sol); border-radius: 16px; box-shadow: none; }
-  /* topo = mesma estrutura do card da Setor VIP (título e preço com o mesmo tamanho e no mesmo lugar);
-     a borda do copo é 2px tracejada e a da Pista tem 8px à esquerda e 3px à direita: o padding compensa */
-  .setores .setor.setor-copo .setor-topo { padding: 16px 17px 4px 22px; }
-  .setores .setor.setor-copo .setor-topo strong { color: var(--ceu); }
-  /* celular bem pequeno: "COPO OFICIAL" é mais comprido que "SETOR VIP"; encolhe pra o preço ficar no lugar */
-  @media (max-width: 345px) { .setores .setor.setor-copo .setor-topo { padding-left: 14px; gap: 5px 8px; } .setores .setor.setor-copo .setor-topo strong { font-size: 18px; letter-spacing: 0; } }
-  .copo-card { display: flex; align-items: center; gap: 14px; padding: 4px 17px 14px 14px; }
-  .copo-info { flex: 1; min-width: 0; text-align: left; }
-  .copo-txt { margin-top: 0; font-size: 13.5px; line-height: 1.3; color: var(--tinta-suave); }
-  .copo-pix { margin-top: 3px; font: 700 11px/1 var(--estreita); letter-spacing: .12em; text-transform: uppercase; color: var(--brasa); }
-  .copo-comprar { display: inline-block; margin-top: 10px; padding: 10px 16px; border-radius: 999px; background: var(--sol); color: var(--engradado); font: 800 15px/1 var(--estreita); letter-spacing: .06em; text-transform: uppercase; text-decoration: none; touch-action: manipulation; box-shadow: 0 4px 0 var(--sol-sombra); }
-  .copo-comprar:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--sol-sombra); }
-  /* copo recortado (sem fundo), girando: frente → vira → verso → vira */
-  .copo-card .copo-giro { width: 64px; } /* copo girando: estilo.css */
-  /* Estacionamento (27/11): mesmo card do copo, com a placa azul de "P" no lugar do copo */
-  .setores .setor.setor-estac { background: #eef4ff; border-color: var(--ceu); }
-  .copo-card .placa-p { flex: none; display: grid; place-items: center; width: 64px; height: 64px; border-radius: 14px; background: var(--ceu); border: 3px solid #fff; box-shadow: 0 0 0 2px var(--ceu); color: #fff; font: 400 36px/1 var(--placa); }
-  .setor-estac .copo-pix { color: var(--ceu); }
-
-  /* faixa fina com a cor do setor, do lado esquerdo */
-  .setor:not(.setor-promo) .setor-topo { padding: 16px 16px 14px 16px; gap: 5px 12px; }
-  .setor:not(.setor-promo) small { color: var(--cor-texto); letter-spacing: .16em; }
-  .setor small .rot { opacity: 1; }
-  .lote-tag { background: #eef2f9; color: var(--tinta-suave); box-shadow: none; letter-spacing: .08em; }
-  /* cupom do link do remarketing (04/11): tag "10% OFF" ao lado do lote + preço antigo riscado EM CIMA do novo (assim o quadrado não passa do card) */
-  .setor small .lote-tag.cupom-tag { margin-left: -6px; background: var(--brasa); color: #fff; }
-  .setor .preco .de-cupom { display: block; margin-bottom: 3px; font-size: .62em; opacity: .7; text-align: center; }
-  .setor:not(.setor-promo) .setor-topo strong { font: 800 clamp(23px, 6.6vw, 27px)/1 var(--estreita); letter-spacing: .02em; text-transform: uppercase; color: var(--tinta); }
-  .setor .preco { background: none; box-shadow: none; padding: 0; color: var(--tinta); font: 800 clamp(21px, 6vw, 25px)/1 var(--estreita); letter-spacing: .01em; }
-  .setor .preco.em-breve { color: var(--tinta-suave); }
-  /* preço em destaque: maior, num quadrado na cor do setor (Lucas, 23/10). "Valor em breve" fica sem quadrado. */
-  .setor:not(.setor-promo) .preco:not(.em-breve) { padding: 6px 9px 5px; border-radius: 9px; background: var(--cor-setor); color: var(--cor-preco); font: 400 clamp(16px, 4.8vw, 20px)/1 var(--placa); box-shadow: 0 2px 0 var(--cor-sombra); }
-  /* Lounge e Mesas: cada opção na cor da categoria (as mesmas do mapa em /lounge/) */
-  .premium-ouro { --cor-cat: #f5c518; }
-  .premium.esgotado ul { opacity: .5; margin-bottom: 0; }
-  .premium-esgotado { font: 400 clamp(18px, 5.2vw, 21px)/1 var(--placa); color: #c0392b; letter-spacing: .04em; text-transform: uppercase; white-space: nowrap; }
-  .premium-prata { --cor-cat: #c9d1db; }
-  .premium-ultimas { margin: 0 0 10px; font: 800 13px/1 var(--estreita); letter-spacing: .06em; text-transform: uppercase; color: var(--brasa); }
-  .premium-bronze { --cor-cat: #d98c45; }
-  .premium-mesa { --cor-cat: #5b8cff; }
-  .setor-camarote .premium-preco { padding: 5px 8px 4px; border-radius: 8px; background: var(--brasa); color: #fff; font: 400 clamp(14px, 4.2vw, 17px)/1 var(--placa); box-shadow: 0 2px 0 var(--engradado-escuro); }
-  .setor:not(.setor-promo) .desc { font: 500 14.5px/1.45 var(--texto); letter-spacing: 0; color: var(--tinta-suave); }
-  .setor .tipo { background: none; padding: 0; color: var(--tinta-suave); font: 700 12.5px/1 var(--estreita); letter-spacing: .08em; }
-  .setor .idade { display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; margin-left: 6px; border-radius: 50%; background: var(--brasa); color: #fff; font: 800 13px/1 var(--estreita); letter-spacing: 0; vertical-align: middle; position: relative; top: -2px; }
-  .setor .abrir { color: var(--ceu); }
-  .setor .resta { color: var(--brasa); }
-  .setor:not(.setor-promo) .setor-opcoes { padding: 0 14px 14px 16px; gap: 8px; }
-  .opcao { background: #f6f8fc; border: 1px solid #e8ecf4; border-radius: 12px; padding: 9px 9px 9px 14px; }
-  .opcao b { font-size: 16.5px; color: var(--tinta); }
-  /* o "R$ X cada" mantém o tamanho maior que o Lucas pediu (88ebe02) */
-  .opcao button { width: 40px; height: 40px; border-radius: 10px; background: #fff; color: var(--ceu); border: 1.5px solid #cfd8ea; font-size: 22px; }
-  .opcao button:not(:disabled):active { background: #e8eefb; }
-  .opcao button:disabled { opacity: .35; }
-  .opcao output { font: 800 22px/1 var(--estreita); color: var(--tinta); }
-  .nota-meia strong { color: var(--brasa); }
-  /* escolhido: borda na cor do setor (o ✓ verde continua) */
-  /* a cor do setor fica SEMPRE em volta do cartão; escolher um ingresso só acrescenta o ✓ verde (Lucas, 23/10) */
-  /* a faixa da esquerda É a própria borda (mais grossa), então a cor em volta acompanha a faixa nas curvas (Lucas, 23/10) */
-  .setor:not(.setor-promo), .setor:not(.setor-promo).aberto { border: 3px solid var(--cor-setor); border-left-width: 8px; transform: none; box-shadow: 0 8px 20px rgba(18, 34, 74, .1); }
-  /* Lounge e Mesas: mesmas regras, opções em caixinhas cinza-claro */
-  /* Lounge e Mesas (Lucas, 23/10): o cartão de fora fica com o vermelho SÓ na faixa da esquerda (em volta, cinza-claro);
-     já Ouro, Prata, Bronze e Mesa ficam com a cor da categoria em volta e na faixa */
-  .setor-camarote:not(.setor-promo), .setor-camarote:not(.setor-promo).aberto { border: 1.5px solid #e2e7f1; border-left: 8px solid var(--brasa); }
-  .premium { background: #f6f8fc; border: 1.5px solid var(--cor-cat, #e8ecf4); border-left-width: 6px; }
-  .premium-topo b { font: 800 clamp(19px, 5.6vw, 22px)/1 var(--estreita); text-transform: uppercase; color: var(--tinta); }
-  .premium-preco { font: 800 clamp(19px, 5.4vw, 22px)/1 var(--estreita); color: var(--tinta); }
-  .premium ul { font: 600 14.5px/1.35 var(--texto); color: var(--tinta-suave); }
-
-  /* celular estreito: botões um pouco menores pra "R$ 210,00 cada" caber; abaixo de 345px o "cada" pode descer de linha */
-  @media (max-width: 385px) { .opcao { gap: 6px; padding-left: 12px; } .opcao button { width: 38px; height: 40px; } .opcao output { width: 26px; } .opcao span { font-size: 15.5px; } }
-  @media (max-width: 345px) { .setor:not(.setor-promo) small { letter-spacing: .1em; } .setor:not(.setor-promo) .setor-topo strong { font-size: 21px; } .setor:not(.setor-promo) .preco:not(.em-breve) { padding: 6px 8px 5px; font-size: 15px; } }
-  /* promo da Setor VIP (17/11): faixa amarela com 1 e 2 ingressos, preço cheio riscado. Sempre UMA linha por opção:
-     as letras acompanham a largura da faixa (cqw = 1% dela), igual ao cartão da promo antiga. Os px vêm antes pra navegador velho. */
-  .setor .promo-vip { container-type: inline-size; grid-column: 1 / -1; display: grid; gap: 6px; margin-top: 4px; padding: 10px 12px; border-radius: 12px; background: #fff6d6; border: 1.5px dashed var(--sol-sombra, #c99a00); }
-  .setor .promo-vip b { font: 800 13px/1 var(--estreita); letter-spacing: .1em; text-transform: uppercase; color: var(--brasa); }
-  .setor .promo-vip span { display: flex; align-items: baseline; gap: 6px; gap: min(8px, 2.6cqw); white-space: nowrap; font: 700 13px/1.2 var(--estreita); font-size: min(15px, 5.6cqw); color: var(--tinta); }
-  .setor .promo-vip em { flex: 1 1 auto; min-width: 0; font-style: normal; text-transform: uppercase; letter-spacing: .02em; white-space: nowrap; }
-  .setor .promo-vip s { flex: none; color: var(--tinta-suave); font-weight: 600; font-size: 11px; font-size: min(13px, 4.6cqw); white-space: nowrap; }
-  .setor .setor-topo .promo-vip span strong { flex: none; font: 400 16px/1 var(--placa); font-size: min(19px, 7.4cqw); letter-spacing: 0; color: var(--brasa); white-space: nowrap; }
-  @media (max-width: 345px) { .setor .idade { width: 24px; height: 24px; margin-left: 4px; font-size: 11px; top: -1px; } .setor:not(.setor-promo) .setor-topo { gap: 5px 8px; } .setor:not(.setor-promo) .setor-topo strong { font-size: 19px; } }
-  @media (max-width: 345px) { .setor .promo-vip { padding: 9px 10px; } }
-  @media (max-width: 345px) { .opcao { gap: 4px; padding: 8px 6px 8px 10px; } .opcao button { width: 34px; height: 38px; } .opcao span { white-space: normal; } }
-  .nota-meia { padding: 2px 4px 0; font-size: 13.5px; line-height: 1.35; }
-  .nota-meia strong { color: var(--engradado); }
-
-  /* total + botão */
-  .resumo { margin-top: 24px; padding-top: 18px; border-top: 2px dashed #e1e6f0; }
-  .resumo .rot { font: 800 13px/1 var(--estreita); letter-spacing: .16em; text-transform: uppercase; color: var(--campo-rotulo); }
-  .resumo .linha { margin-top: 6px; font: 700 15px/1.3 var(--estreita); letter-spacing: .03em; color: var(--tinta-suave); }
-  .resumo .valor { margin-top: 6px; font: 400 38px/1 var(--placa); color: var(--ceu); }
-  .resumo .parcela { margin-top: 4px; font-size: 14.5px; color: var(--tinta-suave); }
-  .resumo .btn { margin-top: 16px; }
-  .resumo .btn:disabled { cursor: not-allowed; opacity: .5; box-shadow: none; }
-  .seguro { display: flex; justify-content: center; align-items: center; gap: 7px; margin-top: 12px; font-size: 13.5px; color: var(--tinta-suave); }
-  .seguro svg { width: 15px; height: 15px; color: var(--verde); }
-
   /* ---------- quando/onde ---------- */
   .ficha { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding: 22px var(--lado) 6px; background: var(--ceu-fundo); }
   .ficha div { display: grid; justify-items: center; align-content: start; gap: 4px; padding: 12px 8px; border-radius: 14px; background: var(--vidro); border: 1px solid var(--vidro-borda); }
@@ -380,64 +143,110 @@ fbq('track', 'PageView');
   .info-quando p { margin: 0; }
   .info-fecho { margin-top: 22px !important; padding: 16px; border-radius: 14px; background: var(--sol); color: var(--engradado); font: 400 16px/1.35 var(--placa); text-align: center; }
   .ficha a { color: var(--sol-claro); }
+  /* ================= página informativa (Lucas, 02/12: venda encerrada) ================= */
+  #inicio, #o-que-e, #passos, #proximas { scroll-margin-top: calc(var(--faixa-h) + 10px); }
 
-  /* ---------- barra fixa ---------- */
-  .barra {
-    position: fixed; z-index: 20; bottom: 0; left: 50%; width: 100%; max-width: 480px;
-    padding: 10px var(--lado) calc(10px + env(safe-area-inset-bottom, 0px));
-    background: rgba(0, 37, 96, .94); border-top: 1px solid var(--vidro-borda);
-    -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
-    transform: translateX(-50%); transition: transform .25s ease;
+  /* ---------- topo: after movie ---------- */
+  .hero { position: relative; background: #000; }
+  .hero-midia { position: relative; overflow: hidden; aspect-ratio: 4 / 5; background: var(--ceu-foto, #004697); }
+  .hero-midia img, .hero-midia video, .hero-midia iframe { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border: 0; }
+  .hero-midia::after { content: ""; position: absolute; inset: auto 0 0 0; height: 46%; pointer-events: none; background: linear-gradient(180deg, rgba(180, 18, 18, 0), var(--engradado)); }
+  .selo-breve {
+    position: absolute; z-index: 2; top: 14px; left: 50%; transform: translateX(-50%) rotate(-2deg);
+    display: inline-flex; align-items: center; gap: 8px; padding: 9px 14px 8px; border-radius: 999px;
+    background: rgba(0, 0, 0, .72); border: 2px solid var(--sol); color: #fff; white-space: nowrap;
+    font: 800 14px/1 var(--estreita); letter-spacing: .14em; text-transform: uppercase;
+    -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
   }
-  .barra.escondida { transform: translate(-50%, 115%); }
-  .barra { display: flex; align-items: center; gap: 10px; padding-inline: 14px; }
-  .barra-total { flex: 1; min-width: 0; display: flex; align-items: baseline; gap: 6px; color: #fff; white-space: nowrap; }
-  .barra-total span { font: 700 15px/1 var(--estreita); letter-spacing: .04em; color: var(--ceu-texto); }
-  .barra-total b { font: 400 clamp(17px, 5.2vw, 23px)/1 var(--placa); color: var(--sol); }
-  .barra-btn {
-    flex: none; min-height: 46px; padding: 0 15px; border: 0; border-radius: 999px; cursor: pointer; touch-action: manipulation;
-    background: var(--sol); color: var(--engradado); font: 800 16px/1 var(--estreita); letter-spacing: .02em; white-space: nowrap;
-    box-shadow: 0 4px 0 var(--sol-sombra), 0 10px 22px rgba(0, 0, 0, .25); transition: transform .15s, box-shadow .15s;
-  }
-  .barra-btn:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--sol-sombra); }
-  /* celular bem estreito: total de 4 dígitos + botão cabem sem encostar */
-  @media (max-width: 345px) { .barra { gap: 8px; padding-inline: 12px; } .barra-total b { font-size: 16px; } .barra-btn { padding: 0 12px; font-size: 15px; } }
+  .selo-breve i { width: 0; height: 0; border-left: 10px solid var(--sol); border-top: 6px solid transparent; border-bottom: 6px solid transparent; }
+  .hero-texto { position: relative; z-index: 2; margin-top: -78px; padding: 0 var(--lado) 26px; background: linear-gradient(180deg, transparent 0 78px, var(--engradado) 78px); }
+  .hero-texto .rotulo { color: var(--sol); text-shadow: 0 2px 0 var(--engradado-escuro); }
+  .hero-texto h1 { margin-top: 10px; font-size: clamp(40px, 13vw, 58px); color: #fff; text-shadow: 0 4px 0 var(--engradado-escuro); }
+  .hero-texto p:not(.rotulo) { margin-top: 10px; font: 600 17px/1.45 var(--texto); color: #ffe3e3; }
+
+  /* ---------- atrações (faixa vermelha) ---------- */
+  .porteira .rotulo { display: block; margin-bottom: 12px; color: var(--sol-claro); }
+
+  /* ---------- seções com título ---------- */
+  .secao-titulo .rotulo { color: var(--sol-claro); }
+  .secao-titulo h2 { margin-top: 8px; font-size: clamp(24px, 7vw, 30px); }
+  .o-que-e { padding: 40px var(--lado) 10px; background: var(--ceu-fundo); }
+  .o-que-e .info-cartao { margin-top: 18px; }
+  .pilares { list-style: none; display: grid; gap: 12px; margin-top: 18px; }
+  .pilares li { padding: 13px 14px; border-radius: 14px; background: rgba(0, 0, 0, .18); border-left: 5px solid var(--cor); }
+  .pilares li strong { display: block; margin-bottom: 2px; font: 400 16px/1.2 var(--placa); color: var(--cor); }
+
+  .passos { padding: 34px 0 0; background: var(--ceu-fundo); }
+  .passos .secao-titulo { padding: 0 var(--lado); }
+  .passos .ficha { padding-top: 18px; }
+  .passos .mapa { margin-top: 22px; }
+
+  /* ---------- próximas cidades ---------- */
+  .proximas { padding: 44px var(--lado) 48px; background: radial-gradient(130% 90% at 50% 0%, var(--ceu-alto), var(--ceu) 55%, var(--ceu-fundo)); }
+  .proximas .rotulo { color: var(--sol-claro); }
+  .proximas h2 { margin-top: 10px; font-size: clamp(30px, 9.4vw, 42px); color: #fff; text-shadow: 0 4px 0 rgba(0, 0, 0, .25); }
+  .proximas h2 mark { background: none; color: var(--sol); }
+  .proximas > p { margin-top: 14px; font-size: 17px; color: var(--ceu-texto); }
+  .proximas > p strong { color: #fff; }
+  .pinos { display: flex; justify-content: center; gap: 10px; margin: 26px 0 28px; }
+  .pino { display: grid; justify-items: center; gap: 8px; width: 31%; padding: 16px 6px 14px; border-radius: 16px; background: var(--vidro); border: 1.5px dashed var(--vidro-borda); }
+  .pino svg { width: 30px; height: 30px; color: var(--sol); }
+  .pino b { font: 400 22px/1 var(--placa); color: var(--sol); }
+  .pino span { font: 800 12px/1.1 var(--estreita); letter-spacing: .12em; text-transform: uppercase; color: var(--ceu-texto); }
+  .pino.feito { border-style: solid; border-color: var(--sol); background: rgba(255, 198, 26, .14); }
+  .pino.feito b { font-size: 15px; color: #fff; }
+  .btn-insta { background: linear-gradient(90deg, #f58529, #dd2a7b 45%, #8134af 75%, #515bd4); color: #fff; box-shadow: 0 5px 0 #5a1f78, 0 14px 28px rgba(0, 0, 0, .25); }
+  .btn-insta:active { transform: translateY(3px); box-shadow: 0 2px 0 #5a1f78; }
+  .proximas small { display: block; margin-top: 14px; font-size: 14px; color: var(--ceu-texto); }
+
+  /* ---------- patrocinadores ---------- */
+  .patro-titulo { padding: 18px var(--lado) 0; background: var(--faixa); font: 800 13px/1 var(--estreita); letter-spacing: .2em; text-transform: uppercase; color: var(--sol-claro); }
+  .rodape { padding-bottom: calc(30px + env(safe-area-inset-bottom, 0px)); }
+  .passos .info { padding-bottom: 0; }
 </style>
-<script src="/suporte.js" defer></script>
 <script src="/acesso.js" data-pagina="compra" defer></script>
 </head>
-<body data-suporte-depois="320">
+<body>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="i-zap" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35m-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.17-3.48-8.41z"/></symbol>
-  <symbol id="i-ticket" viewBox="0 0 24 24"><path d="M3 8.5V6a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v2.5a2.5 2.5 0 0 0 0 5V18a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-4.5a2.5 2.5 0 0 0 0-5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M14 5v14" stroke="currentColor" stroke-width="2" stroke-dasharray="2 2.2"/></symbol>
-  <symbol id="i-cadeado" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10.5" rx="2.5" fill="currentColor"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="2.4"/></symbol>
   <symbol id="i-agenda" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10h18M8 3v4M16 3v4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
-  <symbol id="i-hora" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5.3l3.4 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="i-local" viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="2.6" fill="currentColor"/></symbol>
+  <symbol id="i-insta" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></symbol>
 </svg>
 
 <header class="faixa">
-  <a class="faixa-marca" href="#atracoes" data-ir aria-label="Cê Tá Bão Fest — voltar ao topo">
+  <a class="faixa-marca" href="#inicio" data-ir aria-label="Cê Tá Bão Fest — voltar ao topo">
     <img src="/img/logo-horizontal.webp" alt="Cê Tá Bão Fest" width="243" height="96" fetchpriority="high">
   </a>
   <span class="faixa-oficial"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m23 12-2.44-2.79.34-3.69-3.61-.82-1.89-3.2L12 2.96 8.6 1.5 6.71 4.69 3.1 5.5l.34 3.7L1 12l2.44 2.79-.34 3.7 3.61.82L8.6 22.5l3.4-1.47 3.4 1.46 1.89-3.19 3.61-.82-.34-3.69L23 12zm-12.91 4.72-3.8-3.81 1.48-1.48 2.32 2.33 5.85-5.87 1.48 1.48-7.33 7.35z"/></svg>Site oficial</span>
   <button class="faixa-menu-btn" type="button" id="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><span></span><span></span><span></span></button>
   <nav class="faixa-menu" id="menu" aria-label="Menu" hidden>
-    <a class="menu-comprar" href="#compra" data-ir><svg aria-hidden="true"><use href="#i-ticket"/></svg>Comprar ingressos</a>
-    <a href="#mapa" data-ir>Mapa do festival</a>
-    <a href="#atracoes" data-ir>Atrações</a>
+    <a class="menu-comprar" href="#proximas" data-ir>Próximas cidades</a>
+    <a href="#o-que-e" data-ir>O que é o Cê Tá Bão</a>
+    <a href="#passos" data-ir>Como foi em Passos</a>
+    <a href="https://www.instagram.com/cetabaofest/" target="_blank" rel="noopener">Instagram</a>
   </nav>
 </header>
 
 <main>
-  <figure class="artistas" id="atracoes">
-    <img src="/img/topo-artistas.webp" alt="Artistas do Cê Tá Bão Fest: Henrique e Diego, Kamisa 10 e as demais atrações" width="800" height="762" fetchpriority="high">
-  </figure>
+  <!-- ======== TOPO: AFTER MOVIE ========
+       Quando o after movie chegar, trocar a <img> abaixo pelo vídeo e apagar o .selo-breve:
+       <video src="/video/aftermovie.mp4" poster="/img/topo-artistas.webp" autoplay muted loop playsinline></video> -->
+  <section class="hero" id="inicio" aria-labelledby="t-inicio">
+    <div class="hero-midia">
+      <img src="/img/topo-artistas.webp" alt="Artistas do Cê Tá Bão Fest: Henrique e Diego, Kamisa 10 e as demais atrações" width="800" height="762" fetchpriority="high">
+      <span class="selo-breve"><i aria-hidden="true"></i>After movie chegando</span>
+    </div>
+    <div class="hero-texto">
+      <p class="rotulo">Passos-MG · 28/11/2026</p>
+      <h1 id="t-inicio">Passos tremeu!</h1>
+      <p>Obrigado a cada um que viveu o Cê Tá Bão Fest com a gente. E isso é só o começo.</p>
+    </div>
+  </section>
 
-  <section class="porteira" aria-label="Atrações">
+  <section class="porteira" aria-label="Atrações de Passos">
     <div class="nomes">
-      <h1 class="sr">Ingressos Cê Tá Bão Fest · Passos-MG · sábado, 28/11 — site oficial de vendas</h1>
+      <span class="rotulo">Passaram pelo Palco 360°</span>
       <p class="cabeca">Henrique <span class="e-comercial">&amp;</span> Diego</p>
       <p class="mais">+ Kamisa 10</p>
       <ul class="demais">
@@ -457,77 +266,66 @@ fbq('track', 'PageView');
     </div>
   </div>
 
-  <section class="compra" id="compra" aria-labelledby="t-compra">
-    <div class="faixa-urb" id="faixa-urb" hidden>
-      <img src="/img/urb-branca.webp" alt="URB Mobilidade" width="239" height="132">
-      <div>
-        <small>Patrocinadora oficial do evento</small>
-        <p>A URB está te dando <mark>50% OFF</mark> no seu ingresso do Setor VIP</p>
-      </div>
+  <section class="o-que-e" id="o-que-e" aria-labelledby="t-o-que-e">
+    <div class="secao-titulo">
+      <p class="rotulo">O festival</p>
+      <h2 id="t-o-que-e">O que é o Cê Tá Bão Fest</h2>
     </div>
-    <div class="cartao">
-      <span class="etiqueta">Site oficial</span>
-      <h2 id="t-compra">Escolha seu ingresso</h2>
-
-      <div class="setores" id="setores"></div>
-
-      <div class="resumo" aria-live="polite">
-        <p class="rot">Total</p>
-        <p class="linha" id="linha-resumo">Escolha seus ingressos acima</p>
-        <p class="valor" id="total">R$ 0,00</p>
-        <p class="parcela" id="parcela"></p>
-        <button class="btn btn-sol" type="button" id="continuar" disabled><svg><use href="#i-ticket"/></svg><span>Realizar pagamento</span></button>
-        <p class="seguro"><svg><use href="#i-cadeado"/></svg>Sem taxa no Pix ou no cartão à vista · até 4x no cartão · Mercado Pago</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="mapa" id="mapa" aria-labelledby="t-mapa">
-    <p class="rotulo">Onde fica cada setor</p>
-    <h2 id="t-mapa">Mapa do festival</h2>
-    <figure>
-      <img src="/img/mapa-festival.webp" width="960" height="960" loading="lazy" decoding="async"
-           alt="Mapa do Cê Tá Bão Fest: Open Bar em azul à esquerda, Setor VIP em amarelo à direita e Setor Premium em vermelho embaixo, com lounges e mesas numerados; o palco fica no centro.">
-    </figure>
-    <p class="legenda" aria-hidden="true">
-      <span><i style="background:var(--sol)"></i>Setor VIP</span>
-      <span><i style="background:var(--open)"></i>Open Bar</span>
-      <span><i style="background:var(--brasa)"></i>Setor Premium</span>
-    </p>
-  </section>
-
-  <section class="ficha" aria-label="Quando e onde">
-    <div><svg aria-hidden="true"><use href="#i-agenda"/></svg><span>Quando</span><b>Sábado, 28/11 · 16h</b></div>
-    <div><svg aria-hidden="true"><use href="#i-local"/></svg><span>Onde</span><b>Parque de Exposições · Passos-MG</b></div>
-  </section>
-
-  <section class="info" aria-labelledby="t-info">
     <div class="info-cartao">
-      <h2 id="t-info">🍻 Cê Tá Bão Fest — Passos vai tremer!</h2>
-
-      <p>No dia <strong>28 de novembro</strong>, o <strong>Parque de Exposições Adolpho Coelho Lemos</strong>, em Passos/MG, será palco de <strong>10 horas de festa</strong>, com grandes atrações e uma estrutura especial para viver uma experiência inesquecível!</p>
-
-      <p>🎤 <strong>ATRAÇÕES:</strong> Henrique &amp; Diego, Kamisa 10, Luan &amp; Rafael, Grupo Atitude Mais, DJ Sarah Leonel e DJ Dion Dion.</p>
-
-      <p>🔥 <strong>PALCO 360°:</strong> shows no centro da festa, com mais interação, proximidade e energia por todos os lados!</p>
-
-      <h3>🎟️ Escolha seu setor:</h3>
-      <ul class="info-setores">
-        <li style="--cor: var(--sol)"><strong>🟡 Setor VIP</strong>Visão privilegiada do Palco 360°, praça de alimentação e banheiros exclusivos.</li>
-        <li style="--cor: #6fa8ff"><strong>🔵 Open Bar</strong>Bebidas à vontade, incluindo cerveja, vodka, energético, gin, tônica, água e refrigerante, além de acesso e banheiros exclusivos.</li>
-        <li style="--cor: #ff6b6b"><strong>🔴 Premium — Lounge e Mesas Bistrô</strong>Para curtir com sua turma, com espaço reservado, visão privilegiada do Palco 360°, atendimento de garçom e banheiros exclusivos. (Compras pelo site ou pelo WhatsApp da produção)</li>
+      <p style="margin-top:0">O <strong>Cê Tá Bão Fest</strong> é um festival com a cara do interior: <strong>sertanejo, pagode e DJ</strong> no mesmo palco, com <strong>10 horas de festa</strong> e o público em volta do show.</p>
+      <ul class="pilares">
+        <li style="--cor: var(--sol)"><strong>🎤 Grandes atrações</strong>Nomes que fazem a festa do começo ao fim, um atrás do outro.</li>
+        <li style="--cor: #ff6b6b"><strong>🔥 Palco 360°</strong>O show acontece no centro da festa: mais proximidade, mais interação e energia por todos os lados.</li>
+        <li style="--cor: #6fa8ff"><strong>🍻 Estrutura completa</strong>Setor VIP, Open Bar, lounges e mesas bistrô, pra curtir do jeito que você quiser.</li>
       </ul>
-
-      <div class="info-quando">
-        <p>📅 <strong>28 de novembro</strong>, a partir das <strong>16h</strong></p>
-        <p>📍 <strong>Parque de Exposições Adolpho Coelho Lemos</strong> — Passos/MG</p>
-      </div>
-
-      <p class="info-fecho">Cê Tá Bão Fest — 6 atrações, 10 horas de festa e um Palco 360° para fazer Passos tremer! 🔥</p>
     </div>
+  </section>
+
+  <section class="passos" id="passos" aria-labelledby="t-passos">
+    <div class="secao-titulo">
+      <p class="rotulo">A edição de Passos</p>
+      <h2 id="t-passos">Como foi em Passos-MG</h2>
+    </div>
+    <div class="ficha">
+      <div><svg aria-hidden="true"><use href="#i-agenda"/></svg><span>Quando</span><b>Sábado, 28/11/2026</b></div>
+      <div><svg aria-hidden="true"><use href="#i-local"/></svg><span>Onde</span><b>Parque de Exposições Adolpho Coelho Lemos</b></div>
+    </div>
+    <div class="info">
+      <div class="info-cartao">
+        <p style="margin-top:0">Foram <strong>6 atrações</strong> e <strong>10 horas de festa</strong> no Parque de Exposições, com o <strong>Palco 360°</strong> no centro da arena e a galera em volta do começo ao fim.</p>
+        <p>Teve <strong style="color:var(--sol)">Setor VIP</strong>, <strong style="color:#6fa8ff">Open Bar</strong> com bebida à vontade e o <strong style="color:#ff6b6b">Setor Premium</strong>, com lounges e mesas bistrô de frente pro palco.</p>
+      </div>
+    </div>
+    <section class="mapa" aria-labelledby="t-mapa">
+      <p class="rotulo">A arena</p>
+      <h2 id="t-mapa">O mapa do festival</h2>
+      <figure>
+        <img src="/img/mapa-festival.webp" width="960" height="960" loading="lazy" decoding="async"
+             alt="Mapa do Cê Tá Bão Fest em Passos: Open Bar em azul à esquerda, Setor VIP em amarelo à direita e Setor Premium em vermelho embaixo, com o Palco 360° no centro.">
+      </figure>
+      <p class="legenda" aria-hidden="true">
+        <span><i style="background:var(--sol)"></i>Setor VIP</span>
+        <span><i style="background:var(--open)"></i>Open Bar</span>
+        <span><i style="background:var(--brasa)"></i>Setor Premium</span>
+      </p>
+    </section>
+  </section>
+
+  <section class="proximas" id="proximas" aria-labelledby="t-proximas">
+    <p class="rotulo">Vem aí</p>
+    <h2 id="t-proximas">Passos foi só <mark>o começo</mark></h2>
+    <p>O Cê Tá Bão Fest vai chegar em <strong>outras cidades</strong>. E a próxima pode ser a sua.</p>
+    <div class="pinos" aria-hidden="true">
+      <div class="pino feito"><svg><use href="#i-local"/></svg><b>Passos</b><span>28/11 ✓</span></div>
+      <div class="pino"><svg><use href="#i-local"/></svg><b>?</b><span>Em breve</span></div>
+      <div class="pino"><svg><use href="#i-local"/></svg><b>?</b><span>Em breve</span></div>
+    </div>
+    <a class="btn btn-insta" href="https://www.instagram.com/cetabaofest/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-insta"/></svg>Seguir @cetabaofest</a>
+    <small>As próximas cidades saem primeiro no nosso Instagram.</small>
   </section>
 </main>
 
+<p class="patro-titulo">Quem fez acontecer</p>
 <div class="patro">
   <span class="sr">Realização: Headlab Entretenimento e Roy Entretenimento. Apoio: Brahma e M2. Promoção: Ind 90.9 FM e Jovem Pan FM Passos 96.9. Patrocinador oficial: URB Mobilidade.</span>
   <div class="patro-trilha" aria-hidden="true">
@@ -547,464 +345,25 @@ fbq('track', 'PageView');
     <a href="https://www.instagram.com/cetabaofest/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></a>
     <a href="https://www.facebook.com/profile.php?id=61594562165560" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-7.5H16l.5-3h-3V8.7c0-.9.3-1.5 1.6-1.5h1.6V4.5c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.1H8v3h2.5V21h3z"/></svg></a>
   </nav>
-  <p>Cê Tá Bão Fest · Passos-MG · 2026</p>
+  <p>Cê Tá Bão Fest · Site oficial</p>
 </footer>
-
-<div class="barra escondida" id="barra">
-  <p class="barra-total" aria-live="polite"><span>Total</span><b id="barra-total">R$ 0,00</b></p>
-  <button class="barra-btn" type="button" id="barra-comprar">Comprar ingressos</button>
-</div>
 
 <script>
 (function () {
-  /* ================= CONFIGURAÇÃO ================= */
-  var API = 'https://cetabao-painel.vercel.app';
-  // Camarotes e mesas (Setor Premium) são vendidos pelo WhatsApp da produção:
-  // número só com dígitos, com 55 na frente (ex.: 5535999998888).
-  var WHATSAPP_CAMAROTES = '553531690079'; // suporte do Cê Tá Bão (quem vende camarote e mesa)
-  // O que aparece ao abrir o cartão Lounge e Mesas. Com a venda aberta, cada um
-  // ganha "Comprar agora" (escolhe o número no mapa em /lounge/ e paga no site);
-  // o WhatsApp continua. O preço que vale é o do painel (/api/site/premium).
-  // A consumação também está em lounge/ e pagar/ — mudou aqui, muda lá.
-  // Ordem na tela: Mesa Bistrô primeiro (Lucas, 11/11: começar pelo valor menor).
-  var PREMIUM = [
-    { cat: 'mesa', nome: 'Mesa Bistrô', artigo: 'a', pessoas: 6, preco: 900, consumo: 150, ultimas: '🔥 Últimas 5' }, // aviso fixo (Lucas, 28/11) — apagar o ultimas pra tirar
-    { cat: 'ouro', nome: 'Lounge Ouro', artigo: 'o', pessoas: 10, preco: 2500, consumo: 500, esgotado: true }, // ESGOTADO (Lucas, 26/11) — tirar o esgotado pra voltar a vender
-    { cat: 'prata', nome: 'Lounge Prata', artigo: 'o', pessoas: 10, preco: 2300, consumo: 350, ultimas: '🔥 Últimos 2' } // aviso fixo (Lucas, 28/11)
-  ];
-  var premiumVendendo = false;
-  // Setores vendidos no site. Preço, lote e estoque vêm do painel (/api/site/publico).
-  // A mesma lista existe em checkout/index.html — mudou aqui, muda lá.
-  var SETORES = [
-    { id: 'pista', nome: 'Setor VIP', desc: '', tipo: 'Inteira e meia-entrada', idade: 16, meia: true },
-    { id: 'open', nome: 'Open Bar', desc: 'Cerveja • Vodka • Energético • Gin • Tônica • Água • Refrigerante', tipo: '', idade: 18, meia: false }
-  ];
-  // Preço e lote vêm SEMPRE do painel (aba "Vendas do site"). Não existe valor
-  // "de reserva" aqui: um valor escrito na página fica velho quando o lote vira
-  // e aparecia por um instante antes do certo (Lucas, 20/10: "abre 2º lote e
-  // muda pro 3º"). Enquanto carrega, o cartão mostra "…".
-  var PARCELAS = 4;
-  var QTD_MAX = 10; // por pedido, somando os setores
-  var MEIA_ESGOTADA = true; // meia-entrada da Setor VIP fora (Lucas, 13/11; desde 28/11 a linha some do card). Igual ao servidor (MEIA_PISTA_ESGOTADA) e ao checkout.
-  var PISTA_MAX = 4; // Setor VIP: no máximo 4 por compra, somando inteira, meia e pacote da promo (Lucas, 23/10). Igual ao servidor.
-  /* ================================================ */
-
-  var $ = function (id) { return document.getElementById(id); };
-  // Tudo começa zerado; a pessoa pode somar Pista e Open Bar no mesmo pedido.
-  var estado = {
-    setores: SETORES.map(function (s) { return Object.assign({ preco: null, restam: null }, s); }),
-    lote: null,
-    promo: null, // promo da Pista ligada no painel: { pct, min, max } (igual a entraNaPromo do servidor)
-    carregou: false, // false = ainda buscando o preço no painel ("…" no lugar do valor)
-    tentativas: 0,
-    // pacote = pacote da promo escolhido no cartão da promo (2, 3 ou 4 inteiras da Pista). Fica SEPARADO do
-    // contador da Setor VIP (Lucas, 23/10: escolher na promo não marca a Pista); os dois nunca valem juntos.
-    copo: null, // copo oficial à venda sozinho (preço do painel); null = não aparece
-    vendendo: false,
-    q: { pista_inteira: 0, pista_meia: 0, open_inteira: 0, pacote: 0 },
-    expandido: { camarote: true } // Lounge e Mesas também já começa aberto (Lucas, 10/11); o botão "Fechar" ainda recolhe
-  };
-
-  // Escolha guardada na aba: quem volta do checkout encontra o que tinha escolhido.
-  try {
-    var guardada = JSON.parse(sessionStorage.getItem('cetabao_carrinho') || 'null');
-    if (guardada) Object.keys(estado.q).forEach(function (k) { var v = parseInt(guardada[k], 10); if (v > 0) estado.q[k] = v; });
-    // De onde a pessoa veio (anúncio, link): vai junto pro pedido.
-    if (!sessionStorage.getItem('cetabao_origem')) sessionStorage.setItem('cetabao_origem', (location.search.slice(1) || document.referrer || '').slice(0, 120));
-  } catch (e) { /* sem armazenamento: segue */ }
-  var CUPOM_VIRA_AG = { GLADIADORES: 'gladiadores' };
-  var viraAg = function (c) { return Object.prototype.hasOwnProperty.call(CUPOM_VIRA_AG, c); };
-  // Link de agência apoiadora (?ag=<login>, 03/11): fica guardado 30 dias neste aparelho e vai
-  // junto na compra (o checkout manda). Entrou pelo link de outra agência = vale o mais recente.
-  try {
-    // Link de parceiro que nasceu como cupom (Lucas, 24/11): ?cupom=GLADIADORES abre o site normal (sem desconto)
-    // e marca a venda pros Gladiadores, igual a ?ag=gladiadores. A mesma lista existe em checkout/index.html.
-    var cpAg = (new URLSearchParams(location.search).get('cupom') || '').trim().toUpperCase();
-    var ag = (new URLSearchParams(location.search).get('ag') || (Object.prototype.hasOwnProperty.call(CUPOM_VIRA_AG, cpAg) ? CUPOM_VIRA_AG[cpAg] : '')).trim().toLowerCase();
-    // Links das influencers Aline e Camila (Lucas, 11/11): valem só 24 h a partir do clique (clicar de novo renova).
-    // As agências (EVVO) continuam 30 dias. A mesma lista existe em checkout/index.html.
-    var AG_24H = ['aline', 'camila'];
-    var agPrazo = AG_24H.indexOf(ag) >= 0 ? 24 * 3600000 : 30 * 86400000;
-    if (/^[a-z0-9]{2,40}$/.test(ag)) localStorage.setItem('cetabao_agencia', JSON.stringify({ s: ag, ate: Date.now() + agPrazo }));
-  } catch (e) { /* sem armazenamento: segue */ }
-
-  // Cupom do link do remarketing (?cupom=VOLTA10, 04/11). Vale pra quem clicou no anúncio, por
-  // 24 horas a partir do clique (Lucas, 04/11); clicou de novo = conta 24 h de novo. Passou disso, preço normal.
-  // Quem confirma se vale (e quanto) é o painel; desligado = preço normal.
-  var CUPOM = null;
-  try {
-    var cp = (new URLSearchParams(location.search).get('cupom') || '').trim().toUpperCase();
-    if (/^[A-Z0-9]{3,20}$/.test(cp) && !viraAg(cp)) localStorage.setItem('cetabao_cupom', JSON.stringify({ c: cp, ate: Date.now() + 24 * 3600000 }));
-    var cg = JSON.parse(localStorage.getItem('cetabao_cupom') || 'null');
-    if (cg && /^[A-Z0-9]{3,20}$/.test(cg.c) && cg.ate > Date.now() && !viraAg(cg.c)) CUPOM = cg.c;
-    else localStorage.removeItem('cetabao_cupom'); // venceu (ou é da versão antiga): apaga
-  } catch (e) { /* sem armazenamento: segue */ }
-  // Faixa da URB (25/11): só pra quem veio pelo link da URB (o do suporte também).
-  // Faixa da URB desligada em 28/11 (cupom URB saiu). Religar: if (CUPOM === 'URB' || CUPOM === 'URBSUPORTE') document.getElementById('faixa-urb').hidden = false;
-
-  // ---------- dinheiro: sempre em centavos inteiros (regra igual à do servidor)
-  var centavos = function (reais) { return Math.round(reais * 100); };
-  var meiaCent = function (preco) { return Math.round(centavos(preco) / 2); };
-  var moeda = function (cent) { return (cent / 100).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' }); };
-  var setor = function (id) { return estado.setores.filter(function (s) { return s.id === id; })[0]; };
-  // Quantos dá pra levar do setor neste pedido (null = sem limite): estoque e, na Pista, o teto de 4.
-  var limite = function (s) { return s.id !== 'pista' ? s.restam : s.restam === null ? PISTA_MAX : Math.min(s.restam, PISTA_MAX); };
-  var inteirasPista = function () { return estado.q.pacote || estado.q.pista_inteira; }; // o que vai pro pedido
-  var qtdSetor = function (id) { return id === 'pista' ? inteirasPista() + estado.q.pista_meia : estado.q.open_inteira; };
-  var qtdTotal = function () { return inteirasPista() + estado.q.pista_meia + estado.q.open_inteira; };
-  var semPreco = function () { return SETORES.some(function (s) { return qtdSetor(s.id) > 0 && !setor(s.id).preco; }); };
-  // Promo da Pista: desconto só na inteira e só com min..max inteiras (5 ou mais = preço cheio; meia fora). Igual ao servidor.
-  var naPromo = function (n) { return !!estado.promo && n >= estado.promo.min && n <= estado.promo.max; };
-  var promoCent = function (preco) { return Math.round(centavos(preco) * (100 - estado.promo.pct) / 100); };
-  // Cupom: % em tudo (inteira, meia, Open Bar), igual a cupomEmCentavos do servidor. Não soma com a promo.
-  // Cupom de patrocinador (URB, 23/11): vem com setores: ['pista'] e só desconta nesses setores. Sem setores = tudo.
-  var cupomNo = function (id) { return !!estado.cupom && (!estado.cupom.setores || estado.cupom.setores.indexOf(id) >= 0); };
-  // ATENA (23/11): pcts = % de cada setor (VIP 20, Open Bar 10). Sem pcts = o mesmo pct em tudo.
-  var pctNo = function (id) { return estado.cupom && estado.cupom.pcts && estado.cupom.pcts[id] != null ? estado.cupom.pcts[id] : estado.cupom ? estado.cupom.pct : 0; };
-  var comCupom = function (cent, id) { return cupomNo(id) ? Math.round(cent * (100 - pctNo(id)) / 100) : cent; };
-  // Promo da Setor VIP (Lucas, 17/11): 1 por R$ 80, 2 por R$ 150 (de 3 em diante, o preço do par). Só inteira, sem cupom. Igual a unidadePromoVipCent do servidor.
-  var vipCent = function (n) { return n === 1 ? centavos(estado.promoVip.uma) : Math.round(centavos(estado.promoVip.duas) / 2); };
-  var inteiraPistaCent = function (p) { return estado.promoVip ? vipCent(inteirasPista()) : cupomNo('pista') ? comCupom(centavos(p), 'pista') : naPromo(inteirasPista()) ? promoCent(p) : centavos(p); };
-  function totalCent() {
-    var p = setor('pista').preco, o = setor('open').preco;
-    return (p ? inteiraPistaCent(p) * inteirasPista() + comCupom(meiaCent(p), 'pista') * estado.q.pista_meia : 0) + (o ? comCupom(centavos(o), 'open') * estado.q.open_inteira : 0);
-  }
-
-  // ---------- preços / lote / estoque do painel
-  // Nunca desiste (Lucas, 24/10: voltando pro site, às vezes ficava "Valor em breve" até atualizar):
-  // o celular pausa a aba em segundo plano e corta a internet dela, e antes eram só 3 tentativas.
-  // Agora tenta até conseguir e busca de novo quando a pessoa volta pra aba ou a internet volta.
-  // "Valor em breve" só quando o painel RESPONDE sem preço; sem resposta, fica o "…".
-  // 10/11 (Lucas: de novo "Valor em breve" ao voltar pro site): uma resposta SEM NENHUM preço pode ser
-  // soluço do painel. Ela não apaga o preço da tela: confere de novo em 5 s e só aceita "em breve" depois
-  // de 3 respostas seguidas sem preço. Ficando sem preço, continua conferindo a cada 30 s, sem precisar atualizar.
-  var buscando = false, carregadoEm = 0, semPrecoSeguidas = 0;
-  function carregar() {
-    if (buscando) return;
-    buscando = true;
-    fetch(API + '/api/site/publico' + (CUPOM ? '?cupom=' + CUPOM : ''), { cache: 'no-store' })
-      .then(function (r) { if (!r.ok) throw new Error(); return r.json(); })
-      .then(function (cfg) {
-        buscando = false;
-        var temPreco = (cfg.setores || []).some(function (c) { return c.preco; });
-        if (temPreco) semPrecoSeguidas = 0;
-        else if (++semPrecoSeguidas < 3) { setTimeout(carregar, 5000); return; }
-        else setTimeout(carregar, 30000);
-        carregadoEm = Date.now();
-        estado.tentativas = 0;
-        (cfg.setores || []).forEach(function (c) {
-          var s = setor(c.id);
-          if (s) { s.preco = c.preco || null; s.restam = c.restam; s.lote = c.lote || null; } // lote do setor (19/11: "Lote Extra" só no Open Bar)
-        });
-        estado.lote = cfg.lote || null;
-        estado.copo = cfg.copo && cfg.copo.preco > 0 ? cfg.copo.preco : null;
-        estado.estacionamento = cfg.estacionamento && cfg.estacionamento.preco > 0 ? cfg.estacionamento.preco : null; // 27/11
-        estado.vendendo = !!cfg.vendendo;
-        estado.cupom = cfg.cupom && cfg.cupom.pct > 0 ? cfg.cupom : null;
-        estado.promo = !estado.cupom && cfg.promo && cfg.promo.pct > 0 ? cfg.promo : null; // cupom não soma com a promo
-        estado.promoVip = cfg.promo_vip && cfg.promo_vip.uma > 0 ? cfg.promo_vip : null;
-        // Cupom de patrocinador (URB) vale NO LUGAR da promo VIP; o cupom comum (VOLTA10) é que sai pra promo VIP.
-        if (estado.promoVip && estado.cupom && estado.cupom.setores && cupomNo('pista')) estado.promoVip = null;
-        // Cupom só de Open Bar (VOLTA10, 24/11: setores sem pista) SOMA com a promo VIP; o resto sai pra promo VIP.
-        if (estado.promoVip) { if (!(estado.cupom && estado.cupom.setores)) estado.cupom = null; estado.promo = null; } // promo VIP não soma com cupom
-        if (cupomNo('pista') || MEIA_ESGOTADA || estado.promoVip) estado.q.pista_meia = 0; // link do cupom (07/11): só Setor VIP inteira, sem meia
-        // promo desligou (ou pacote guardado inválido): o pacote volta a ser inteira comum da Pista
-        if (estado.q.pacote && !naPromo(estado.q.pacote)) { estado.q.pista_inteira = estado.q.pacote; estado.q.pacote = 0; }
-        estado.carregou = true;
-        ajustarAoEstoque();
-        montar();
-      })
-      .catch(function () {
-        // Painel não respondeu: tenta de novo (2 s, 4 s, 6 s… até 15 s), sem desistir.
-        buscando = false;
-        estado.tentativas++;
-        setTimeout(carregar, Math.min(2000 * estado.tentativas, 15000));
-      });
-    fetch(API + '/api/site/premium', { cache: 'no-store' })
-      .then(function (r) { if (!r.ok) throw new Error(); return r.json(); })
-      .then(function (p) {
-        PREMIUM.forEach(function (o) { if (p.precos && p.precos[o.cat]) o.preco = p.precos[o.cat]; });
-        premiumVendendo = !!p.vendendo;
-        montar();
-      })
-      .catch(function () { /* fica só com o WhatsApp */ });
-  }
-
-  // Se o estoque de um setor caiu abaixo do que a pessoa tinha escolhido (ou passou do teto da Pista), corta.
-  function ajustarAoEstoque() {
-    estado.setores.forEach(function (s) {
-      var lim = limite(s);
-      if (lim === null) return;
-      while (qtdSetor(s.id) > lim) {
-        if (s.id === 'pista' && estado.q.pista_meia > 0) estado.q.pista_meia--;
-        else if (s.id === 'pista' && estado.q.pacote) { estado.q.pista_inteira = estado.q.pacote - 1; estado.q.pacote = 0; }
-        else if (s.id === 'pista') estado.q.pista_inteira--;
-        else estado.q.open_inteira--;
-      }
-    });
-  }
-
-  // ---------- cartões (sempre abertos, com a quantidade dentro)
-  function linhaQtd(chave, titulo) {
-    return '<div class="opcao"><div><b>' + titulo + '</b><span data-preco="' + chave + '"></span></div>' +
-      '<button type="button" data-qtd="' + chave + '" data-d="-1" aria-label="Menos uma ' + titulo.toLowerCase() + '">−</button>' +
-      '<output data-valor="' + chave + '" aria-live="polite"></output>' +
-      '<button type="button" data-qtd="' + chave + '" data-d="1" aria-label="Mais uma ' + titulo.toLowerCase() + '">+</button></div>';
-  }
-
-  // Cartão da promo (Lucas, 23/10): "PROMO SETOR VIP — 2 de tanto por tanto…". Escolher um
-  // pacote só põe N inteiras da Pista no carrinho; o desconto vale igual pelo cartão da Pista.
-  function cartaoPromo() {
-    var s = setor('pista');
-    if (!estado.promo || !s.preco || (s.restam !== null && s.restam < estado.promo.min)) return null;
-    var pacotes = '';
-    for (var n = estado.promo.min; n <= estado.promo.max; n++) {
-      pacotes += '<button type="button" class="pacote" data-pacote="' + n + '" aria-pressed="false">' +
-        '<span class="marca" aria-hidden="true"></span>' +
-        '<span><b>' + n + ' ingressos</b><small>' + moeda(promoCent(s.preco)) + ' cada</small></span>' +
-        '<span class="de-por"><s>de ' + moeda(centavos(s.preco) * n) + '</s><span class="por">por ' + moeda(promoCent(s.preco) * n) + '</span></span>' +
-      '</button>';
-    }
-    var card = document.createElement('div');
-    card.className = 'setor setor-promo expandido';
-    card.dataset.setor = 'promo';
-    card.innerHTML =
-      '<div class="setor-topo">' +
-        '<small><span class="promo-tempo">⏳ Últimos 18 ingressos</span></small>' +
-        '<strong>Promo Setor VIP</strong>' +
-        '<span class="promo-off">' + estado.promo.pct + '%<span>OFF</span></span>' +
-        '<span class="desc">Comprando ' + estado.promo.min + ', 3 ou ' + estado.promo.max + ' ingressos da Setor VIP.</span>' +
-      '</div>' +
-      '<div class="setor-opcoes">' + pacotes +
-        '<p class="promo-regra">Válido para inteira. Meia-entrada segue no valor normal, no cartão da Setor VIP abaixo.</p>' +
-      '</div>';
-    card.querySelectorAll('[data-pacote]').forEach(function (b) {
-      b.addEventListener('click', function () { escolherPacote(Number(b.dataset.pacote)); });
-    });
-    return card;
-  }
-
-  function cabePacote(n) {
-    var s = setor('pista');
-    var outros = qtdTotal() - inteirasPista();
-    return outros + n <= QTD_MAX && estado.q.pista_meia + n <= limite(s);
-  }
-
-  function escolherPacote(n) {
-    if (estado.q.pacote === n) estado.q.pacote = 0; // tocou de novo no escolhido: tira
-    else if (cabePacote(n)) { estado.q.pacote = n; estado.q.pista_inteira = 0; }
-    atualizar();
-  }
-
-  // Copo oficial (Lucas, 09/11): só pra quem já tem ingresso; compra em /copo/, só Pix. Fica em cima da Setor VIP.
-  function cartaoCopo() {
-    if (!estado.copo || !estado.vendendo) return null;
-    var copo = document.createElement('div');
-    copo.className = 'setor setor-copo expandido';
-    copo.dataset.setor = 'copo';
-    copo.innerHTML =
-      '<div class="setor-topo"><strong>Copo oficial</strong><span class="preco">' + moeda(centavos(estado.copo)) + '</span></div>' +
-      '<div class="copo-card">' +
-        '<span class="copo-giro"><span class="giro"><img class="frente" src="/img/copo-frente.webp" alt="Copo oficial do Cê Tá Bão Fest" width="271" height="492"><img class="verso" src="/img/copo-verso.webp" alt="" width="272" height="522"></span></span>' +
-        '<div class="copo-info">' +
-          '<p class="copo-txt">Garanta o seu copo oficial e retire no dia do evento.</p>' +
-          '<p class="copo-pix">Poucas unidades</p>' +
-          '<a class="copo-comprar" href="/copo/">Comprar copo</a>' +
-        '</div>' +
-      '</div>';
-    return copo;
-  }
-
-  // Estacionamento (Lucas, 27/11): compra em /estacionamento/, só Pix, R$ 50 a vaga. Fica em cima do copo.
-  function cartaoEstacionamento() {
-    if (!estado.estacionamento || !estado.vendendo) return null;
-    var c = document.createElement('div');
-    c.className = 'setor setor-copo setor-estac expandido';
-    c.dataset.setor = 'estacionamento';
-    c.innerHTML =
-      '<div class="setor-topo"><strong>Estacionamento</strong><span class="preco">' + moeda(centavos(estado.estacionamento)) + '</span></div>' +
-      '<div class="copo-card">' +
-        '<span class="placa-p" aria-hidden="true">E</span>' +
-        '<div class="copo-info">' +
-          '<p class="copo-txt">Garanta sua vaga no estacionamento do evento. Você recebe um QR Code pra mostrar na entrada.</p>' +
-          '<p class="copo-pix">Pagamento só no Pix · por carro</p>' +
-          '<a class="copo-comprar" href="/estacionamento/">Comprar vaga</a>' +
-        '</div>' +
-      '</div>';
-    return c;
-  }
-
-  function montar() {
-    var box = $('setores');
-    box.innerHTML = '';
-    var promo = cartaoPromo();
-    if (promo) box.appendChild(promo);
-    estado.setores.forEach(function (s) {
-      if (s.id === 'pista') {
-        var estac = cartaoEstacionamento(); if (estac) box.appendChild(estac); // 27/11: em cima do copo
-        var copo = cartaoCopo(); if (copo) box.appendChild(copo);
-      }
-      var esgotado = s.restam === 0;
-      var card = document.createElement('div');
-      card.className = 'setor setor-' + s.id + (esgotado ? ' esgotado' : ' expandido');
-      card.dataset.setor = s.id;
-      card.innerHTML =
-        '<div class="setor-topo">' +
-          '<small><span class="rot">Ingresso</span>' + ((s.lote || estado.lote) ? '<span class="lote-tag">' + (s.lote || estado.lote) + '</span>' : '') + (cupomNo(s.id) && !esgotado ? '<span class="lote-tag cupom-tag">' + pctNo(s.id) + '% OFF</span>' : '') + '</small>' +
-          '<strong>' + s.nome + (s.idade ? ' <span class="idade" title="Maiores de ' + s.idade + ' anos">+' + s.idade + '</span>' : '') + '</strong>' + // classificação etária: bolinha +16/+18 ao lado do nome (Lucas, 17/11)
-          (esgotado ? '<span class="preco">Esgotado</span>'
-            : s.id === 'pista' && s.preco && estado.promoVip ? '<span class="preco"><span class="de-cupom">a partir de</span>' + moeda(centavos(estado.promoVip.uma)) + '</span>'
-            : s.preco ? '<span class="preco">' + (cupomNo(s.id) ? '<span class="de-cupom">de <s>' + moeda(centavos(s.preco)) + '</s></span>' : '') + moeda(comCupom(centavos(s.preco), s.id)) + '</span>'
-            : estado.carregou ? '<span class="preco em-breve">Valor<br>em breve</span>'
-            : '<span class="preco em-breve" aria-label="Carregando o preço">…</span>') +
-          (s.desc ? '<span class="desc">' + s.desc + '</span>' : '') +
-          (s.id === 'pista' && s.preco && estado.promoVip && !esgotado ? '<div class="promo-vip"><b>🔥 Promoção</b>' +
-            '<span><em>1 ingresso</em><s>' + moeda(centavos(s.preco)) + '</s><strong>' + moeda(centavos(estado.promoVip.uma)) + '</strong></span>' +
-            '<span><em>2 ingressos</em><s>' + moeda(centavos(s.preco) * 2) + '</s><strong>' + moeda(centavos(estado.promoVip.duas)) + '</strong></span></div>' : '') +
-          '<span class="rodape-card">' + (s.tipo ? '<span class="tipo">' + ((cupomNo(s.id) || ((estado.promoVip || MEIA_ESGOTADA) && s.id === 'pista')) && s.meia ? 'Inteira' : s.tipo) + '</span>' : '') +
-            '</span>' +
-          (!esgotado && s.restam !== null && s.restam <= 20 ? '<span class="resta">🔥 últimos ' + s.restam + '</span>' : '') +
-        '</div>' +
-        (esgotado ? '' :
-          '<div class="setor-opcoes">' +
-            (s.id === 'pista' ? linhaQtd('pista_inteira', 'Inteira') + (cupomNo('pista') || estado.promoVip || MEIA_ESGOTADA ? '' : linhaQtd('pista_meia', 'Meia-entrada')) : linhaQtd('open_inteira', 'Inteira')) +
-            (s.meia && !cupomNo('pista') && !estado.promoVip && !MEIA_ESGOTADA ? '<p class="nota-meia" data-nota-meia hidden><strong>Meia:</strong> estudante, 60+, PcD e jovem de baixa renda (ID Jovem). Permitido apenas acima de 16 anos. Documento obrigatório na entrada.</p>' : '') +
-            (s.id === 'pista' ? '<p class="nota-meia" data-nota-limite hidden><strong>Limite:</strong> até ' + PISTA_MAX + ' ingressos da Setor VIP por compra.</p>' : '') +
-          '</div>');
-      box.appendChild(card);
-    });
-
-    var cam = document.createElement('div');
-    cam.className = 'setor setor-camarote' + (estado.expandido.camarote ? ' expandido' : '');
-    cam.dataset.setor = 'camarote';
-    var reservar = function (p) {
-      return WHATSAPP_CAMAROTES
-        ? 'https://wa.me/' + WHATSAPP_CAMAROTES + '?text=' + encodeURIComponent('Oi! Quero reservar ' + p.artigo + ' ' + p.nome + ' (' + p.pessoas + ' pessoas) no Cê Tá Bão Fest.')
-        : 'https://www.instagram.com/cetabaofest/';
-    };
-    cam.innerHTML = '<button type="button" class="setor-topo" data-abrir="camarote" aria-expanded="' + estado.expandido.camarote + '">' +
-        '<small><span class="rot">Setor Premium</span></small><strong>Lounge e Mesas</strong>' +
-        '<span class="desc">Espaço reservado e exclusivo, com melhor visão para o palco.</span>' +
-        '<span class="rodape-card"><span class="tipo">Lounges e Mesa Bistrô</span><span class="abrir" data-abrir-rot></span></span>' +
-      '</button>' +
-      '<div class="setor-opcoes">' + PREMIUM.map(function (p) {
-        if (p.esgotado) {
-          return '<div class="premium premium-' + p.cat + ' esgotado"><div class="premium-topo"><b>' + p.nome + '</b><span class="premium-esgotado">Esgotado</span></div>' +
-            '<ul><li>👥 Para ' + p.pessoas + ' pessoas</li><li>🍻 ' + moeda(centavos(p.consumo)) + ' de consumação</li></ul></div>';
-        }
-        return '<div class="premium premium-' + p.cat + '"><div class="premium-topo"><b>' + p.nome + '</b>' +
-            (p.preco ? '<span class="premium-preco">' + moeda(centavos(p.preco)) + '</span>' : '') + '</div>' +
-          '<ul><li>👥 Para ' + p.pessoas + ' pessoas</li><li>🍻 ' + moeda(centavos(p.consumo)) + ' de consumação</li></ul>' +
-          (p.ultimas ? '<p class="premium-ultimas">' + p.ultimas + '</p>' : '') +
-          (premiumVendendo ? '<a class="btn btn-sol" href="/lounge/?c=' + p.cat + '">Comprar agora</a>' : '') +
-          '<a class="btn btn-zap' + (premiumVendendo ? ' secundario' : '') + '" target="_blank" rel="noopener" href="' + reservar(p) + '"><svg aria-hidden="true"><use href="#i-zap"/></svg><span>Reservar no WhatsApp</span></a></div>';
-      }).join('') + '</div>';
-    box.appendChild(cam);
-
-
-    box.querySelectorAll('[data-abrir]').forEach(function (b) {
-      b.addEventListener('click', function () {
-        var id = b.dataset.abrir;
-        estado.expandido[id] = !estado.expandido[id];
-        b.closest('.setor').classList.toggle('expandido', estado.expandido[id]);
-        b.setAttribute('aria-expanded', String(estado.expandido[id]));
-        atualizar();
-      });
-    });
-    box.querySelectorAll('[data-qtd]').forEach(function (b) {
-      b.addEventListener('click', function () { mudarQtd(b.dataset.qtd, Number(b.dataset.d)); });
-    });
-    atualizar();
-  }
-
-  function mudarQtd(chave, d) {
-    // + na inteira da Pista com um pacote escolhido: o pacote vira inteira comum e soma mais uma
-    if (chave === 'pista_inteira' && d > 0 && estado.q.pacote) { estado.q.pista_inteira = estado.q.pacote; estado.q.pacote = 0; }
-    var id = chave.indexOf('pista') === 0 ? 'pista' : 'open';
-    var s = setor(id);
-    var novo = estado.q[chave] + d;
-    if (novo < 0) return;
-    if (d > 0 && (qtdTotal() >= QTD_MAX || (limite(s) !== null && qtdSetor(id) >= limite(s)))) return;
-    estado.q[chave] = novo;
-    atualizar();
-  }
-
-  function atualizar() {
-    var total = qtdTotal();
-    var rotCam = document.querySelector('.setor-camarote [data-abrir-rot]');
-    if (rotCam) rotCam.textContent = estado.expandido.camarote ? 'Fechar' : 'Ver opções';
-    estado.setores.forEach(function (s) {
-      var card = document.querySelector('.setor[data-setor="' + s.id + '"]');
-      if (!card) return;
-      // com ingresso escolhido: ✓ (o pacote da promo não conta aqui, ele marca só o cartão da promo)
-      card.classList.toggle('aberto', (s.id === 'pista' ? estado.q.pista_inteira + estado.q.pista_meia : qtdSetor(s.id)) > 0);
-      card.querySelectorAll('[data-preco]').forEach(function (e) {
-        var meia = e.dataset.preco === 'pista_meia';
-        if (e.dataset.preco === 'pista_inteira' && estado.promoVip && s.preco) { var nv = estado.q.pista_inteira; e.textContent = moeda(vipCent(nv || 1)) + ' cada' + (nv >= 2 ? ' 🔥' : ''); return; }
-        var promo = e.dataset.preco === 'pista_inteira' && naPromo(estado.q.pista_inteira);
-        e.textContent = s.preco ? moeda(meia ? comCupom(meiaCent(s.preco), s.id) : promo ? promoCent(s.preco) : comCupom(centavos(s.preco), s.id)) + ' cada' + (promo ? ' 🔥' : '') : estado.carregou ? 'Valor em breve' : '…';
-      });
-      card.querySelectorAll('[data-valor]').forEach(function (e) { e.textContent = estado.q[e.dataset.valor]; });
-      card.querySelectorAll('[data-d="-1"]').forEach(function (b) { b.disabled = estado.q[b.dataset.qtd] < 1; });
-      card.querySelectorAll('[data-d="1"]').forEach(function (b) { b.disabled = total >= QTD_MAX || (limite(s) !== null && qtdSetor(s.id) >= limite(s)); });
-      var nota = card.querySelector('[data-nota-meia]');
-      if (nota) nota.hidden = estado.q.pista_meia < 1;
-      var notaLimite = card.querySelector('[data-nota-limite]');
-      if (notaLimite) notaLimite.hidden = qtdSetor(s.id) < PISTA_MAX;
-    });
-
-    var cardPromo = document.querySelector('.setor-promo');
-    if (cardPromo) {
-      cardPromo.classList.toggle('aberto', estado.q.pacote > 0);
-      cardPromo.querySelectorAll('[data-pacote]').forEach(function (b) {
-        var n = Number(b.dataset.pacote);
-        b.setAttribute('aria-pressed', String(estado.q.pacote === n));
-        b.disabled = estado.q.pacote !== n && !cabePacote(n);
-      });
-    }
-
-    var partes = [];
-    // (o pacote guardado na aba pode aparecer antes da promo chegar do painel)
-    if (estado.q.pacote) partes.push('Promo Setor VIP: ' + estado.q.pacote + ' ingressos' + (estado.promo ? ' (' + estado.promo.pct + '% OFF)' : ''));
-    if (estado.q.pista_inteira) partes.push(estado.q.pista_inteira + 'x Setor VIP inteira' + (naPromo(estado.q.pista_inteira) ? ' (promo ' + estado.promo.pct + '% OFF)' : ''));
-    if (estado.q.pista_meia) partes.push(estado.q.pista_meia + 'x Setor VIP meia');
-    if (estado.q.open_inteira) partes.push(estado.q.open_inteira + 'x Open Bar');
-    var cupSet = estado.cupom && estado.cupom.setores ? [inteirasPista() && cupomNo('pista') ? pctNo('pista') + '% OFF no Setor VIP' : '', estado.q.open_inteira && cupomNo('open') ? pctNo('open') + '% OFF no Open Bar' : ''].filter(Boolean) : null;
-    if (partes.length && estado.cupom && (!cupSet || cupSet.length)) partes.push('Cupom ' + estado.cupom.codigo + ' (' + (cupSet ? cupSet.join(', ') : estado.cupom.pct + '% OFF') + ')');
-    $('linha-resumo').textContent = partes.length ? partes.join(' · ') : 'Escolha seus ingressos acima';
-    var t = totalCent();
-    $('total').textContent = total && semPreco() ? 'Em breve' : moeda(t);
-    $('barra-total').textContent = $('total').textContent;
-    $('parcela').textContent = t && !semPreco() ? 'no Pix ou no cartão à vista · ou em até ' + PARCELAS + 'x no cartão' : '';
-    $('continuar').disabled = total < 1;
-    try { sessionStorage.setItem('cetabao_carrinho', JSON.stringify(estado.q)); } catch (e) { /* tudo bem */ }
-  }
-
-  // ---------- segunda parte: checkout (dados + pagamento)
-  function irProCheckout() {
-    if (qtdTotal() < 1) return;
-    var destino = '/checkout/?pi=' + inteirasPista() + '&pm=' + estado.q.pista_meia + '&oi=' + estado.q.open_inteira;
-    // AddToCart pro Meta; espera um instante pra o evento sair antes de trocar de página.
-    if (typeof fbq !== 'function') { location.href = destino; return; }
-    try { fbq('track', 'AddToCart', { value: totalCent() / 100, currency: 'BRL', num_items: qtdTotal(), content_type: 'product' }); } catch (e) { /* tudo bem */ }
-    setTimeout(function () { location.href = destino; }, 300);
-  }
-  $('continuar').addEventListener('click', irProCheckout);
-  $('barra-comprar').addEventListener('click', function () {
-    if (qtdTotal() < 1) { $('setores').scrollIntoView({ behavior: 'smooth', block: 'start' }); return; }
-    irProCheckout();
+  // ---------- menu e atalhos (sem deixar "#..." no endereço)
+  var btn = document.getElementById('menu-btn'), menu = document.getElementById('menu');
+  var abrir = function (sim) { menu.hidden = !sim; btn.setAttribute('aria-expanded', String(sim)); btn.setAttribute('aria-label', sim ? 'Fechar menu' : 'Abrir menu'); };
+  btn.addEventListener('click', function () { abrir(menu.hidden); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !menu.hidden) { abrir(false); btn.focus(); } });
+  document.addEventListener('click', function (e) {
+    if (!menu.hidden && !(e.target.closest && e.target.closest('.faixa'))) abrir(false);
+    var a = e.target.closest && e.target.closest('a[data-ir]');
+    if (!a) { if (e.target.closest && e.target.closest('.faixa-menu a')) abrir(false); return; }
+    e.preventDefault();
+    abrir(false);
+    var alvo = document.getElementById(a.getAttribute('href').slice(1));
+    if (alvo) alvo.scrollIntoView({ behavior: 'smooth', block: 'start' });
   });
-
-  // ---------- barra fixa (Total + Comprar ingressos): fica na tela o tempo todo, pra
-  // ninguém precisar rolar até o fim pra pagar. Some só quando o total do próprio
-  // cartão de compra está visível (não repetir o mesmo botão duas vezes).
-  // Enquanto ela aparece, o botão flutuante de suporte sai (estilo.css).
-  if ('IntersectionObserver' in window) {
-    new IntersectionObserver(function (e) { $('barra').classList.toggle('escondida', e[0].isIntersecting); }, { threshold: 0.4 })
-      .observe(document.querySelector('.resumo'));
-  } else {
-    $('barra').classList.remove('escondida');
-  }
 
   // ---------- faixa de patrocinadores (JS: no Safari do iPhone o @keyframes engasgava)
   var trilha = document.querySelector('.patro-trilha');
@@ -1019,42 +378,6 @@ fbq('track', 'PageView');
       antes = agora;
       requestAnimationFrame(passo);
     })(performance.now());
-  }
-
-  ajustarAoEstoque(); // carrinho guardado na aba também respeita o teto da Pista
-  montar();
-  carregar();
-  // Voltou pra aba (ou pelo "voltar" do navegador) depois de um tempo, ou a internet voltou: busca de novo.
-  var atualizarAoVoltar = function () {
-    if (document.visibilityState === 'visible' && Date.now() - carregadoEm > 30000) carregar();
-  };
-  document.addEventListener('visibilitychange', atualizarAoVoltar);
-  window.addEventListener('pageshow', function (e) { if (e.persisted) atualizarAoVoltar(); });
-  window.addEventListener('online', carregar);
-})();
-</script>
-<script>
-/* Atalho pros ingressos sem deixar "#compra" no endereço (pedido do Lucas,
-   12/10): o link compartilhado fica só www.cetabaofest.com.br. */
-(function () {
-  var ir = function (suave, id) { var c = document.getElementById(id || 'compra'); if (c) c.scrollIntoView({ behavior: suave ? 'smooth' : 'auto', block: 'start' }); };
-  var btn = document.getElementById('menu-btn'), menu = document.getElementById('menu');
-  var abrir = function (sim) { menu.hidden = !sim; btn.setAttribute('aria-expanded', String(sim)); btn.setAttribute('aria-label', sim ? 'Fechar menu' : 'Abrir menu'); };
-  btn.addEventListener('click', function () { abrir(menu.hidden); });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !menu.hidden) { abrir(false); btn.focus(); } });
-  document.addEventListener('click', function (e) {
-    // clicou fora do menu aberto: fecha
-    if (!menu.hidden && !(e.target.closest && e.target.closest('.faixa'))) abrir(false);
-    var a = e.target.closest && e.target.closest('a[href="#compra"], a[data-ir]');
-    if (!a) return;
-    e.preventDefault();
-    abrir(false);
-    ir(true, a.getAttribute('href').slice(1));
-  });
-  // Voltou do checkout ("Alterar pedido" leva pra /#compra): rola e limpa o endereço.
-  if (location.hash === '#compra') {
-    history.replaceState(null, '', location.pathname + location.search);
-    requestAnimationFrame(function () { ir(false); });
   }
 })();
 </script>

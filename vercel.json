@@ -1,16 +1,6 @@
 {
   "redirects": [
     {
-      "source": "/blackfryday",
-      "destination": "/blackfriday/",
-      "permanent": false
-    },
-    {
-      "source": "/blackfryday/",
-      "destination": "/blackfriday/",
-      "permanent": false
-    },
-    {
       "source": "/cadastro",
       "destination": "/",
       "permanent": false
@@ -22,6 +12,116 @@
     },
     {
       "source": "/cadastro/:path+",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/checkout",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/checkout/:path*",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/lounge",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/lounge/:path*",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/loungepremium",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/loungepremium/:path*",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/copo",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/copo/:path*",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/estacionamento",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/estacionamento/:path*",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/blackfriday",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/blackfriday/:path*",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/influencer",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/influencer/:path*",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/estrelas",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/estrelas/:path*",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/pagar",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/pagar/:path*",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/cartao",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/cartao/:path*",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/blackfryday",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/blackfryday/",
       "destination": "/",
       "permanent": false
     }
