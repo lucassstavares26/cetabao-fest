@@ -148,21 +148,21 @@ fbq('track', 'PageView');
 
   /* ---------- topo: after movie ---------- */
   .hero { position: relative; background: #000; }
-  .hero-midia { position: relative; overflow: hidden; aspect-ratio: 4 / 5; background: var(--ceu-foto, #004697); }
+  .hero-midia { position: relative; overflow: hidden; aspect-ratio: 9 / 16; max-height: calc(100svh - var(--faixa-h)); margin-inline: auto; background: #000; }
   .hero-midia img, .hero-midia video, .hero-midia iframe { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border: 0; }
-  .hero-midia::after { content: ""; position: absolute; inset: auto 0 0 0; height: 46%; pointer-events: none; background: linear-gradient(180deg, rgba(180, 18, 18, 0), var(--engradado)); }
-  .selo-breve {
-    position: absolute; z-index: 2; top: 14px; left: 50%; transform: translateX(-50%) rotate(-2deg);
-    display: inline-flex; align-items: center; gap: 8px; padding: 9px 14px 8px; border-radius: 999px;
-    background: rgba(0, 0, 0, .72); border: 2px solid var(--sol); color: #fff; white-space: nowrap;
-    font: 800 14px/1 var(--estreita); letter-spacing: .14em; text-transform: uppercase;
-    -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
-  }
-  .selo-breve i { width: 0; height: 0; border-left: 10px solid var(--sol); border-top: 6px solid transparent; border-bottom: 6px solid transparent; }
-  .hero-texto { position: relative; z-index: 2; margin-top: -78px; padding: 0 var(--lado) 26px; background: linear-gradient(180deg, transparent 0 78px, var(--engradado) 78px); }
+  .hero-texto { position: relative; z-index: 2; padding: 22px var(--lado) 26px; background: var(--engradado); border-top: 4px solid var(--sol); }
   .hero-texto .rotulo { color: var(--sol); text-shadow: 0 2px 0 var(--engradado-escuro); }
   .hero-texto h1 { margin-top: 10px; font-size: clamp(40px, 13vw, 58px); color: #fff; text-shadow: 0 4px 0 var(--engradado-escuro); }
   .hero-texto p:not(.rotulo) { margin-top: 10px; font: 600 17px/1.45 var(--texto); color: #ffe3e3; }
+
+  .som {
+    position: absolute; z-index: 3; right: 12px; bottom: 14px; display: inline-flex; align-items: center; gap: 7px;
+    min-height: 44px; padding: 0 14px; border: 2px solid var(--sol); border-radius: 999px; cursor: pointer; touch-action: manipulation;
+    background: rgba(0, 0, 0, .7); color: #fff; font: 800 15px/1 var(--estreita); letter-spacing: .08em; text-transform: uppercase;
+    -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+  }
+  .som span { font-size: 17px; }
+  .som[aria-pressed="true"] { background: var(--sol); color: var(--engradado); }
 
   /* ---------- atrações (faixa vermelha) ---------- */
   .porteira .rotulo { display: block; margin-bottom: 12px; color: var(--sol-claro); }
@@ -229,13 +229,11 @@ fbq('track', 'PageView');
 </header>
 
 <main>
-  <!-- ======== TOPO: AFTER MOVIE ========
-       Quando o after movie chegar, trocar a <img> abaixo pelo vídeo e apagar o .selo-breve:
-       <video src="/video/aftermovie.mp4" poster="/img/topo-artistas.webp" autoplay muted loop playsinline></video> -->
+  <!-- ======== TOPO: AFTER MOVIE de Passos (Lucas, 02/12) ======== -->
   <section class="hero" id="inicio" aria-labelledby="t-inicio">
     <div class="hero-midia">
-      <img src="/img/topo-artistas.webp" alt="Artistas do Cê Tá Bão Fest: Henrique e Diego, Kamisa 10 e as demais atrações" width="800" height="762" fetchpriority="high">
-      <span class="selo-breve"><i aria-hidden="true"></i>After movie chegando</span>
+      <video id="aftermovie" src="/video/aftermovie.mp4" poster="/img/aftermovie-poster.webp" autoplay muted loop playsinline preload="auto" aria-label="After movie do Cê Tá Bão Fest em Passos-MG"></video>
+      <button class="som" type="button" id="som" aria-pressed="false"><span aria-hidden="true">🔇</span><b>Ativar som</b></button>
     </div>
     <div class="hero-texto">
       <p class="rotulo">Passos-MG · 28/11/2026</p>
@@ -364,6 +362,20 @@ fbq('track', 'PageView');
     var alvo = document.getElementById(a.getAttribute('href').slice(1));
     if (alvo) alvo.scrollIntoView({ behavior: 'smooth', block: 'start' });
   });
+
+  // ---------- after movie: começa mudo (regra dos navegadores); o botão liga/desliga o som
+  var video = document.getElementById('aftermovie'), som = document.getElementById('som');
+  if (video && som) {
+    som.addEventListener('click', function () {
+      var ligar = video.muted;
+      video.muted = !ligar;
+      if (ligar) { video.currentTime = 0; var p = video.play(); if (p && p.catch) p.catch(function () {}); }
+      som.setAttribute('aria-pressed', String(ligar));
+      som.querySelector('span').textContent = ligar ? '🔊' : '🔇';
+      som.querySelector('b').textContent = ligar ? 'Desligar som' : 'Ativar som';
+    });
+    var p0 = video.play(); if (p0 && p0.catch) p0.catch(function () {});
+  }
 
   // ---------- faixa de patrocinadores (JS: no Safari do iPhone o @keyframes engasgava)
   var trilha = document.querySelector('.patro-trilha');
