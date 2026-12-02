@@ -124,6 +124,56 @@
       "source": "/blackfryday/",
       "destination": "/",
       "permanent": false
+    },
+    {
+      "source": "/checkout/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/lounge/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/loungepremium/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/copo/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/estacionamento/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/blackfriday/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/influencer/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/estrelas/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/pagar/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/cartao/",
+      "destination": "/",
+      "permanent": false
     }
   ],
   "rewrites": [
