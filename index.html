@@ -133,7 +133,9 @@ fbq('track', 'PageView');
   .porteira .rotulo { display: block; margin-bottom: 14px; color: var(--sol-claro); }
 
   /* ---------- números ---------- */
-  .numeros { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 9px; padding: 0 var(--lado); background: linear-gradient(180deg, #9c0e0e 50%, var(--ceu-fundo) 50%); }
+  .numeros { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 9px; padding: 30px var(--lado) 0; background: linear-gradient(180deg, #8f0d0d 62%, var(--ceu-fundo) 62%); }
+  .secao-fim { padding-bottom: 46px; }
+  .proximas { margin-bottom: 0; }
   .numero {
     position: relative; display: grid; justify-items: center; gap: 4px; padding: 16px 4px 13px; border-radius: 16px;
     background: repeating-linear-gradient(90deg, transparent 0 15px, rgba(0, 0, 0, .04) 15px 17px), var(--sol);
@@ -274,36 +276,11 @@ fbq('track', 'PageView');
     </div>
   </div>
 
-  <section class="porteira" aria-label="Atrações de Passos">
-    <div class="nomes">
-      <span class="rotulo surge">Passaram pelo Palco 360°</span>
-      <p class="cabeca surge" style="--atraso:.08s">Henrique <span class="e-comercial">&amp;</span> Diego</p>
-      <p class="mais surge" style="--atraso:.16s">+ Kamisa 10</p>
-      <ul class="demais">
-        <li class="surge" style="--atraso:.24s">Luan e Rafael</li>
-        <li class="surge" style="--atraso:.30s">DJ Sarah Leonel</li>
-        <li class="surge" style="--atraso:.36s">DJ Dion Dion</li>
-        <li class="surge" style="--atraso:.42s">Grupo Atitude Mais</li>
-      </ul>
-    </div>
-  </section>
-
   <div class="numeros" role="list" aria-label="O Cê Tá Bão em números">
     <div class="numero surge" role="listitem" style="--r:-2deg"><b data-conta="6">6</b><span>atrações</span></div>
     <div class="numero surge" role="listitem" style="--atraso:.1s"><b data-conta="10">10</b><span>horas de festa</span></div>
     <div class="numero surge" role="listitem" style="--atraso:.2s;--r:2deg"><b data-conta="360" data-fim="°">360°</b><span>Palco</span></div>
   </div>
-
-  <section class="secao" id="o-que-e" aria-labelledby="t-o-que-e">
-    <p class="rotulo surge">O festival</p>
-    <h2 id="t-o-que-e" class="surge">O que é o Cê Tá Bão Fest</h2>
-    <p class="resumo-passos surge">Um festival com a cara do interior: <strong>sertanejo, pagode e DJ</strong> no mesmo palco, com <strong>10 horas de festa</strong> e o público em volta do show.</p>
-    <ul class="pilares">
-      <li class="pilar surge" style="--cor: var(--sol)"><i aria-hidden="true">🎤</i><div><strong>Grandes atrações</strong><p>Nomes que fazem a festa do começo ao fim, um atrás do outro.</p></div></li>
-      <li class="pilar surge" style="--cor: var(--brasa); --atraso:.1s"><i aria-hidden="true">🔥</i><div><strong>Palco 360°</strong><p>O show no centro da festa: mais proximidade, mais interação e energia por todos os lados.</p></div></li>
-      <li class="pilar surge" style="--cor: var(--open); --atraso:.2s"><i aria-hidden="true">🍻</i><div><strong>Estrutura completa</strong><p>Setor VIP, Open Bar, lounges e mesas bistrô, pra curtir do jeito que você quiser.</p></div></li>
-    </ul>
-  </section>
 
   <section class="secao" id="passos" aria-labelledby="t-passos">
     <p class="rotulo surge">A edição de Passos</p>
@@ -315,10 +292,6 @@ fbq('track', 'PageView');
       <figure class="surge" style="--g:-2deg; --atraso:.1s"><img src="/img/momento-4.webp" alt="Vista aérea da arena do Cê Tá Bão Fest lotada à noite" width="480" height="600" loading="lazy" decoding="async"><figcaption>Cê Tá Bão Fest</figcaption></figure>
       <figure class="surge" style="--g:1.8deg"><img src="/img/momento-7.webp" alt="Cantor sorrindo no palco do Cê Tá Bão Fest" width="377" height="471" loading="lazy" decoding="async"><figcaption>Henrique &amp; Diego</figcaption></figure>
       <figure class="surge" style="--g:-1.8deg; --atraso:.1s"><img src="/img/momento-8.webp" alt="Cantor com guitarra no palco do Cê Tá Bão Fest" width="362" height="453" loading="lazy" decoding="async"><figcaption>Henrique &amp; Diego</figcaption></figure>
-    </div>
-    <div class="ficha surge">
-      <div><svg aria-hidden="true"><use href="#i-agenda"/></svg><span>Quando</span><b>Sábado, 28/11/2026</b></div>
-      <div><svg aria-hidden="true"><use href="#i-local"/></svg><span>Onde</span><b>Parque de Exposições Adolpho Coelho Lemos</b></div>
     </div>
     <p class="resumo-passos surge">Foram <strong>6 atrações</strong> e <strong>10 horas de festa</strong>, com o <strong>Palco 360°</strong> no centro da arena, <strong style="color:var(--sol)">Setor VIP</strong>, <strong style="color:#6fa8ff">Open Bar</strong> e lounges e mesas bistrô de frente pro palco.</p>
   </section>
@@ -338,6 +311,17 @@ fbq('track', 'PageView');
     </div>
     <a class="btn btn-insta surge" href="https://www.instagram.com/cetabaofest/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-insta"/></svg>Seguir @cetabaofest</a>
     <small>As próximas cidades saem primeiro no nosso Instagram.</small>
+  </section>
+
+  <section class="secao secao-fim" id="o-que-e" aria-labelledby="t-o-que-e">
+    <p class="rotulo surge">O festival</p>
+    <h2 id="t-o-que-e" class="surge">O que é o Cê Tá Bão Fest</h2>
+    <p class="resumo-passos surge">Um festival com a cara do interior: <strong>sertanejo, pagode e DJ</strong> no mesmo palco, com <strong>10 horas de festa</strong> e o público em volta do show.</p>
+    <ul class="pilares">
+      <li class="pilar surge" style="--cor: var(--sol)"><i aria-hidden="true">🎤</i><div><strong>Grandes atrações</strong><p>Nomes que fazem a festa do começo ao fim, um atrás do outro.</p></div></li>
+      <li class="pilar surge" style="--cor: var(--brasa); --atraso:.1s"><i aria-hidden="true">🔥</i><div><strong>Palco 360°</strong><p>O show no centro da festa: mais proximidade, mais interação e energia por todos os lados.</p></div></li>
+      <li class="pilar surge" style="--cor: var(--open); --atraso:.2s"><i aria-hidden="true">🍻</i><div><strong>Estrutura completa</strong><p>Setor VIP, Open Bar, lounges e mesas bistrô, pra curtir do jeito que você quiser.</p></div></li>
+    </ul>
   </section>
 </main>
 
