@@ -77,14 +77,6 @@ fbq('track', 'PageView');
   }
   .faixa-menu a:not(.menu-comprar) { border: 1.5px solid rgba(255, 255, 255, .18); }
   .faixa-menu .menu-comprar { gap: 8px; background: var(--sol); color: var(--engradado); box-shadow: 0 4px 0 var(--sol-sombra); margin-bottom: 4px; }
-  .faixa-menu .menu-comprar svg { width: 22px; height: 22px; }
-  /* âncoras param logo abaixo da faixa */
-  #atracoes, #mapa, #compra, .setores { scroll-margin-top: calc(var(--faixa-h) + 10px); }
-
-  /* ---------- topo: artistas (sem a logo do cartaz — ela já está na faixa) ---------- */
-  .artistas { position: relative; overflow: hidden; background: var(--ceu-foto, #004697); }
-  .artistas img { width: 100%; }
-  .artistas::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 18%; background: linear-gradient(180deg, rgba(180, 18, 18, 0), var(--engradado)); }
   .porteira {
     padding: 4px var(--lado) 28px;
     background: repeating-linear-gradient(90deg, rgba(0, 0, 0, .08) 0 3px, transparent 3px 48px), linear-gradient(180deg, var(--engradado), #9c0e0e);
@@ -94,67 +86,15 @@ fbq('track', 'PageView');
   /* só o "&" numa fonte mais tradicional (o da Bungee ficou estranho) */
   .e-comercial { font: 800 1.12em/1 var(--estreita); vertical-align: -.02em; }
   .mais { margin-top: 6px; font: 400 clamp(19px, 6.6vw, 30px)/1 var(--placa); color: #fff; text-shadow: 0 3px 0 var(--engradado-escuro); }
-  .demais { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 9px; margin-top: 14px; padding-inline: 6px; }
-  .demais li { font: 400 clamp(11px, 3.3vw, 15px)/1.25 var(--placa); color: var(--sol); text-shadow: 0 2px 0 var(--engradado-escuro); }
-  .demais li:not(:last-child)::after { content: "/"; margin-left: 9px; color: rgba(255, 255, 255, .45); text-shadow: none; }
 
-  /* ---------- placa "10 horas de festa | Palco 360°" na emenda da faixa com a compra (21/10: compra subiu, mapa desceu) ---------- */
-  .destaque { padding: 0 var(--lado); background: linear-gradient(180deg, #9c0e0e 50%, var(--engradado) 50%); }
-  .placa-festa {
-    position: relative; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 12px;
-    padding: 18px 16px 15px; border-radius: 16px; transform: rotate(-1.5deg);
-    background: repeating-linear-gradient(90deg, transparent 0 15px, rgba(0, 0, 0, .04) 15px 17px), var(--sol);
-    color: var(--engradado); box-shadow: 0 6px 0 var(--sol-sombra), 0 18px 34px rgba(0, 0, 0, .45);
-  }
-  .placa-festa::before, .placa-festa::after { content: ""; position: absolute; top: 8px; width: 7px; height: 7px; border-radius: 50%; background: var(--sol-sombra); box-shadow: inset 0 1px 1px rgba(0, 0, 0, .35); }
-  .placa-festa::before { left: 9px; }
-  .placa-festa::after { right: 9px; }
-  .placa-festa div { display: grid; justify-items: center; gap: 5px; }
-  .placa-festa b { font: 400 clamp(21px, 6.6vw, 28px)/1 var(--placa); white-space: nowrap; }
-  .placa-festa span { font: 800 14px/1 var(--estreita); letter-spacing: .14em; text-transform: uppercase; color: var(--engradado-escuro); }
-  .placa-festa i { width: 3px; align-self: stretch; border-radius: 2px; background: var(--engradado); opacity: .35; }
-  /* ---------- mapa ---------- */
-  .mapa { padding: 34px var(--lado) 36px; background: #000; }
-  .mapa .rotulo { color: var(--sol-claro); }
-  .mapa h2 { margin-top: 8px; font-size: clamp(24px, 7vw, 30px); }
-  .mapa figure { margin-top: 18px; }
-  .mapa img { width: 100%; border-radius: 16px; }
-  .legenda { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 14px; margin-top: 16px; font: 700 14px/1.2 var(--estreita); letter-spacing: .06em; text-transform: uppercase; }
-  .legenda span { display: inline-flex; align-items: center; gap: 7px; }
-  .legenda i { width: 14px; height: 14px; border-radius: 4px; }
-  /* ---------- quando/onde ---------- */
-  .ficha { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding: 22px var(--lado) 6px; background: var(--ceu-fundo); }
-  .ficha div { display: grid; justify-items: center; align-content: start; gap: 4px; padding: 12px 8px; border-radius: 14px; background: var(--vidro); border: 1px solid var(--vidro-borda); }
-  .ficha svg { width: 18px; height: 18px; color: var(--sol); }
-  .ficha span { font: 700 11px/1 var(--estreita); letter-spacing: .16em; text-transform: uppercase; color: var(--sol-claro); }
-  .ficha b { font-weight: 600; font-size: 13.5px; line-height: 1.3; color: #fff; }
-
-  /* ---------- informações do evento ---------- */
-  .info { padding: 16px var(--lado) 44px; background: var(--ceu-fundo); }
-  .info-cartao { padding: 26px 20px 24px; border-radius: 22px; background: var(--vidro); border: 1px solid var(--vidro-borda); text-align: left; color: var(--ceu-texto); font-size: 16px; line-height: 1.6; }
-  .info-cartao h2 { font-size: clamp(20px, 5.8vw, 25px); line-height: 1.15; color: #fff; text-align: center; }
-  .info-cartao p { margin-top: 16px; }
-  .info-cartao strong { color: #fff; font-weight: 700; }
-  .info-cartao h3 { margin-top: 26px; font: 800 18px/1.2 var(--estreita); letter-spacing: .1em; text-transform: uppercase; color: var(--sol); }
-  .info-setores { list-style: none; display: grid; gap: 12px; margin-top: 12px; }
-  .info-setores li { padding: 13px 14px; border-radius: 14px; background: rgba(0, 0, 0, .18); border-left: 5px solid var(--cor); }
-  .info-setores li strong { display: block; margin-bottom: 2px; font: 400 16px/1.2 var(--placa); color: var(--cor); }
-  .info-quando { display: grid; gap: 6px; margin-top: 24px; padding-top: 20px; border-top: 1px dashed var(--vidro-borda); }
-  .info-quando p { margin: 0; }
-  .info-fecho { margin-top: 22px !important; padding: 16px; border-radius: 14px; background: var(--sol); color: var(--engradado); font: 400 16px/1.35 var(--placa); text-align: center; }
-  .ficha a { color: var(--sol-claro); }
-  /* ================= página informativa (Lucas, 02/12: venda encerrada) ================= */
+  /* ================= página informativa v2 (Lucas, 02/12: "cara mais bonita, com animações"; sem mapa; só a ROY nos créditos) ================= */
   #inicio, #o-que-e, #passos, #proximas { scroll-margin-top: calc(var(--faixa-h) + 10px); }
+  .rotulo-sol { color: var(--sol); }
 
   /* ---------- topo: after movie ---------- */
   .hero { position: relative; background: #000; }
   .hero-midia { position: relative; overflow: hidden; aspect-ratio: 9 / 16; max-height: calc(100svh - var(--faixa-h)); margin-inline: auto; background: #000; }
-  .hero-midia img, .hero-midia video, .hero-midia iframe { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border: 0; }
-  .hero-texto { position: relative; z-index: 2; padding: 22px var(--lado) 26px; background: var(--engradado); border-top: 4px solid var(--sol); }
-  .hero-texto .rotulo { color: var(--sol); text-shadow: 0 2px 0 var(--engradado-escuro); }
-  .hero-texto h1 { margin-top: 10px; font-size: clamp(40px, 13vw, 58px); color: #fff; text-shadow: 0 4px 0 var(--engradado-escuro); }
-  .hero-texto p:not(.rotulo) { margin-top: 10px; font: 600 17px/1.45 var(--texto); color: #ffe3e3; }
-
+  .hero-midia video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
   .som {
     position: absolute; z-index: 3; right: 12px; bottom: 14px; display: inline-flex; align-items: center; gap: 7px;
     min-height: 44px; padding: 0 14px; border: 2px solid var(--sol); border-radius: 999px; cursor: pointer; touch-action: manipulation;
@@ -163,47 +103,131 @@ fbq('track', 'PageView');
   }
   .som span { font-size: 17px; }
   .som[aria-pressed="true"] { background: var(--sol); color: var(--engradado); }
+  .som:not([aria-pressed="true"]) { animation: chama 2.4s ease-in-out 1.5s infinite; }
+  @keyframes chama { 0%, 100% { box-shadow: 0 0 0 0 rgba(255, 198, 26, .55); } 50% { box-shadow: 0 0 0 10px rgba(255, 198, 26, 0); } }
 
-  /* ---------- atrações (faixa vermelha) ---------- */
-  .porteira .rotulo { display: block; margin-bottom: 12px; color: var(--sol-claro); }
+  /* "Passos tremeu!" em cima da faixa vermelha, com faíscas subindo */
+  .tremeu {
+    position: relative; overflow: hidden; padding: 30px var(--lado) 30px; border-top: 4px solid var(--sol);
+    background: radial-gradient(120% 90% at 50% 0%, #d8222a, var(--engradado) 60%, #8f0d0d);
+  }
+  .tremeu .rotulo { position: relative; color: var(--sol); }
+  .tremeu h1 { position: relative; margin-top: 12px; font-size: clamp(46px, 15vw, 66px); line-height: .98; color: #fff; text-shadow: 0 5px 0 var(--engradado-escuro), 0 12px 30px rgba(0, 0, 0, .35); }
+  .tremeu h1 span { display: inline-block; }
+  .tremeu h1 .palavra { white-space: nowrap; }
+  .tremeu p { position: relative; margin: 14px auto 0; max-width: 30ch; font: 600 17.5px/1.45 var(--texto); color: #ffe3e3; }
+  .faiscas { position: absolute; inset: 0; pointer-events: none; }
+  .faiscas i { position: absolute; bottom: -10px; width: 6px; height: 6px; border-radius: 50%; background: var(--sol); box-shadow: 0 0 8px 2px rgba(255, 198, 26, .7); opacity: 0; }
 
-  /* ---------- seções com título ---------- */
-  .secao-titulo .rotulo { color: var(--sol-claro); }
-  .secao-titulo h2 { margin-top: 8px; font-size: clamp(24px, 7vw, 30px); }
-  .o-que-e { padding: 40px var(--lado) 10px; background: var(--ceu-fundo); }
-  .o-que-e .info-cartao { margin-top: 18px; }
-  .pilares { list-style: none; display: grid; gap: 12px; margin-top: 18px; }
-  .pilares li { padding: 13px 14px; border-radius: 14px; background: rgba(0, 0, 0, .18); border-left: 5px solid var(--cor); }
-  .pilares li strong { display: block; margin-bottom: 2px; font: 400 16px/1.2 var(--placa); color: var(--cor); }
+  /* ---------- faixa amarela correndo ---------- */
+  .letreiro { overflow: hidden; background: var(--sol); border-block: 3px solid var(--sol-sombra); transform: rotate(-1.2deg); margin: -6px -10px 0; position: relative; z-index: 2; box-shadow: 0 8px 18px rgba(0, 0, 0, .3); }
+  .letreiro-trilha { display: flex; width: max-content; padding: 10px 0 8px; }
+  .letreiro-trilha span { padding-right: 26px; font: 400 18px/1 var(--placa); color: var(--engradado); white-space: nowrap; }
+  .letreiro-trilha b { color: var(--ceu); }
 
-  .passos { padding: 34px 0 0; background: var(--ceu-fundo); }
-  .passos .secao-titulo { padding: 0 var(--lado); }
-  .passos .ficha { padding-top: 18px; }
-  .passos .mapa { margin-top: 22px; }
+  /* ---------- atrações ---------- */
+  .demais { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 9px; margin-top: 14px; padding-inline: 6px; }
+  .demais li { font: 400 clamp(11px, 3.3vw, 15px)/1.25 var(--placa); color: var(--sol); text-shadow: 0 2px 0 var(--engradado-escuro); }
+  .demais li:not(:last-child)::after { content: "/"; margin-left: 9px; color: rgba(255, 255, 255, .45); text-shadow: none; }
+  .porteira { padding-top: 34px; }
+  .porteira .rotulo { display: block; margin-bottom: 14px; color: var(--sol-claro); }
+
+  /* ---------- números ---------- */
+  .numeros { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 9px; padding: 0 var(--lado); background: linear-gradient(180deg, #9c0e0e 50%, var(--ceu-fundo) 50%); }
+  .numero {
+    position: relative; display: grid; justify-items: center; gap: 4px; padding: 16px 4px 13px; border-radius: 16px;
+    background: repeating-linear-gradient(90deg, transparent 0 15px, rgba(0, 0, 0, .04) 15px 17px), var(--sol);
+    color: var(--engradado); box-shadow: 0 6px 0 var(--sol-sombra), 0 16px 30px rgba(0, 0, 0, .4);
+  }
+  .numero:nth-child(1) { transform: rotate(-2deg); } .numero:nth-child(3) { transform: rotate(2deg); }
+  .numero b { font: 400 clamp(30px, 10vw, 42px)/1 var(--placa); font-variant-numeric: tabular-nums; }
+  .numero span { font: 800 13px/1.1 var(--estreita); letter-spacing: .12em; text-transform: uppercase; color: var(--engradado-escuro); }
+
+  /* ---------- seções ---------- */
+  .secao { padding: 46px var(--lado) 10px; background: var(--ceu-fundo); }
+  .secao .rotulo { color: var(--sol-claro); }
+  .secao h2 { margin-top: 8px; font-size: clamp(25px, 7.4vw, 32px); }
+  .pilares { list-style: none; display: grid; gap: 12px; margin-top: 22px; text-align: left; }
+  .pilar { display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 14px; align-items: center; padding: 16px; border-radius: 18px; background: var(--vidro); border: 1px solid var(--vidro-borda); }
+  .pilar i { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 14px; font-style: normal; font-size: 26px; background: var(--cor); box-shadow: 0 4px 0 rgba(0, 0, 0, .25); }
+  .pilar strong { display: block; font: 400 17px/1.2 var(--placa); color: #fff; }
+  .pilar p { margin-top: 4px; font-size: 15.5px; line-height: 1.45; color: var(--ceu-texto); }
+
+  /* ---------- momentos (quadros do after movie) ---------- */
+  .momentos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 22px; }
+  .momentos figure { position: relative; padding: 7px 7px 26px; border-radius: 6px; background: #fff; box-shadow: 0 10px 24px rgba(0, 0, 0, .4); transform: rotate(var(--g)); }
+  .momentos img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 3px; }
+  .momentos figcaption { position: absolute; left: 0; right: 0; bottom: 6px; font: 800 12px/1 var(--estreita); letter-spacing: .12em; text-transform: uppercase; color: var(--tinta-suave); }
+  .ficha { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 26px; }
+  .ficha div { display: grid; justify-items: center; align-content: start; gap: 4px; padding: 12px 8px; border-radius: 14px; background: var(--vidro); border: 1px solid var(--vidro-borda); }
+  .ficha svg { width: 18px; height: 18px; color: var(--sol); }
+  .ficha span { font: 700 11px/1 var(--estreita); letter-spacing: .16em; text-transform: uppercase; color: var(--sol-claro); }
+  .ficha b { font-weight: 600; font-size: 13.5px; line-height: 1.3; color: #fff; }
+  .resumo-passos { margin-top: 16px; font-size: 16px; color: var(--ceu-texto); }
+  .resumo-passos strong { color: #fff; }
 
   /* ---------- próximas cidades ---------- */
-  .proximas { padding: 44px var(--lado) 48px; background: radial-gradient(130% 90% at 50% 0%, var(--ceu-alto), var(--ceu) 55%, var(--ceu-fundo)); }
+  .proximas { position: relative; overflow: hidden; margin-top: 36px; padding: 70px var(--lado) 50px; background: radial-gradient(130% 90% at 50% 0%, var(--ceu-alto), var(--ceu) 55%, var(--ceu-fundo)); }
+  .varal { position: absolute; top: 0; left: 0; right: 0; height: 48px; }
+  .varal svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+  .varal path { fill: none; stroke: #0d1628; stroke-width: 2; vector-effect: non-scaling-stroke; }
+  .varal .lampada { fill: var(--sol); filter: drop-shadow(0 0 5px rgba(255, 198, 26, .9)); }
   .proximas .rotulo { color: var(--sol-claro); }
-  .proximas h2 { margin-top: 10px; font-size: clamp(30px, 9.4vw, 42px); color: #fff; text-shadow: 0 4px 0 rgba(0, 0, 0, .25); }
+  .proximas h2 { margin-top: 10px; font-size: clamp(32px, 10vw, 44px); color: #fff; text-shadow: 0 4px 0 rgba(0, 0, 0, .25); }
   .proximas h2 mark { background: none; color: var(--sol); }
   .proximas > p { margin-top: 14px; font-size: 17px; color: var(--ceu-texto); }
   .proximas > p strong { color: #fff; }
-  .pinos { display: flex; justify-content: center; gap: 10px; margin: 26px 0 28px; }
-  .pino { display: grid; justify-items: center; gap: 8px; width: 31%; padding: 16px 6px 14px; border-radius: 16px; background: var(--vidro); border: 1.5px dashed var(--vidro-borda); }
-  .pino svg { width: 30px; height: 30px; color: var(--sol); }
+  .rota { position: relative; margin: 30px 0 30px; }
+  .rota svg.linha { position: absolute; left: 16%; right: 16%; top: 34px; width: 68%; height: 4px; overflow: visible; }
+  .rota svg.linha line { stroke: var(--sol); stroke-width: 3; stroke-dasharray: 2 9; stroke-linecap: round; }
+  .pinos { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+  .pino { display: grid; justify-items: center; gap: 8px; padding: 14px 4px 14px; border-radius: 16px; background: rgba(0, 26, 71, .55); border: 1.5px dashed var(--vidro-borda); }
+  .pino svg { width: 34px; height: 34px; color: var(--sol); }
   .pino b { font: 400 22px/1 var(--placa); color: var(--sol); }
   .pino span { font: 800 12px/1.1 var(--estreita); letter-spacing: .12em; text-transform: uppercase; color: var(--ceu-texto); }
-  .pino.feito { border-style: solid; border-color: var(--sol); background: rgba(255, 198, 26, .14); }
+  .pino.feito { border-style: solid; border-color: var(--sol); background: rgba(255, 198, 26, .16); }
   .pino.feito b { font-size: 15px; color: #fff; }
-  .btn-insta { background: linear-gradient(90deg, #f58529, #dd2a7b 45%, #8134af 75%, #515bd4); color: #fff; box-shadow: 0 5px 0 #5a1f78, 0 14px 28px rgba(0, 0, 0, .25); }
+  .btn-insta { position: relative; overflow: hidden; background: linear-gradient(90deg, #f58529, #dd2a7b 45%, #8134af 75%, #515bd4); color: #fff; box-shadow: 0 5px 0 #5a1f78, 0 14px 28px rgba(0, 0, 0, .25); }
   .btn-insta:active { transform: translateY(3px); box-shadow: 0 2px 0 #5a1f78; }
+  .btn-insta::after { content: ""; position: absolute; top: 0; bottom: 0; left: -60%; width: 40%; background: linear-gradient(100deg, transparent, rgba(255, 255, 255, .45), transparent); transform: skewX(-18deg); }
   .proximas small { display: block; margin-top: 14px; font-size: 14px; color: var(--ceu-texto); }
 
-  /* ---------- patrocinadores ---------- */
-  .patro-titulo { padding: 18px var(--lado) 0; background: var(--faixa); font: 800 13px/1 var(--estreita); letter-spacing: .2em; text-transform: uppercase; color: var(--sol-claro); }
+  /* ---------- realização ---------- */
+  .realizacao { padding: 34px var(--lado) 30px; background: var(--faixa); }
+  .realizacao .rotulo { color: var(--sol-claro); }
+  .realizacao img { width: min(210px, 56vw); margin: 14px auto 0; }
   .rodape { padding-bottom: calc(30px + env(safe-area-inset-bottom, 0px)); }
-  .passos .info { padding-bottom: 0; }
+
+  /* ================= animações (desligadas pra quem pede menos movimento) ================= */
+  @media (prefers-reduced-motion: no-preference) {
+    .js .surge { opacity: 0; transform: translateY(26px); transition: opacity .7s ease, transform .7s cubic-bezier(.2, .8, .2, 1); transition-delay: var(--atraso, 0s); }
+    .js .surge.visto { opacity: 1; transform: none; }
+    .js .momentos figure.surge { transform: translateY(30px) rotate(0deg) scale(.94); }
+    .js .momentos figure.surge.visto { transform: rotate(var(--g)); }
+    .js .numero.surge { transform: translateY(30px) scale(.8); }
+    .js .numero.surge.visto { transform: rotate(var(--r, 0deg)); transition-timing-function: cubic-bezier(.3, 1.6, .5, 1); }
+    .tremeu h1.treme span span { animation: treme .55s cubic-bezier(.36, .07, .19, .97) both; animation-delay: calc(var(--i) * 45ms); }
+    @keyframes treme { 10%, 90% { transform: translate(-1px, 1px) rotate(-1deg); } 20%, 80% { transform: translate(3px, -2px) rotate(2deg); } 30%, 50%, 70% { transform: translate(-5px, 2px) rotate(-3deg); } 40%, 60% { transform: translate(5px, -1px) rotate(3deg); } }
+    .faiscas i { animation: sobe var(--d) linear var(--a) infinite; }
+    @keyframes sobe { 0% { transform: translate(0, 0) scale(1); opacity: 0; } 12% { opacity: 1; } 100% { transform: translate(var(--x), -260px) scale(.3); opacity: 0; } }
+    .letreiro-trilha { animation: corre 22s linear infinite; }
+    @keyframes corre { to { transform: translateX(-50%); } }
+    .varal .lampada { animation: pisca 1.8s ease-in-out infinite; animation-delay: var(--a); }
+    @keyframes pisca { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+    .rota svg.linha line { animation: anda 1.2s linear infinite; }
+    @keyframes anda { to { stroke-dashoffset: -11; } }
+    .pino:not(.feito) svg { animation: pula 2.2s ease-in-out infinite; animation-delay: var(--a, 0s); }
+    @keyframes pula { 0%, 100% { transform: translateY(0); } 18% { transform: translateY(-9px); } 32% { transform: translateY(0); } 42% { transform: translateY(-4px); } 52% { transform: translateY(0); } }
+    .pino:not(.feito) b { animation: some 2.2s ease-in-out infinite; animation-delay: var(--a, 0s); }
+    @keyframes some { 0%, 100% { opacity: 1; } 50% { opacity: .45; } }
+    .btn-insta::after { animation: brilho 3.2s ease-in-out 1s infinite; }
+    @keyframes brilho { 0% { left: -60%; } 40%, 100% { left: 130%; } }
+    .pilar i { transition: transform .3s; }
+    .pilar.visto i { animation: gira-icone .8s cubic-bezier(.3, 1.6, .5, 1) both; animation-delay: calc(var(--atraso, 0s) + .2s); }
+    @keyframes gira-icone { from { transform: rotate(-25deg) scale(.4); } to { transform: none; } }
+  }
 </style>
+<script>document.documentElement.classList.add('js');</script>
 <script src="/acesso.js" data-pagina="compra" defer></script>
 </head>
 <body>
@@ -230,113 +254,95 @@ fbq('track', 'PageView');
 
 <main>
   <!-- ======== TOPO: AFTER MOVIE de Passos (Lucas, 02/12) ======== -->
-  <section class="hero" id="inicio" aria-labelledby="t-inicio">
+  <section class="hero" id="inicio" aria-label="After movie">
     <div class="hero-midia">
       <video id="aftermovie" src="/video/aftermovie.mp4" poster="/img/aftermovie-poster.webp" autoplay muted loop playsinline preload="auto" aria-label="After movie do Cê Tá Bão Fest em Passos-MG"></video>
       <button class="som" type="button" id="som" aria-pressed="false"><span aria-hidden="true">🔇</span><b>Ativar som</b></button>
     </div>
-    <div class="hero-texto">
-      <p class="rotulo">Passos-MG · 28/11/2026</p>
-      <h1 id="t-inicio">Passos tremeu!</h1>
-      <p>Obrigado a cada um que viveu o Cê Tá Bão Fest com a gente. E isso é só o começo.</p>
-    </div>
   </section>
 
-  <section class="porteira" aria-label="Atrações de Passos">
-    <div class="nomes">
-      <span class="rotulo">Passaram pelo Palco 360°</span>
-      <p class="cabeca">Henrique <span class="e-comercial">&amp;</span> Diego</p>
-      <p class="mais">+ Kamisa 10</p>
-      <ul class="demais">
-        <li>Luan e Rafael</li>
-        <li>DJ Sarah Leonel</li>
-        <li>DJ Dion Dion</li>
-        <li>Grupo Atitude Mais</li>
-      </ul>
-    </div>
+  <section class="tremeu" aria-labelledby="t-inicio">
+    <div class="faiscas" id="faiscas" aria-hidden="true"></div>
+    <p class="rotulo">Passos-MG · 28/11/2026</p>
+    <h1 id="t-inicio" class="treme" aria-label="Passos tremeu!">Passos tremeu!</h1>
+    <p>Obrigado a cada um que viveu o Cê Tá Bão Fest com a gente. E isso é só o começo.</p>
   </section>
 
-  <div class="destaque">
-    <div class="placa-festa" role="note" aria-label="10 horas de festa, palco 360 graus">
-      <div><b>10 horas</b><span>de festa</span></div>
-      <i aria-hidden="true"></i>
-      <div><span>Palco</span><b>360°</b></div>
+  <div class="letreiro" aria-hidden="true">
+    <div class="letreiro-trilha" id="letreiro">
+      <span>Cê Tá Bão Fest ★ <b>Passos tremeu</b> ★ Palco 360° ★ <b>10 horas de festa</b> ★ Vem aí novas cidades ★</span>
     </div>
   </div>
 
-  <section class="o-que-e" id="o-que-e" aria-labelledby="t-o-que-e">
-    <div class="secao-titulo">
-      <p class="rotulo">O festival</p>
-      <h2 id="t-o-que-e">O que é o Cê Tá Bão Fest</h2>
-    </div>
-    <div class="info-cartao">
-      <p style="margin-top:0">O <strong>Cê Tá Bão Fest</strong> é um festival com a cara do interior: <strong>sertanejo, pagode e DJ</strong> no mesmo palco, com <strong>10 horas de festa</strong> e o público em volta do show.</p>
-      <ul class="pilares">
-        <li style="--cor: var(--sol)"><strong>🎤 Grandes atrações</strong>Nomes que fazem a festa do começo ao fim, um atrás do outro.</li>
-        <li style="--cor: #ff6b6b"><strong>🔥 Palco 360°</strong>O show acontece no centro da festa: mais proximidade, mais interação e energia por todos os lados.</li>
-        <li style="--cor: #6fa8ff"><strong>🍻 Estrutura completa</strong>Setor VIP, Open Bar, lounges e mesas bistrô, pra curtir do jeito que você quiser.</li>
+  <section class="porteira" aria-label="Atrações de Passos">
+    <div class="nomes">
+      <span class="rotulo surge">Passaram pelo Palco 360°</span>
+      <p class="cabeca surge" style="--atraso:.08s">Henrique <span class="e-comercial">&amp;</span> Diego</p>
+      <p class="mais surge" style="--atraso:.16s">+ Kamisa 10</p>
+      <ul class="demais">
+        <li class="surge" style="--atraso:.24s">Luan e Rafael</li>
+        <li class="surge" style="--atraso:.30s">DJ Sarah Leonel</li>
+        <li class="surge" style="--atraso:.36s">DJ Dion Dion</li>
+        <li class="surge" style="--atraso:.42s">Grupo Atitude Mais</li>
       </ul>
     </div>
   </section>
 
-  <section class="passos" id="passos" aria-labelledby="t-passos">
-    <div class="secao-titulo">
-      <p class="rotulo">A edição de Passos</p>
-      <h2 id="t-passos">Como foi em Passos-MG</h2>
+  <div class="numeros" role="list" aria-label="O Cê Tá Bão em números">
+    <div class="numero surge" role="listitem" style="--r:-2deg"><b data-conta="6">6</b><span>atrações</span></div>
+    <div class="numero surge" role="listitem" style="--atraso:.1s"><b data-conta="10">10</b><span>horas de festa</span></div>
+    <div class="numero surge" role="listitem" style="--atraso:.2s;--r:2deg"><b data-conta="360" data-fim="°">360°</b><span>Palco</span></div>
+  </div>
+
+  <section class="secao" id="o-que-e" aria-labelledby="t-o-que-e">
+    <p class="rotulo surge">O festival</p>
+    <h2 id="t-o-que-e" class="surge">O que é o Cê Tá Bão Fest</h2>
+    <p class="resumo-passos surge">Um festival com a cara do interior: <strong>sertanejo, pagode e DJ</strong> no mesmo palco, com <strong>10 horas de festa</strong> e o público em volta do show.</p>
+    <ul class="pilares">
+      <li class="pilar surge" style="--cor: var(--sol)"><i aria-hidden="true">🎤</i><div><strong>Grandes atrações</strong><p>Nomes que fazem a festa do começo ao fim, um atrás do outro.</p></div></li>
+      <li class="pilar surge" style="--cor: var(--brasa); --atraso:.1s"><i aria-hidden="true">🔥</i><div><strong>Palco 360°</strong><p>O show no centro da festa: mais proximidade, mais interação e energia por todos os lados.</p></div></li>
+      <li class="pilar surge" style="--cor: var(--open); --atraso:.2s"><i aria-hidden="true">🍻</i><div><strong>Estrutura completa</strong><p>Setor VIP, Open Bar, lounges e mesas bistrô, pra curtir do jeito que você quiser.</p></div></li>
+    </ul>
+  </section>
+
+  <section class="secao" id="passos" aria-labelledby="t-passos">
+    <p class="rotulo surge">A edição de Passos</p>
+    <h2 id="t-passos" class="surge">Como foi em Passos-MG</h2>
+    <div class="momentos">
+      <figure class="surge" style="--g:-2.5deg"><img src="/img/momento-1.webp" alt="Fogos sobre o palco e o público no Cê Tá Bão Fest em Passos" width="480" height="600" loading="lazy" decoding="async"><figcaption>Passos-MG</figcaption></figure>
+      <figure class="surge" style="--g:2deg; --atraso:.1s"><img src="/img/momento-2.webp" alt="Show no Palco 360° do Cê Tá Bão Fest" width="480" height="600" loading="lazy" decoding="async"><figcaption>Palco 360°</figcaption></figure>
+      <figure class="surge" style="--g:1.5deg"><img src="/img/momento-3.webp" alt="Cantor no palco do Cê Tá Bão Fest fazendo joinha para o público" width="480" height="600" loading="lazy" decoding="async"><figcaption>28/11/2026</figcaption></figure>
+      <figure class="surge" style="--g:-2deg; --atraso:.1s"><img src="/img/momento-4.webp" alt="Vista aérea da arena do Cê Tá Bão Fest lotada à noite" width="480" height="600" loading="lazy" decoding="async"><figcaption>Cê Tá Bão Fest</figcaption></figure>
     </div>
-    <div class="ficha">
+    <div class="ficha surge">
       <div><svg aria-hidden="true"><use href="#i-agenda"/></svg><span>Quando</span><b>Sábado, 28/11/2026</b></div>
       <div><svg aria-hidden="true"><use href="#i-local"/></svg><span>Onde</span><b>Parque de Exposições Adolpho Coelho Lemos</b></div>
     </div>
-    <div class="info">
-      <div class="info-cartao">
-        <p style="margin-top:0">Foram <strong>6 atrações</strong> e <strong>10 horas de festa</strong> no Parque de Exposições, com o <strong>Palco 360°</strong> no centro da arena e a galera em volta do começo ao fim.</p>
-        <p>Teve <strong style="color:var(--sol)">Setor VIP</strong>, <strong style="color:#6fa8ff">Open Bar</strong> com bebida à vontade e o <strong style="color:#ff6b6b">Setor Premium</strong>, com lounges e mesas bistrô de frente pro palco.</p>
-      </div>
-    </div>
-    <section class="mapa" aria-labelledby="t-mapa">
-      <p class="rotulo">A arena</p>
-      <h2 id="t-mapa">O mapa do festival</h2>
-      <figure>
-        <img src="/img/mapa-festival.webp" width="960" height="960" loading="lazy" decoding="async"
-             alt="Mapa do Cê Tá Bão Fest em Passos: Open Bar em azul à esquerda, Setor VIP em amarelo à direita e Setor Premium em vermelho embaixo, com o Palco 360° no centro.">
-      </figure>
-      <p class="legenda" aria-hidden="true">
-        <span><i style="background:var(--sol)"></i>Setor VIP</span>
-        <span><i style="background:var(--open)"></i>Open Bar</span>
-        <span><i style="background:var(--brasa)"></i>Setor Premium</span>
-      </p>
-    </section>
+    <p class="resumo-passos surge">Foram <strong>6 atrações</strong> e <strong>10 horas de festa</strong>, com o <strong>Palco 360°</strong> no centro da arena, <strong style="color:var(--sol)">Setor VIP</strong>, <strong style="color:#6fa8ff">Open Bar</strong> e lounges e mesas bistrô de frente pro palco.</p>
   </section>
 
   <section class="proximas" id="proximas" aria-labelledby="t-proximas">
-    <p class="rotulo">Vem aí</p>
-    <h2 id="t-proximas">Passos foi só <mark>o começo</mark></h2>
-    <p>O Cê Tá Bão Fest vai chegar em <strong>outras cidades</strong>. E a próxima pode ser a sua.</p>
-    <div class="pinos" aria-hidden="true">
-      <div class="pino feito"><svg><use href="#i-local"/></svg><b>Passos</b><span>28/11 ✓</span></div>
-      <div class="pino"><svg><use href="#i-local"/></svg><b>?</b><span>Em breve</span></div>
-      <div class="pino"><svg><use href="#i-local"/></svg><b>?</b><span>Em breve</span></div>
+    <div class="varal" aria-hidden="true"><svg id="varal" preserveAspectRatio="none" viewBox="0 0 100 48"></svg></div>
+    <p class="rotulo surge">Vem aí</p>
+    <h2 id="t-proximas" class="surge">Passos foi só <mark>o começo</mark></h2>
+    <p class="surge">O Cê Tá Bão Fest vai chegar em <strong>outras cidades</strong>. E a próxima pode ser a sua.</p>
+    <div class="rota surge" aria-hidden="true">
+      <svg class="linha" viewBox="0 0 100 4" preserveAspectRatio="none"><line x1="0" y1="2" x2="100" y2="2" vector-effect="non-scaling-stroke"/></svg>
+      <div class="pinos">
+        <div class="pino feito"><svg><use href="#i-local"/></svg><b>Passos</b><span>28/11 ✓</span></div>
+        <div class="pino" style="--a:.3s"><svg><use href="#i-local"/></svg><b>?</b><span>Em breve</span></div>
+        <div class="pino" style="--a:.6s"><svg><use href="#i-local"/></svg><b>?</b><span>Em breve</span></div>
+      </div>
     </div>
-    <a class="btn btn-insta" href="https://www.instagram.com/cetabaofest/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-insta"/></svg>Seguir @cetabaofest</a>
+    <a class="btn btn-insta surge" href="https://www.instagram.com/cetabaofest/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-insta"/></svg>Seguir @cetabaofest</a>
     <small>As próximas cidades saem primeiro no nosso Instagram.</small>
   </section>
 </main>
 
-<p class="patro-titulo">Quem fez acontecer</p>
-<div class="patro">
-  <span class="sr">Realização: Headlab Entretenimento e Roy Entretenimento. Apoio: Brahma e M2. Promoção: Ind 90.9 FM e Jovem Pan FM Passos 96.9. Patrocinador oficial: URB Mobilidade.</span>
-  <div class="patro-trilha" aria-hidden="true">
-    <img class="grande" src="/img/patro-realizacao.webp" alt="" height="114" loading="lazy" decoding="async">
-    <img class="grande" src="/img/patro-apoio.webp" alt="" height="114" loading="lazy" decoding="async">
-    <img class="grande" src="/img/patro-promocao.webp" alt="" height="114" loading="lazy" decoding="async">
-    <img class="grande" src="/img/patro-urb.webp" alt="" height="114" loading="lazy" decoding="async">
-    <img class="grande" src="/img/patro-realizacao.webp" alt="" height="114" loading="lazy" decoding="async">
-    <img class="grande" src="/img/patro-apoio.webp" alt="" height="114" loading="lazy" decoding="async">
-    <img class="grande" src="/img/patro-promocao.webp" alt="" height="114" loading="lazy" decoding="async">
-    <img class="grande" src="/img/patro-urb.webp" alt="" height="114" loading="lazy" decoding="async">
-  </div>
-</div>
+<section class="realizacao" aria-label="Realização">
+  <p class="rotulo">Realização</p>
+  <img src="/img/roy-branca.webp" alt="ROY Entretenimento" width="520" height="198" loading="lazy" decoding="async">
+</section>
 
 <footer class="rodape">
   <nav class="redes" aria-label="Redes sociais">
@@ -348,6 +354,8 @@ fbq('track', 'PageView');
 
 <script>
 (function () {
+  var calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
   // ---------- menu e atalhos (sem deixar "#..." no endereço)
   var btn = document.getElementById('menu-btn'), menu = document.getElementById('menu');
   var abrir = function (sim) { menu.hidden = !sim; btn.setAttribute('aria-expanded', String(sim)); btn.setAttribute('aria-label', sim ? 'Fechar menu' : 'Abrir menu'); };
@@ -377,19 +385,54 @@ fbq('track', 'PageView');
     var p0 = video.play(); if (p0 && p0.catch) p0.catch(function () {});
   }
 
-  // ---------- faixa de patrocinadores (JS: no Safari do iPhone o @keyframes engasgava)
-  var trilha = document.querySelector('.patro-trilha');
-  if (trilha && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    var desloc = 0, antes = null;
-    (function passo(agora) {
-      if (antes !== null) {
-        var dt = Math.min((agora - antes) / 1000, 0.1);
-        var metade = trilha.scrollWidth / 2;
-        if (metade > 0) { desloc = (desloc + 55 * dt) % metade; trilha.style.transform = 'translateX(' + (-desloc) + 'px)'; }
-      }
-      antes = agora;
-      requestAnimationFrame(passo);
-    })(performance.now());
+  // ---------- "Passos tremeu!": cada letra treme (de novo a cada 5 s) + faíscas subindo
+  var h1 = document.getElementById('t-inicio');
+  var i_ = 0;
+  h1.innerHTML = h1.textContent.split(' ').map(function (p) { return '<span class="palavra" aria-hidden="true">' + p.split('').map(function (c) { return '<span style="--i:' + (i_++) + '">' + c + '</span>'; }).join('') + '</span>'; }).join(' ');
+  if (!calmo) {
+    setInterval(function () { h1.classList.remove('treme'); void h1.offsetWidth; h1.classList.add('treme'); }, 5000);
+    var f = document.getElementById('faiscas'), html = '';
+    for (var k = 0; k < 18; k++) {
+      html += '<i style="left:' + (Math.random() * 100).toFixed(1) + '%;--x:' + ((Math.random() - .5) * 80).toFixed(0) + 'px;--d:' + (2.6 + Math.random() * 2.4).toFixed(2) + 's;--a:' + (Math.random() * 4).toFixed(2) + 's;width:' + (3 + Math.random() * 5).toFixed(1) + 'px;height:' + (3 + Math.random() * 5).toFixed(1) + 'px"></i>';
+    }
+    f.innerHTML = html;
+  }
+
+  // ---------- letreiro: repete o texto pra correr sem emenda
+  var let_ = document.getElementById('letreiro');
+  let_.innerHTML = let_.innerHTML + let_.innerHTML + let_.innerHTML + let_.innerHTML;
+
+  // ---------- varal de lâmpadas das próximas cidades
+  var varal = document.getElementById('varal'), v = '<path d="M-2 6 Q 25 34 50 14 T 102 8"/>';
+  // pontos em cima das duas curvas do fio: (-2,6)→(50,14) com controle (25,34) e (50,14)→(102,8) com controle (75,-6)
+  var bez = function (a, c, b, t) { return (1 - t) * (1 - t) * a + 2 * (1 - t) * t * c + t * t * b; };
+  for (var n = 1; n < 14; n++) {
+    var s = n / 14 * 2, seg = s <= 1, t = seg ? s : s - 1;
+    var x = seg ? bez(-2, 25, 50, t) : bez(50, 75, 102, t);
+    var y = seg ? bez(6, 34, 14, t) : bez(14, -6, 8, t);
+    v += '<ellipse class="lampada" cx="' + x.toFixed(1) + '" cy="' + (y + 4).toFixed(1) + '" rx=".9" ry="3.4" style="--a:' + (n % 4 * .4).toFixed(1) + 's"/>';
+  }
+  varal.innerHTML = v;
+
+  // ---------- aparece ao rolar + números contando
+  var contar = function (b) {
+    var fim = +b.getAttribute('data-conta'), suf = b.getAttribute('data-fim') || '', t0 = null;
+    if (calmo) return;
+    (function passo(t) { if (!t0) t0 = t; var p = Math.min((t - t0) / 1100, 1); b.textContent = Math.round(fim * (1 - Math.pow(1 - p, 3))) + suf; if (p < 1) requestAnimationFrame(passo); })(performance.now());
+  };
+  var itens = document.querySelectorAll('.surge');
+  if ('IntersectionObserver' in window && !calmo) {
+    var obs = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        e.target.classList.add('visto');
+        var b = e.target.querySelector('[data-conta]'); if (b) contar(b);
+        obs.unobserve(e.target);
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+    itens.forEach(function (el) { obs.observe(el); });
+  } else {
+    itens.forEach(function (el) { el.classList.add('visto'); });
   }
 })();
 </script>
