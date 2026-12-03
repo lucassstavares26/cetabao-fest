@@ -158,6 +158,7 @@ fbq('track', 'PageView');
   /* ---------- momentos (quadros do after movie) ---------- */
   .momentos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 22px; }
   .momentos figure { position: relative; padding: 7px 7px 26px; border-radius: 6px; background: #fff; box-shadow: 0 10px 24px rgba(0, 0, 0, .4); transform: rotate(var(--g)); }
+  .momentos figure:last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 6px); }
   .momentos img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 3px; }
   .momentos figcaption { position: absolute; left: 0; right: 0; bottom: 6px; font: 800 12px/1 var(--estreita); letter-spacing: .12em; text-transform: uppercase; color: var(--tinta-suave); }
   .ficha { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 26px; }
@@ -290,8 +291,9 @@ fbq('track', 'PageView');
       <figure class="surge" style="--g:2deg; --atraso:.1s"><img src="/img/momento-5.webp" alt="Público em frente ao Palco 360° do Cê Tá Bão Fest, no fim de tarde" width="391" height="489" loading="lazy" decoding="async"><figcaption>Passos-MG</figcaption></figure>
       <figure class="surge" style="--g:1.5deg"><img src="/img/momento-6.webp" alt="Artista no palco do Cê Tá Bão Fest com o boné do festival" width="372" height="465" loading="lazy" decoding="async"><figcaption>Kamisa 10</figcaption></figure>
       <figure class="surge" style="--g:-2deg; --atraso:.1s"><img src="/img/momento-4.webp" alt="Vista aérea da arena do Cê Tá Bão Fest lotada à noite" width="480" height="600" loading="lazy" decoding="async"><figcaption>Cê Tá Bão Fest</figcaption></figure>
-      <figure class="surge" style="--g:1.8deg"><img src="/img/momento-7.webp" alt="Cantor sorrindo no palco do Cê Tá Bão Fest" width="377" height="471" loading="lazy" decoding="async"><figcaption>Henrique &amp; Diego</figcaption></figure>
+      <figure class="surge" style="--g:1.8deg"><img src="/img/momento-9.webp" alt="Moça de bota em frente ao Palco 360° do Cê Tá Bão Fest durante o dia" width="480" height="600" loading="lazy" decoding="async"><figcaption>Antes do show</figcaption></figure>
       <figure class="surge" style="--g:-1.8deg; --atraso:.1s"><img src="/img/momento-8.webp" alt="Cantor com guitarra no palco do Cê Tá Bão Fest" width="362" height="453" loading="lazy" decoding="async"><figcaption>Henrique &amp; Diego</figcaption></figure>
+      <figure class="surge" style="--g:2deg"><img src="/img/momento-10.webp" alt="Quatro amigas de chapéu de cowboy juntando as mãos à noite no Cê Tá Bão Fest" width="480" height="600" loading="lazy" decoding="async"><figcaption>Só alegria</figcaption></figure>
     </div>
     <p class="resumo-passos surge">Foram <strong>6 atrações</strong> e <strong>10 horas de festa</strong>, com o <strong>Palco 360°</strong> no centro da arena, <strong style="color:var(--sol)">Setor VIP</strong>, <strong style="color:#6fa8ff">Open Bar</strong> e lounges e mesas bistrô de frente pro palco.</p>
   </section>
