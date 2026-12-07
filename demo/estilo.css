@@ -1,0 +1,212 @@
+/* Cê Tá Bão Fest — base visual compartilhada (compra e página do pedido).
+   Mesmas cores e fontes do cartaz: céu azul, sol amarelo, engradado vermelho. */
+:root {
+  --ceu: #003c86;
+  --ceu-alto: #0b52ad;
+  --ceu-fundo: #002560;
+  --ceu-noite: #001a47;
+  --faixa: #2164a6;
+  --sol: #ffc61a;
+  --sol-claro: #ffe07a;
+  --sol-sombra: #a67c00;
+  --brasa: #e3262d;
+  --engradado: #b41212;
+  --engradado-escuro: #7d0b0b;
+  --open: #1557d6;
+  --open-escuro: #0a3796;
+  --tinta: #0b1d45;
+  --tinta-suave: #4a5b85;
+  --campo-borda: #d5dcec;
+  --campo-fundo: #f5f7fc;
+  --campo-rotulo: #7d8aa8;
+  --ceu-texto: #d6e2fb;
+  --verde: #1e9e4d;
+  --verde-escuro: #157a3b;
+  --vidro: rgba(255, 255, 255, .08);
+  --vidro-borda: rgba(255, 255, 255, .16);
+  --placa: 'Bungee', 'Arial Black', Impact, sans-serif;
+  --estreita: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+  --texto: 'Barlow', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --lado: 20px;
+  color-scheme: light;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+[hidden] { display: none !important; }
+/* sem zoom de pinça nem de dois toques (pedido do Lucas, 18/10; o iPhone também precisa do sem-zoom.js) */
+html { background: var(--ceu-noite); scroll-behavior: smooth; -webkit-text-size-adjust: 100%; touch-action: pan-x pan-y; }
+body {
+  max-width: 480px; margin-inline: auto; min-height: 100vh;
+  background: var(--ceu); color: #fff;
+  font: 400 16.5px/1.55 var(--texto); text-align: center;
+  -webkit-font-smoothing: antialiased; -webkit-tap-highlight-color: transparent;
+  overflow-x: clip; box-shadow: 0 0 80px rgba(0, 0, 0, .4);
+}
+img { display: block; max-width: 100%; height: auto; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+h1, h2, h3 { font-family: var(--placa); font-weight: 400; line-height: 1.06; text-wrap: balance; }
+p { text-wrap: pretty; }
+.rotulo { font: 800 13px/1 var(--estreita); letter-spacing: .2em; text-transform: uppercase; }
+a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid var(--sol); outline-offset: 3px; }
+
+/* ---------- botões ---------- */
+.btn {
+  display: flex; align-items: center; justify-content: center; gap: 10px;
+  width: 100%; min-height: 60px; padding: 16px 20px; border: 0; border-radius: 16px;
+  font: 800 20px/1 var(--estreita); letter-spacing: .06em; text-transform: uppercase;
+  text-decoration: none; cursor: pointer; touch-action: manipulation;
+  transition: transform .15s, box-shadow .15s, opacity .2s;
+}
+.btn svg { width: 24px; height: 24px; flex: none; }
+.btn-sol { background: var(--sol); color: var(--engradado); box-shadow: 0 5px 0 var(--sol-sombra), 0 14px 28px rgba(0, 0, 0, .2); }
+.btn-sol:active { transform: translateY(3px); box-shadow: 0 2px 0 var(--sol-sombra), 0 8px 16px rgba(0, 0, 0, .2); }
+.btn-zap { background: var(--verde); color: #fff; box-shadow: 0 5px 0 var(--verde-escuro), 0 14px 28px rgba(0, 0, 0, .2); }
+.btn-zap:active { transform: translateY(3px); box-shadow: 0 2px 0 var(--verde-escuro), 0 8px 16px rgba(0, 0, 0, .2); }
+.btn-linha { background: transparent; color: #fff; border: 2px solid var(--vidro-borda); min-height: 52px; font-size: 17px; }
+/* aviso embaixo do "Baixar ingressos em PDF" (ingresso-pdf.js) */
+.pdf-aviso { margin: 0; font-size: 13.5px; line-height: 1.45; color: var(--ceu-texto); text-align: center; }
+.pdf-aviso strong { color: #fff; }
+.btn-linha:disabled { opacity: .6; cursor: wait; }
+.btn:disabled { cursor: progress; opacity: .8; }
+.girando { width: 20px; height: 20px; flex: none; border: 3px solid rgba(180, 18, 18, .25); border-top-color: currentColor; border-radius: 50%; animation: gira .8s linear infinite; }
+@keyframes gira { to { transform: rotate(360deg); } }
+
+/* ---------- topo: varal + logo ---------- */
+.topo { background: linear-gradient(180deg, var(--ceu-alto), var(--ceu) 78%); padding-bottom: 6px; }
+.varal { position: relative; height: 60px; }
+.varal svg { position: absolute; inset: 0; width: 100%; height: 60px; overflow: visible; }
+.varal path { fill: none; stroke: #0d1628; stroke-width: 2; vector-effect: non-scaling-stroke; }
+.varal i {
+  position: absolute; left: var(--x); top: var(--y);
+  width: 13px; height: 17px; margin: 3px 0 0 -6.5px;
+  border-radius: 50% 50% 46% 46% / 42% 42% 58% 58%;
+  background: radial-gradient(circle at 50% 62%, #fffbe6 0 18%, #ffd95a 45%, #f3a800 100%);
+  box-shadow: 0 0 12px 4px rgba(255, 200, 40, .55), 0 0 34px 10px rgba(255, 170, 0, .2);
+  animation: brilho 3.4s ease-in-out infinite; animation-delay: var(--d, 0s);
+}
+.varal i::before { content: ""; position: absolute; top: -5px; left: 50%; width: 7px; height: 6px; margin-left: -3.5px; background: #16181d; border-radius: 1px 1px 2px 2px; }
+@keyframes brilho { 0%, 100% { opacity: 1; } 50% { opacity: .8; } }
+.logo { width: 170px; margin: -6px auto 0; filter: drop-shadow(0 8px 18px rgba(0, 0, 0, .45)); }
+.chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 14px; padding-inline: var(--lado); }
+.chip {
+  display: inline-flex; align-items: center; gap: 7px; padding: 9px 14px;
+  border-radius: 999px; background: var(--vidro); border: 1px solid var(--vidro-borda);
+  font: 700 14px/1 var(--estreita); letter-spacing: .1em; text-transform: uppercase; color: #fff;
+}
+.chip svg { width: 15px; height: 15px; color: var(--sol); }
+
+/* ---------- cartão branco ---------- */
+.cartao {
+  position: relative; padding: 32px 18px 22px;
+  border-radius: 24px; background: #fff; color: var(--tinta);
+  box-shadow: 0 8px 0 var(--engradado-escuro), 0 26px 50px rgba(0, 0, 0, .3);
+  scroll-margin-top: 14px;
+}
+.etiqueta {
+  position: absolute; top: -16px; left: 50%; transform: translateX(-50%) rotate(-2deg);
+  white-space: nowrap; padding: 9px 14px 7px; border-radius: 8px;
+  font: 400 14px/1 var(--placa); color: var(--engradado); background: var(--sol);
+  box-shadow: 0 3px 0 var(--sol-sombra);
+}
+
+/* ---------- patrocinadores + rodapé ---------- */
+.patro { position: relative; overflow: hidden; background: var(--faixa); padding: 14px 0; }
+.patro-trilha { display: flex; align-items: center; width: max-content; gap: 36px; }
+.patro-trilha img { flex: none; height: 30px; width: auto; }
+.patro-trilha img.grande { height: 46px; }
+.rodape { padding: 26px var(--lado) calc(96px + env(safe-area-inset-bottom, 0px)); background: var(--ceu-fundo); color: #9fb2da; font-size: 14px; }
+.redes { display: flex; justify-content: center; gap: 12px; margin-bottom: 14px; }
+.redes a { width: 46px; height: 46px; display: grid; place-items: center; border-radius: 50%; background: var(--vidro); color: #fff; }
+.redes svg { width: 20px; height: 20px; }
+
+@media (min-width: 1000px) { html { zoom: 1.2; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  html { scroll-behavior: auto; }
+}
+
+/* ---------- ingresso (pedido, ingresso enviado e impressão) ---------- */
+.ingresso {
+  position: relative; overflow: hidden; border-radius: 22px; background: #fff; color: var(--tinta); text-align: center;
+  box-shadow: 0 8px 0 var(--engradado-escuro), 0 22px 44px rgba(0, 0, 0, .3); break-inside: avoid;
+  --recorte: var(--ceu);
+}
+.ing-topo {
+  display: flex; align-items: center; gap: 12px; padding: 14px 16px; text-align: left;
+  background: linear-gradient(160deg, var(--ceu-alto), var(--ceu) 55%, var(--ceu-fundo)); color: #fff;
+}
+.ing-topo img { width: 78px; flex: none; filter: drop-shadow(0 3px 0 rgba(0, 0, 0, .25)); }
+.ing-evento { display: grid; gap: 2px; min-width: 0; }
+.ing-evento b { font: 400 19px/1.05 var(--placa); color: var(--sol); }
+.ing-evento span { font-size: 13.5px; line-height: 1.3; color: var(--ceu-texto); }
+.ing-setor { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; padding: 11px 16px; border-bottom: 4px solid var(--engradado); }
+.ingresso.pista .ing-setor { background: var(--sol); color: #3b2300; }
+.ingresso.open .ing-setor { background: var(--open); color: #fff; }
+.ingresso.camarote .ing-setor { background: var(--engradado); color: #fff; border-bottom-color: var(--sol); }
+.ingresso.mesa .ing-setor { background: var(--verde); color: #fff; }
+.ing-setor .faixa-setor { font: 400 20px/1 var(--placa); }
+.ing-setor .meia-tag { padding: 4px 8px 3px; border-radius: 6px; background: var(--brasa); color: #fff; font: 800 12px/1 var(--estreita); letter-spacing: .1em; }
+.ing-setor .num { margin-left: auto; font: 800 13px/1 var(--estreita); letter-spacing: .12em; text-transform: uppercase; opacity: .8; }
+.ingresso .picote { position: relative; margin: 18px 0 0; border-top: 2px dashed #dbe2ef; }
+.ingresso .picote::before, .ingresso .picote::after { content: ""; position: absolute; top: -12px; width: 22px; height: 22px; border-radius: 50%; background: var(--recorte); }
+.ingresso .picote::before { left: -11px; }
+.ingresso .picote::after { right: -11px; }
+.ingresso .ing-qr { width: 230px; height: 230px; margin: 16px auto 0; image-rendering: pixelated; }
+.ingresso .codigo { margin-top: 6px; font: 700 16px/1 ui-monospace, Menlo, Consolas, monospace; letter-spacing: .16em; color: var(--tinta); }
+.ingresso .rot-titular { margin-top: 14px; font: 800 11.5px/1 var(--estreita); letter-spacing: .18em; text-transform: uppercase; color: var(--campo-rotulo); }
+.ingresso .titular { margin: 4px 16px 0; font: 700 18px/1.25 var(--texto); color: var(--tinta); text-transform: uppercase; }
+.ingresso.invalido .ing-qr { opacity: .15; }
+.ingresso .selo { margin-top: 10px; font: 800 16px/1 var(--estreita); letter-spacing: .1em; text-transform: uppercase; }
+/* copo oficial comprado junto (09/11): aparece no próprio ingresso */
+.ingresso .ing-copo { display: flex; align-items: center; gap: 10px; margin: 14px 16px 0; padding: 8px 12px 8px 8px; border-radius: 12px; background: #fff4c2; border: 2px solid var(--sol); text-align: left; }
+.ingresso .ing-copo .copo-giro { width: 30px; } /* copo girando: ver .copo-giro no fim */
+.ingresso .ing-copo b { display: block; font: 800 16px/1.1 var(--estreita); letter-spacing: .05em; text-transform: uppercase; color: var(--ceu); }
+.ingresso .ing-copo span { display: block; margin-top: 2px; font-size: 12.5px; line-height: 1.3; color: var(--tinta-suave); }
+.ingresso .ing-rodape { margin-top: 16px; padding: 10px 16px; background: var(--campo-fundo); border-top: 1px solid #e3e8f3; font-size: 12.5px; color: var(--tinta-suave); }
+
+@media print {
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  @page { margin: 12mm; }
+  html, body { background: #fff !important; box-shadow: none !important; max-width: none; zoom: 1; }
+  .nao-imprime { display: none !important; }
+  .ingresso { --recorte: #fff; width: 340px; margin: 0 auto 16px; box-shadow: none; border: 1.5px solid #c9d3e6; }
+  .ingresso .picote::before, .ingresso .picote::after { border: 1.5px solid #c9d3e6; }
+}
+
+/* ---------- botão de suporte (WhatsApp) — suporte.js ---------- */
+.suporte-flutuante {
+  position: fixed; z-index: 30; right: max(14px, calc(50vw - 240px + 14px)); bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+  display: flex; align-items: center; gap: 8px; padding: 11px 16px 11px 13px; border-radius: 999px;
+  background: #25d366; color: #fff; text-decoration: none; font: 800 15px/1 var(--estreita); letter-spacing: .05em; text-transform: uppercase;
+  box-shadow: 0 6px 0 #128c4a, 0 12px 24px rgba(0, 0, 0, .35); transition: bottom .25s ease, transform .15s;
+}
+.suporte-flutuante svg { width: 22px; height: 22px; flex: none; }
+.suporte-flutuante:active { transform: translateY(3px); }
+/* Página de compra: sobe quando a barra de pagamento aparece no rodapé. */
+/* Com a barra de Total + Comprar na tela, o botão de suporte sai (pedido do Lucas, 12/10). */
+.barra:not(.escondida) ~ .suporte-flutuante { opacity: 0; pointer-events: none; transform: translateY(12px); }
+.suporte-inline {
+  display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 50px; padding: 12px 16px; border-radius: 14px;
+  border: 2px solid #25d366; color: #128c4a; background: #fff; text-decoration: none; font: 800 16px/1 var(--estreita); letter-spacing: .05em; text-transform: uppercase;
+}
+.suporte-inline svg { width: 22px; height: 22px; flex: none; color: #25d366; }
+.suporte-flutuante.suporte-escondido { opacity: 0; pointer-events: none; transform: translateY(12px); }
+.suporte-flutuante { transition: bottom .25s ease, transform .2s, opacity .2s; }
+@media print { .suporte-flutuante, .suporte-inline { display: none !important; } }
+
+/* Aviso de quem recebe o Pix: o banco mostra "ROY ENTRETENIMENTO" e alguns alertam golpe em recebedor novo */
+.pix-recebedor { margin-top: 14px; padding: 12px 14px; border-radius: 12px; background: #eaf7ef; border: 1.5px solid #9fd8b4; color: var(--tinta); font-size: 14.5px; line-height: 1.4; text-align: left; }
+.pix-recebedor strong { color: var(--verde-escuro); }
+
+/* Copo oficial recortado girando: frente → vira → verso → vira (Lucas, 09/11). Usado na página
+   inicial, no checkout, na página /copo/ e no ingresso. A largura vem de quem usa (.copo-giro { width }).
+   Marcação: <span class="copo-giro"><span class="giro"><img class="frente" …><img class="verso" …></span></span> */
+.copo-giro { display: block; flex: none; perspective: 600px; }
+.copo-giro .giro { display: block; position: relative; width: 100%; aspect-ratio: 272 / 522; transform-style: preserve-3d; animation: copo-gira 7s ease-in-out infinite; }
+.copo-giro img { position: absolute; top: 0; left: 0; width: 100%; height: auto; border-radius: 0; -webkit-backface-visibility: hidden; backface-visibility: hidden; filter: drop-shadow(0 6px 8px rgba(11, 29, 69, .22)); }
+.copo-giro .verso { transform: rotateY(180deg); }
+@keyframes copo-gira { 0%, 38% { transform: rotateY(0deg); } 50%, 88% { transform: rotateY(180deg); } 100% { transform: rotateY(360deg); } }
+@media (prefers-reduced-motion: reduce) { .copo-giro .giro { animation: none; } }
+/* PDF do ingresso (ingresso-pdf.js marca a cópia da página): copo parado, de frente */
+.pdf-captura .copo-giro .giro { animation: none; transform: none; }
+.pdf-captura .copo-giro .verso { display: none; }
+.pdf-captura .copo-giro img { filter: none; }

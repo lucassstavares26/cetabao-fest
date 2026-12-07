@@ -7,3 +7,4 @@ Disallow: /pagar/
 Disallow: /cartao/
 Disallow: /blackfriday/
 Disallow: /blackfryday
+Disallow: /demo/
