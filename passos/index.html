@@ -219,6 +219,25 @@
   .car-pontos i.atual { background: var(--sol); transform: scale(1.3); }
 
   /* ---------- 10. fim ---------- */
+  /* rota das próximas cidades (a mesma do site, pedido do Lucas 14/12) */
+  .rota { position: relative; width: min(100%, 560px); margin: 30px auto 6px; }
+  .rota svg.linha { position: absolute; left: 16%; right: 16%; top: 34px; width: 68%; height: 4px; overflow: visible; }
+  .rota svg.linha line { stroke: var(--sol); stroke-width: 3; stroke-dasharray: 2 9; stroke-linecap: round; }
+  .pinos { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+  .pino { display: grid; justify-items: center; gap: 8px; padding: 14px 4px; border-radius: 16px; background: rgba(0, 26, 71, .55); border: 1.5px dashed rgba(255, 255, 255, .16); }
+  .pino svg { width: 34px; height: 34px; color: var(--sol); }
+  .pino b { font: 400 22px/1 var(--placa); color: var(--sol); }
+  .pino span { font: 800 12px/1.1 var(--estreita); letter-spacing: .12em; text-transform: uppercase; color: var(--ceu-texto); }
+  .pino.feito { border-style: solid; border-color: var(--sol); background: rgba(255, 198, 26, .16); }
+  .pino.feito b { font-size: 15px; color: #fff; }
+  @media (prefers-reduced-motion: no-preference) {
+    .rota svg.linha line { animation: anda 1.2s linear infinite; }
+    @keyframes anda { to { stroke-dashoffset: -11; } }
+    .pino:not(.feito) svg { animation: pula 2.2s ease-in-out infinite; animation-delay: var(--d, 0s); }
+    @keyframes pula { 0%, 100% { transform: translateY(0); } 18% { transform: translateY(-9px); } 32% { transform: translateY(0); } 42% { transform: translateY(-4px); } 52% { transform: translateY(0); } }
+    .pino:not(.feito) b { animation: some 2.2s ease-in-out infinite; animation-delay: var(--d, 0s); }
+    @keyframes some { 0%, 100% { opacity: 1; } 50% { opacity: .45; } }
+  }
   .fim { text-align: center; }
   .fim .texto { margin-inline: auto; }
   .fim .titulo { font-size: clamp(40px, 11vw, 92px); }
@@ -241,12 +260,12 @@
   }
 </style>
 <script>document.documentElement.classList.add('js');</script>
-<script src="/caixas.js" defer></script>
 </head>
 <body>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-insta" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></symbol>
+  <symbol id="i-local" viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="2.6" fill="currentColor"/></symbol>
   <symbol id="i-seta" viewBox="0 0 24 24"><path d="M12 4v15M5 12l7 7 7-7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
 </svg>
 
@@ -352,8 +371,15 @@
     <div class="miolo">
       <p class="rotulo sobe">Passos foi só o começo</p>
       <h2 id="s10" class="titulo sobe" style="--a:.05s">Em breve <mark>2 edição!</mark></h2>
-      <p class="texto sobe" style="--a:.1s">Obrigado a cada um que viveu o Cê Tá Bão Fest com a gente. A próxima cidade sai primeiro no nosso Instagram.</p>
-      <div class="pilha" data-pilha="v|a z|z v a|a v z v"></div>
+      <p class="texto sobe" style="--a:.1s">O Cê Tá Bão Fest vai chegar em <strong>outras cidades</strong>. E a próxima pode ser a sua.</p>
+      <div class="rota sobe" style="--a:.18s" aria-hidden="true">
+        <svg class="linha" viewBox="0 0 100 4" preserveAspectRatio="none"><line x1="0" y1="2" x2="100" y2="2" vector-effect="non-scaling-stroke"/></svg>
+        <div class="pinos">
+          <div class="pino feito"><svg><use href="#i-local"/></svg><b>Passos</b><span>28/11 ✓</span></div>
+          <div class="pino" style="--d:.3s"><svg><use href="#i-local"/></svg><b>?</b><span>Em breve</span></div>
+          <div class="pino" style="--d:.6s"><svg><use href="#i-local"/></svg><b>?</b><span>Em breve</span></div>
+        </div>
+      </div>
       <div class="botoes sobe" style="--a:.2s">
         <a class="btn btn-insta" href="https://www.instagram.com/cetabaofest/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-insta"/></svg>@cetabaofest</a>
         <a class="btn btn-site" href="/">Site oficial</a>
