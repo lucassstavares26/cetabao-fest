@@ -194,6 +194,10 @@ fbq('track', 'PageView');
   .btn-insta::after { content: ""; position: absolute; top: 0; bottom: 0; left: -60%; width: 40%; background: linear-gradient(100deg, transparent, rgba(255, 255, 255, .45), transparent); transform: skewX(-18deg); }
   .proximas small { display: block; margin-top: 14px; font-size: 14px; color: var(--ceu-texto); }
 
+  /* ---------- caixas de cerveja (Lucas, 14/12: base CAIXAS.png; desenho e animação em /caixas.js) ---------- */
+  .tremeu .pilha { --largura: 290px; position: relative; margin-top: 24px; margin-bottom: -30px; } /* em pé em cima da faixa amarela */
+  .proximas .pilha { --largura: 320px; margin-top: 30px; margin-bottom: -50px; }
+
   /* ---------- realização ---------- */
   .realizacao { padding: 34px var(--lado) 30px; background: var(--faixa); }
   .realizacao .rotulo { color: var(--sol-claro); }
@@ -231,6 +235,7 @@ fbq('track', 'PageView');
 </style>
 <script>document.documentElement.classList.add('js');</script>
 <script src="/acesso.js" data-pagina="compra" defer></script>
+<script src="/caixas.js" defer></script>
 </head>
 <body>
 
@@ -268,6 +273,7 @@ fbq('track', 'PageView');
     <p class="rotulo">Vem aí · Cê Tá Bão Fest</p>
     <h1 id="t-inicio" class="treme" aria-label="Em breve, 2 edição!">Em breve 2 edição!</h1>
     <p>Obrigado a cada um que viveu o Cê Tá Bão Fest em Passos. A segunda edição já está sendo preparada. Fique de olho!</p>
+    <div class="pilha" data-pilha="z a|a z a"></div>
   </section>
 
   <div class="letreiro" aria-hidden="true">
@@ -306,6 +312,7 @@ fbq('track', 'PageView');
     </div>
     <a class="btn btn-insta surge" href="https://www.instagram.com/cetabaofest/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-insta"/></svg>Seguir @cetabaofest</a>
     <small>As próximas cidades saem primeiro no nosso Instagram.</small>
+    <div class="pilha" data-pilha="v a|a v z v"></div>
   </section>
 
   <section class="secao secao-fim" id="o-que-e" aria-labelledby="t-o-que-e">

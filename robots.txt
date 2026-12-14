@@ -8,3 +8,4 @@ Disallow: /cartao/
 Disallow: /blackfriday/
 Disallow: /blackfryday
 Disallow: /demo/
+Disallow: /passos/

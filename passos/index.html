@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Cê Tá Bão Fest em Passos · Apresentação</title>
+<!-- Apresentação de como foi a 1ª edição (Lucas, 14/12). Link separado, fora do Google. -->
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Como foi o Cê Tá Bão Fest em Passos-MG, 28/11/2026: atrações, Palco 360°, estrutura e a galera.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.cetabaofest.com.br/passos/">
+<meta property="og:title" content="Cê Tá Bão Fest em Passos · Apresentação">
+<meta property="og:description" content="Como foi a 1ª edição do Cê Tá Bão Fest, em Passos-MG.">
+<meta property="og:image" content="https://www.cetabaofest.com.br/passos/img/compartilhar.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.cetabaofest.com.br/passos/img/compartilhar.jpg">
+<meta name="theme-color" content="#001a47">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" type="image/png" href="/img/favicon.png">
+<link rel="apple-touch-icon" href="/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="/sem-zoom.js"></script>
+<style>
+  :root {
+    --ceu: #003c86; --ceu-alto: #0b52ad; --ceu-fundo: #002560; --ceu-noite: #001a47;
+    --sol: #ffc61a; --sol-claro: #ffe07a; --sol-sombra: #a67c00;
+    --brasa: #e3262d; --engradado: #b41212; --engradado-escuro: #7d0b0b;
+    --open: #1a5fd8; --ceu-texto: #d6e2fb; --tinta-suave: #4a5b85;
+    --placa: 'Bungee', 'Arial Black', Impact, sans-serif;
+    --estreita: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+    --texto: 'Barlow', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    --lado: clamp(20px, 5vw, 64px);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { background: var(--ceu-noite); scroll-snap-type: y proximity; scroll-behavior: smooth; -webkit-text-size-adjust: 100%; touch-action: pan-x pan-y; }
+  body { color: #fff; font: 400 17px/1.55 var(--texto); -webkit-font-smoothing: antialiased; overflow-x: clip; }
+  img, video { display: block; max-width: 100%; height: auto; }
+  h1, h2, h3 { font-family: var(--placa); font-weight: 400; line-height: 1.02; text-wrap: balance; }
+  p { text-wrap: pretty; }
+  .rotulo { font: 800 14px/1 var(--estreita); letter-spacing: .22em; text-transform: uppercase; color: var(--sol); }
+  a:focus-visible, button:focus-visible { outline: 3px solid var(--sol); outline-offset: 3px; }
+
+  /* ---------- barra de cima: logo + progresso ---------- */
+  .topo { position: fixed; z-index: 50; top: 0; left: 0; right: 0; display: flex; align-items: center; justify-content: space-between; padding: 10px var(--lado); pointer-events: none; }
+  .topo img { width: auto; height: 40px; filter: drop-shadow(0 2px 6px rgba(0, 0, 0, .5)); pointer-events: auto; }
+  .contador { font: 800 15px/1 var(--estreita); letter-spacing: .14em; color: #fff; padding: 8px 12px; border-radius: 999px; background: rgba(0, 26, 71, .7); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); font-variant-numeric: tabular-nums; }
+  .contador b { color: var(--sol); }
+  .progresso { position: fixed; z-index: 51; top: 0; left: 0; height: 4px; width: 100%; background: var(--sol); transform-origin: 0 50%; transform: scaleX(var(--p, 0)); transition: transform .3s; }
+
+  /* pontinhos de navegação (telas grandes) */
+  .pontos { position: fixed; z-index: 50; right: 18px; top: 50%; transform: translateY(-50%); display: none; flex-direction: column; gap: 10px; }
+  .pontos button { width: 12px; height: 12px; border-radius: 50%; border: 2px solid #fff; background: transparent; cursor: pointer; opacity: .6; transition: transform .2s, background .2s, opacity .2s; }
+  .pontos button[aria-current="true"] { background: var(--sol); border-color: var(--sol); opacity: 1; transform: scale(1.35); }
+  .proximo { position: fixed; z-index: 50; right: 16px; bottom: 16px; width: 54px; height: 54px; border-radius: 50%; border: 0; display: grid; place-items: center; cursor: pointer; background: var(--sol); color: var(--engradado); box-shadow: 0 4px 0 var(--sol-sombra), 0 10px 24px rgba(0, 0, 0, .35); transition: opacity .3s, transform .2s; }
+  .proximo svg { width: 26px; height: 26px; }
+  .proximo:active { transform: translateY(3px); }
+  .proximo[hidden] { display: grid; opacity: 0; pointer-events: none; }
+  @media (min-width: 900px) { .pontos { display: flex; } .proximo { right: 50px; bottom: 26px; } }
+
+  /* ---------- slide ---------- */
+  .slide { position: relative; min-height: 100vh; min-height: 100svh; scroll-snap-align: start; display: grid; align-items: center; padding: 84px var(--lado) 90px; overflow: hidden; }
+  .miolo { position: relative; z-index: 2; width: 100%; max-width: 1120px; margin-inline: auto; }
+  .duas { display: grid; gap: 34px; align-items: center; }
+  @media (min-width: 900px) { .duas { grid-template-columns: 1fr 1.05fr; gap: 60px; } .duas.invertido > :first-child { order: 2; } }
+  .titulo { margin-top: 12px; font-size: clamp(36px, 9.5vw, 72px); text-shadow: 0 5px 0 rgba(0, 0, 0, .28); }
+  .titulo mark { background: none; color: var(--sol); }
+  .texto { margin-top: 18px; max-width: 34em; font-size: clamp(17px, 2.1vw, 20px); color: var(--ceu-texto); }
+  .texto strong { color: #fff; }
+  .fundo-azul { background: radial-gradient(120% 80% at 50% 0%, var(--ceu-alto), var(--ceu) 50%, var(--ceu-fundo)); }
+  .fundo-noite { background: radial-gradient(120% 90% at 50% 10%, #0a3a8a, var(--ceu-noite) 65%); }
+  .fundo-vermelho { background: repeating-linear-gradient(90deg, rgba(0, 0, 0, .07) 0 3px, transparent 3px 56px), radial-gradient(120% 90% at 50% 0%, #d42027, var(--engradado) 55%, #6e0a0a); }
+
+  /* foto estilo polaroid (mesma cara do site) */
+  .polaroid { position: relative; padding: 7px 7px 30px; border-radius: 6px; background: #fff; box-shadow: 0 14px 30px rgba(0, 0, 0, .45); transform: rotate(var(--g, 0deg)); }
+  .polaroid img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 3px; background: #ccd; }
+  .polaroid figcaption { position: absolute; left: 0; right: 0; bottom: 8px; text-align: center; font: 800 13px/1 var(--estreita); letter-spacing: .12em; text-transform: uppercase; color: var(--tinta-suave); }
+
+  /* ---------- 1. capa ---------- */
+  .capa { text-align: center; align-items: end; padding-bottom: 40px; }
+  .capa-fundo { position: absolute; inset: 0; background: #000 url(/passos/img/aerea-noite.webp) center / cover no-repeat; }
+  @media (min-width: 900px) { .capa-fundo { background-image: url(/passos/img/cidade.webp); } }
+  .capa-fundo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0, 26, 71, .35) 0%, rgba(0, 26, 71, .55) 40%, var(--ceu-noite) 92%); }
+  .capa .logo { width: min(300px, 70vw, 32vh); height: auto; margin: 0 auto; filter: drop-shadow(0 6px 18px rgba(0, 0, 0, .5)); }
+  .capa h1 { margin-top: 18px; font-size: clamp(34px, 9vw, 74px); text-shadow: 0 5px 0 rgba(0, 0, 0, .35); }
+  .capa h1 mark { background: none; color: var(--sol); }
+  .capa .sub { margin-top: 14px; font: 800 clamp(17px, 2.4vw, 22px)/1.2 var(--estreita); letter-spacing: .12em; text-transform: uppercase; color: var(--ceu-texto); }
+  .capa .pilha { --largura: min(440px, 52vh); margin-top: 30px; }
+
+  /* ---------- 2. Passos tremeu ---------- */
+  .tremeu { padding: 0; align-items: end; }
+  .tremeu-foto { position: absolute; inset: 0; }
+  .tremeu-foto img { width: 100%; height: 100%; object-fit: cover; }
+  @media (min-width: 900px) { .tremeu-foto { display: grid; grid-template-columns: 1fr 1fr; } }
+  .tremeu-foto img + img { display: none; }
+  @media (min-width: 900px) { .tremeu-foto img + img { display: block; } }
+  .tremeu-foto::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0, 0, 0, 0) 35%, rgba(90, 5, 5, .85) 75%, #5a0505); }
+  .tremeu .miolo { padding: 0 var(--lado) 100px; text-align: center; }
+  .tremeu h2 { font-size: clamp(54px, 16vw, 130px); color: #fff; text-shadow: 0 6px 0 var(--engradado-escuro), 0 14px 34px rgba(0, 0, 0, .4); }
+  .tremeu h2 span { display: inline-block; }
+  .tremeu .texto { margin-inline: auto; color: #ffe3e3; }
+  @media (prefers-reduced-motion: no-preference) {
+    .tremeu.ativo h2 span span { animation: treme .55s cubic-bezier(.36, .07, .19, .97) both; animation-delay: calc(var(--i) * 45ms + .3s); }
+    @keyframes treme { 10%, 90% { transform: translate(-1px, 1px) rotate(-1deg); } 20%, 80% { transform: translate(2px, -1px) rotate(1deg); } 30%, 50%, 70% { transform: translate(-3px, 2px) rotate(-2deg); } 40%, 60% { transform: translate(3px, -2px) rotate(2deg); } }
+  }
+
+  /* ---------- 3. o festival (ficha) ---------- */
+  .ficha { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .ficha div { --c: var(--engradado); --d: var(--engradado-escuro); position: relative; padding: 16px 14px 14px; border-radius: 12px; background: var(--c); box-shadow: 0 5px 0 var(--d), 0 14px 26px rgba(0, 0, 0, .3); transform: rotate(var(--r, 0deg)); }
+  .ficha div::before { content: ""; position: absolute; left: 50%; top: 8px; width: 36%; height: 6px; transform: translateX(-50%); border-radius: 4px; background: var(--d); opacity: .8; } /* alça da caixa */
+  .ficha .amarela { --c: var(--sol); --d: var(--sol-sombra); color: var(--engradado); }
+  .ficha .azul { --c: var(--open); --d: #0a2f80; }
+  .ficha .larga { grid-column: 1 / -1; }
+  .ficha span { display: block; margin-top: 8px; font: 800 13px/1 var(--estreita); letter-spacing: .16em; text-transform: uppercase; opacity: .85; }
+  .ficha b { display: block; margin-top: 6px; font: 400 clamp(17px, 2.3vw, 22px)/1.15 var(--placa); }
+  .cidade-faixa { margin-top: 18px; border-radius: 12px; overflow: hidden; box-shadow: 0 14px 30px rgba(0, 0, 0, .4); }
+  .cidade-faixa img { width: 100%; aspect-ratio: 16 / 7; object-fit: cover; }
+
+  /* ---------- 4. atrações ---------- */
+  .lineup { display: grid; gap: 8px; margin-top: 24px; list-style: none; }
+  .lineup li { display: flex; align-items: center; gap: 12px; padding: 12px 16px; border-radius: 12px; background: rgba(255, 255, 255, .08); border: 1px solid rgba(255, 255, 255, .16); font: 400 clamp(18px, 2.4vw, 24px)/1.1 var(--placa); }
+  .lineup li i { flex: none; width: 30px; height: 30px; display: grid; place-items: center; border-radius: 8px; background: var(--sol); color: var(--engradado); font: 400 15px/1 var(--placa); font-style: normal; }
+  .lineup li.destaque { background: var(--sol); color: var(--engradado); border-color: var(--sol); box-shadow: 0 5px 0 var(--sol-sombra); }
+  .lineup li.destaque i { background: var(--engradado); color: var(--sol); }
+  .trio { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; align-items: start; }
+  .trio .polaroid:nth-child(2) { margin-top: 34px; }
+  .trio .polaroid figcaption { font-size: clamp(9px, 2.5vw, 13px); letter-spacing: .05em; white-space: nowrap; }
+
+  /* ---------- 5. palco 360 ---------- */
+  .palco-fotos { display: grid; grid-template-columns: 1.2fr 1fr; gap: 14px; align-items: center; }
+  .palco-fotos .polaroid:last-child { margin-top: 60px; }
+
+  /* ---------- 6. estrutura ---------- */
+  .mapa-foto { border-radius: 14px; overflow: hidden; border: 4px solid #fff; box-shadow: 0 16px 34px rgba(0, 0, 0, .45); }
+  .mapa-foto img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
+  .setores { display: grid; gap: 10px; margin-top: 22px; list-style: none; }
+  .setores li { display: grid; grid-template-columns: 10px 1fr; gap: 0 14px; padding: 14px 16px; border-radius: 12px; background: rgba(0, 26, 71, .5); border: 1px solid rgba(255, 255, 255, .14); }
+  .setores li::before { content: ""; grid-row: 1 / 3; border-radius: 5px; background: var(--cor); }
+  .setores b { font: 400 18px/1.15 var(--placa); color: var(--cor); }
+  .setores span { margin-top: 3px; font-size: 15.5px; line-height: 1.4; color: var(--ceu-texto); }
+
+  /* ---------- 7. parede de caixas ---------- */
+  .caixas-slide { background: #3a0808; }
+  .caixas-slide > .parede { position: absolute; inset: -20px; opacity: .3; filter: saturate(.85); --col: 6; }
+  @media (min-width: 900px) { .caixas-slide > .parede { --col: 12; } }
+  .caixas-slide::after { content: ""; position: absolute; inset: 0; z-index: 1; background: radial-gradient(90% 70% at 50% 50%, rgba(40, 4, 4, .55), rgba(40, 4, 4, .9)); }
+  .mosaico { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+  .mosaico .polaroid { padding-bottom: 7px; }
+  .mosaico .polaroid:nth-child(2), .mosaico .polaroid:nth-child(5) { margin-top: 26px; }
+  .mosaico .polaroid:nth-child(4), .mosaico .polaroid:nth-child(5), .mosaico .polaroid:nth-child(6) { margin-top: -6px; }
+  .caixas-slide .rotulo { color: var(--sol); }
+
+  /* ---------- 8. a galera ---------- */
+  .galera { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 30px; }
+  @media (min-width: 700px) { .galera { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+  .galera .polaroid:nth-child(even) { margin-top: 22px; }
+  .centro { text-align: center; }
+  .centro .texto { margin-inline: auto; }
+
+  /* ---------- 9. after movie ---------- */
+  .video { position: relative; width: min(100%, 360px); margin: 0 auto; aspect-ratio: 9 / 16; border-radius: 18px; overflow: hidden; background: #000; border: 4px solid var(--sol); box-shadow: 0 6px 0 var(--sol-sombra), 0 20px 40px rgba(0, 0, 0, .5); }
+  .video video { width: 100%; height: 100%; object-fit: cover; }
+  .som { position: absolute; z-index: 3; right: 10px; top: 10px; display: inline-flex; align-items: center; gap: 7px; min-height: 42px; padding: 0 14px; border: 2px solid var(--sol); border-radius: 999px; cursor: pointer; background: rgba(0, 0, 0, .7); color: #fff; font: 800 15px/1 var(--estreita); letter-spacing: .08em; text-transform: uppercase; }
+  .som[aria-pressed="true"] { background: var(--sol); color: var(--engradado); }
+
+  /* ---------- 10. fim ---------- */
+  .fim { text-align: center; }
+  .fim .texto { margin-inline: auto; }
+  .fim .titulo { font-size: clamp(40px, 11vw, 92px); }
+  .fim .pilha { --largura: 520px; margin-top: 34px; }
+  .botoes { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 30px; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 56px; padding: 14px 24px; border-radius: 14px; font: 800 19px/1 var(--estreita); letter-spacing: .06em; text-transform: uppercase; text-decoration: none; transition: transform .15s; }
+  .btn svg { width: 22px; height: 22px; }
+  .btn:active { transform: translateY(3px); }
+  .btn-insta { background: linear-gradient(90deg, #f58529, #dd2a7b 45%, #8134af 75%, #515bd4); color: #fff; box-shadow: 0 5px 0 #5a1f78, 0 14px 28px rgba(0, 0, 0, .25); }
+  .btn-site { background: var(--sol); color: var(--engradado); box-shadow: 0 5px 0 var(--sol-sombra), 0 14px 28px rgba(0, 0, 0, .25); }
+
+  /* ---------- aparece ao chegar no slide ---------- */
+  @media (prefers-reduced-motion: no-preference) {
+    .js .sobe { opacity: 0; transform: translateY(34px); transition: opacity .6s ease, transform .7s cubic-bezier(.2, .8, .2, 1); transition-delay: var(--a, 0s); }
+    .js .polaroid.sobe { transform: translateY(40px) rotate(0deg) scale(.92); }
+    .js .ativo .sobe { opacity: 1; transform: none; }
+    .js .ativo .polaroid.sobe { transform: rotate(var(--g, 0deg)); }
+    .js .ficha div.sobe { transform: translateY(40px) scale(.9); }
+    .js .ativo .ficha div.sobe { transform: rotate(var(--r, 0deg)); transition-timing-function: ease, cubic-bezier(.3, 1.5, .55, 1); }
+  }
+</style>
+<script>document.documentElement.classList.add('js');</script>
+<script src="/caixas.js" defer></script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-insta" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></symbol>
+  <symbol id="i-seta" viewBox="0 0 24 24"><path d="M12 4v15M5 12l7 7 7-7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<div class="progresso" id="progresso" aria-hidden="true"></div>
+<header class="topo">
+  <a href="/" aria-label="Site do Cê Tá Bão Fest"><img src="/img/logo-horizontal.webp" alt="Cê Tá Bão Fest" width="243" height="96"></a>
+  <span class="contador" id="contador" aria-hidden="true"><b>01</b> / 10</span>
+</header>
+<nav class="pontos" id="pontos" aria-label="Partes da apresentação"></nav>
+<button class="proximo" id="proximo" type="button" aria-label="Próxima parte"><svg aria-hidden="true"><use href="#i-seta"/></svg></button>
+
+<main>
+  <!-- 1. CAPA -->
+  <section class="slide capa" data-nome="Capa" aria-labelledby="s1">
+    <div class="capa-fundo" aria-hidden="true"></div>
+    <div class="miolo">
+      <img class="logo sobe" src="/img/logo.webp" alt="Cê Tá Bão Fest">
+      <h1 id="s1" class="sobe" style="--a:.1s">Como foi o Cê Tá Bão Fest em <mark>Passos</mark></h1>
+      <p class="sub sobe" style="--a:.2s">1ª edição · Passos-MG · 28/11/2026</p>
+      <div class="pilha" data-pilha="a z a|v a z v"></div>
+    </div>
+  </section>
+
+  <!-- 2. PASSOS TREMEU -->
+  <section class="slide tremeu" data-nome="Passos tremeu" aria-labelledby="s2">
+    <div class="tremeu-foto" aria-hidden="true">
+      <img src="/passos/img/fogos.webp" alt="" width="464" height="764" loading="lazy" decoding="async">
+      <img src="/passos/img/fogos-2.webp" alt="" width="469" height="786" loading="lazy" decoding="async">
+    </div>
+    <div class="miolo">
+      <p class="rotulo sobe">Sábado, 28 de novembro de 2026</p>
+      <h2 id="s2" class="titulo" aria-label="Passos tremeu!">Passos tremeu!</h2>
+      <p class="texto sobe" style="--a:.2s">Fogos, Palco 360° e uma noite inteira de festa no <strong>Parque de Exposições de Passos</strong>.</p>
+    </div>
+  </section>
+
+  <!-- 3. O FESTIVAL -->
+  <section class="slide fundo-azul" data-nome="O festival" aria-labelledby="s3">
+    <div class="miolo duas">
+      <div>
+        <p class="rotulo sobe">O festival</p>
+        <h2 id="s3" class="titulo sobe" style="--a:.05s">Do sertanejo ao <mark>pagodinho</mark></h2>
+        <p class="texto sobe" style="--a:.1s">Com aquele toque de música boa que não deixa ninguém parado. O Cê Tá Bão Fest reúne diferentes estilos, grandes shows e uma experiência única em um <strong>palco 360°</strong>.</p>
+      </div>
+      <div>
+        <div class="ficha">
+          <div class="amarela sobe" style="--r:-1.5deg; --a:.1s"><span>Quando</span><b>Sábado, 28/11 · a partir das 16h</b></div>
+          <div class="sobe" style="--r:1.2deg; --a:.18s"><span>Onde</span><b>Parque de Exposições · Passos-MG</b></div>
+          <div class="azul sobe" style="--r:1deg; --a:.26s"><span>Duração</span><b>10 horas de festa</b></div>
+          <div class="amarela sobe" style="--r:-1deg; --a:.34s"><span>No palco</span><b>6 atrações</b></div>
+        </div>
+        <figure class="cidade-faixa sobe" style="--a:.4s"><img src="/passos/img/cidade.webp" alt="Vista aérea de Passos com o Parque de Exposições e a estrutura do festival" width="1600" height="900" loading="lazy" decoding="async"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. ATRAÇÕES -->
+  <section class="slide fundo-noite" data-nome="Atrações" aria-labelledby="s4">
+    <div class="miolo duas">
+      <div>
+        <p class="rotulo sobe">No palco</p>
+        <h2 id="s4" class="titulo sobe" style="--a:.05s">6 atrações, <mark>uma atrás da outra</mark></h2>
+        <ol class="lineup">
+          <li class="destaque sobe" style="--a:.1s"><i>1</i>Henrique &amp; Diego</li>
+          <li class="sobe" style="--a:.16s"><i>2</i>Kamisa 10</li>
+          <li class="sobe" style="--a:.22s"><i>3</i>Luan &amp; Rafael</li>
+          <li class="sobe" style="--a:.28s"><i>4</i>Grupo Atitude Mais</li>
+          <li class="sobe" style="--a:.34s"><i>5</i>DJ Sarah Leonel</li>
+          <li class="sobe" style="--a:.4s"><i>6</i>DJ Dion Dion</li>
+        </ol>
+      </div>
+      <div class="trio">
+        <figure class="polaroid sobe" style="--g:-2.5deg; --a:.15s"><img src="/passos/img/hd-guitarra.webp" alt="Cantor com guitarra no palco" width="356" height="554" loading="lazy" decoding="async"><figcaption>Henrique &amp; Diego</figcaption></figure>
+        <figure class="polaroid sobe" style="--g:2deg; --a:.25s"><img src="/passos/img/kamisa.webp" alt="Artista de boné do festival no palco" width="366" height="541" loading="lazy" decoding="async"><figcaption>Kamisa 10</figcaption></figure>
+        <figure class="polaroid sobe" style="--g:-1.5deg; --a:.35s"><img src="/passos/img/hd-palco.webp" alt="Cantor sorrindo no palco" width="371" height="522" loading="lazy" decoding="async"><figcaption>Henrique &amp; Diego</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. PALCO 360 -->
+  <section class="slide fundo-azul" data-nome="Palco 360°" aria-labelledby="s5">
+    <div class="miolo duas invertido">
+      <div>
+        <p class="rotulo sobe">O diferencial</p>
+        <h2 id="s5" class="titulo sobe" style="--a:.05s">Palco <mark>360°</mark></h2>
+        <p class="texto sobe" style="--a:.1s">O show no centro da festa: mais proximidade, mais interação e energia <strong>por todos os lados</strong>. De qualquer ponto da arena, o público estava de frente pro palco.</p>
+      </div>
+      <div class="palco-fotos">
+        <figure class="polaroid sobe" style="--g:-2deg; --a:.1s"><img src="/passos/img/aerea-cima.webp" alt="Vista de cima: o palco no meio da arena cercado pelo público" width="564" height="741" loading="lazy" decoding="async"><figcaption>Vista de cima</figcaption></figure>
+        <figure class="polaroid sobe" style="--g:2.5deg; --a:.22s"><img src="/passos/img/aerea-noite.webp" alt="Palco iluminado no centro da arena lotada à noite" width="466" height="690" loading="lazy" decoding="async"><figcaption>Arena à noite</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. ESTRUTURA -->
+  <section class="slide fundo-noite" data-nome="Estrutura" aria-labelledby="s6">
+    <div class="miolo duas">
+      <div>
+        <p class="rotulo sobe">Estrutura</p>
+        <h2 id="s6" class="titulo sobe" style="--a:.05s">Pra curtir do <mark>seu jeito</mark></h2>
+        <ul class="setores">
+          <li class="sobe" style="--cor: var(--sol); --a:.1s"><b>Setor VIP</b><span>A pista em volta do Palco 360°.</span></li>
+          <li class="sobe" style="--cor: #6fa8ff; --a:.17s"><b>Open Bar</b><span>Cerveja, vodka, energético, gin, tônica, água e refrigerante.</span></li>
+          <li class="sobe" style="--cor: #ff5a5f; --a:.24s"><b>Lounges e Mesas Bistrô</b><span>Lounges Ouro, Prata e Bronze e mesas bistrô, de frente pro palco.</span></li>
+          <li class="sobe" style="--cor: #ffe07a; --a:.31s"><b>Setor Premium</b><span>Espaço reservado e exclusivo, com a melhor visão do show.</span></li>
+        </ul>
+      </div>
+      <figure class="mapa-foto sobe" style="--a:.15s"><img src="/passos/img/estrutura.webp" alt="Vista aérea de dia: palco, lounges e setores montados no Parque de Exposições" width="1600" height="900" loading="lazy" decoding="async"></figure>
+    </div>
+  </section>
+
+  <!-- 7. PAREDE DE CAIXAS -->
+  <section class="slide caixas-slide" data-nome="Parede de caixas" aria-labelledby="s7">
+    <div class="parede" data-parede="12x10"></div>
+    <div class="miolo duas">
+      <div>
+        <p class="rotulo sobe">O cenário das fotos</p>
+        <h2 id="s7" class="titulo sobe" style="--a:.05s">A parede de <mark>caixas</mark></h2>
+        <p class="texto sobe" style="--a:.1s">Caixas de cerveja empilhadas nas cores da festa, <strong>vermelho, amarelo e azul</strong>. Virou o cenário das fotos da noite.</p>
+      </div>
+      <div class="mosaico">
+        <figure class="polaroid sobe" style="--g:-2deg; --a:.1s"><img src="/passos/img/caixas-1.webp" alt="Moça posando na parede de caixas" width="566" height="746" loading="lazy" decoding="async"></figure>
+        <figure class="polaroid sobe" style="--g:1.5deg; --a:.16s"><img src="/passos/img/caixas-2.webp" alt="Moça de branco na parede de caixas" width="564" height="785" loading="lazy" decoding="async"></figure>
+        <figure class="polaroid sobe" style="--g:-1deg; --a:.22s"><img src="/passos/img/caixas-3.webp" alt="Moça sorrindo encostada na parede de caixas" width="760" height="839" loading="lazy" decoding="async"></figure>
+        <figure class="polaroid sobe" style="--g:2deg; --a:.28s"><img src="/passos/img/caixas-4.webp" alt="Duas amigas na parede de caixas" width="564" height="806" loading="lazy" decoding="async"></figure>
+        <figure class="polaroid sobe" style="--g:-2deg; --a:.34s"><img src="/passos/img/caixas-5.webp" alt="Moça de vestido marrom na parede de caixas" width="900" height="898" loading="lazy" decoding="async"></figure>
+        <figure class="polaroid sobe" style="--g:1deg; --a:.4s"><img src="/passos/img/vip.webp" alt="Moça com o braço pra cima em frente ao palco" width="531" height="779" loading="lazy" decoding="async"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. A GALERA -->
+  <section class="slide fundo-vermelho" data-nome="A galera" aria-labelledby="s8">
+    <div class="miolo centro">
+      <p class="rotulo sobe">A galera</p>
+      <h2 id="s8" class="titulo sobe" style="--a:.05s">Do fim de tarde <mark>à madrugada</mark></h2>
+      <p class="texto sobe" style="--a:.1s">Os portões abriram com sol e a festa foi noite adentro, com o público junto do começo ao fim.</p>
+      <div class="galera">
+        <figure class="polaroid sobe" style="--g:-2deg; --a:.12s"><img src="/passos/img/fim-de-tarde.webp" alt="Moça chegando ao palco no fim de tarde" width="385" height="547" loading="lazy" decoding="async"><figcaption>16h</figcaption></figure>
+        <figure class="polaroid sobe" style="--g:1.5deg; --a:.2s"><img src="/passos/img/palco-dia.webp" alt="Moça de vestido preto em frente ao palco, de dia" width="532" height="806" loading="lazy" decoding="async"><figcaption>Fim de tarde</figcaption></figure>
+        <figure class="polaroid sobe" style="--g:-1.5deg; --a:.28s"><img src="/passos/img/amigas.webp" alt="Amigas de chapéu de cowboy no lounge" width="532" height="761" loading="lazy" decoding="async"><figcaption>Lounges</figcaption></figure>
+        <figure class="polaroid sobe" style="--g:2deg; --a:.36s"><img src="/passos/img/publico-1.webp" alt="Público cantando de braço pra cima à noite" width="472" height="766" loading="lazy" decoding="async"><figcaption>Noite adentro</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. AFTER MOVIE -->
+  <section class="slide fundo-noite" data-nome="After movie" aria-labelledby="s9">
+    <div class="miolo duas">
+      <div>
+        <p class="rotulo sobe">Pra sentir de novo</p>
+        <h2 id="s9" class="titulo sobe" style="--a:.05s">O after <mark>movie</mark></h2>
+        <p class="texto sobe" style="--a:.1s">Um gostinho do que foi a primeira edição. Liga o som.</p>
+      </div>
+      <div class="video sobe" style="--a:.15s">
+        <video id="aftermovie" src="/video/aftermovie.mp4" poster="/img/aftermovie-poster.webp" muted loop playsinline preload="none" aria-label="After movie do Cê Tá Bão Fest em Passos-MG"></video>
+        <button class="som" type="button" id="som" aria-pressed="false"><span aria-hidden="true">🔇</span><b>Ativar som</b></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. FIM -->
+  <section class="slide fim fundo-azul" data-nome="Próxima edição" aria-labelledby="s10">
+    <div class="miolo">
+      <p class="rotulo sobe">Passos foi só o começo</p>
+      <h2 id="s10" class="titulo sobe" style="--a:.05s">Em breve <mark>2 edição!</mark></h2>
+      <p class="texto sobe" style="--a:.1s">Obrigado a cada um que viveu o Cê Tá Bão Fest com a gente. A próxima cidade sai primeiro no nosso Instagram.</p>
+      <div class="pilha" data-pilha="v|a z|z v a|a v z v"></div>
+      <div class="botoes sobe" style="--a:.2s">
+        <a class="btn btn-insta" href="https://www.instagram.com/cetabaofest/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-insta"/></svg>@cetabaofest</a>
+        <a class="btn btn-site" href="/">Site oficial</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script>
+(function () {
+  var slides = [].slice.call(document.querySelectorAll('.slide'));
+  var total = slides.length, atual = 0;
+  var contador = document.getElementById('contador'), progresso = document.getElementById('progresso');
+  var pontos = document.getElementById('pontos'), proximo = document.getElementById('proximo');
+  var dois = function (n) { return (n < 10 ? '0' : '') + n; };
+  var calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // "Passos tremeu!": cada letra num span pra tremer
+  var h2 = document.getElementById('s2'), k = 0;
+  h2.innerHTML = h2.textContent.split(' ').map(function (p) { return '<span aria-hidden="true">' + p.split('').map(function (c) { return '<span style="--i:' + (k++) + '">' + c + '</span>'; }).join('') + '</span>'; }).join(' ');
+
+  slides.forEach(function (s, i) {
+    var b = document.createElement('button');
+    b.type = 'button'; b.setAttribute('aria-label', (i + 1) + '. ' + s.getAttribute('data-nome'));
+    b.addEventListener('click', function () { ir(i); });
+    pontos.appendChild(b);
+  });
+  var botoes = pontos.querySelectorAll('button');
+
+  function ir(i) {
+    i = Math.max(0, Math.min(total - 1, i));
+    slides[i].scrollIntoView({ behavior: calmo ? 'auto' : 'smooth', block: 'start' });
+  }
+  proximo.addEventListener('click', function () { ir(atual + 1); });
+
+  // teclado: setas, Page Up/Down, espaço
+  document.addEventListener('keydown', function (e) {
+    if (e.altKey || e.ctrlKey || e.metaKey) return;
+    if (['ArrowDown', 'PageDown', ' '].indexOf(e.key) > -1) { e.preventDefault(); ir(atual + 1); }
+    else if (['ArrowUp', 'PageUp'].indexOf(e.key) > -1) { e.preventDefault(); ir(atual - 1); }
+    else if (e.key === 'Home') { e.preventDefault(); ir(0); }
+    else if (e.key === 'End') { e.preventDefault(); ir(total - 1); }
+  });
+
+  var video = document.getElementById('aftermovie'), som = document.getElementById('som');
+  som.addEventListener('click', function () {
+    video.muted = !video.muted;
+    som.setAttribute('aria-pressed', String(!video.muted));
+    som.querySelector('span').textContent = video.muted ? '🔇' : '🔊';
+    som.querySelector('b').textContent = video.muted ? 'Ativar som' : 'Som ligado';
+    var p = video.play(); if (p && p.catch) p.catch(function () {});
+  });
+
+  function marcar(i) {
+    atual = i;
+    contador.innerHTML = '<b>' + dois(i + 1) + '</b> / ' + dois(total);
+    progresso.style.setProperty('--p', (i + 1) / total);
+    [].forEach.call(botoes, function (b, j) { b.setAttribute('aria-current', j === i ? 'true' : 'false'); });
+    proximo.hidden = i === total - 1;
+    var noVideo = slides[i].contains(video);
+    if (noVideo) { var p = video.play(); if (p && p.catch) p.catch(function () {}); } else if (!video.paused) video.pause();
+  }
+
+  if ('IntersectionObserver' in window) {
+    // slide "ativo" = o que ocupa o meio da tela
+    var obs = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        e.target.classList.add('ativo');
+        marcar(slides.indexOf(e.target));
+      });
+    }, { rootMargin: '-45% 0px -45% 0px' });
+    slides.forEach(function (s) { obs.observe(s); });
+    // o que já está na tela ao abrir também aparece
+    var mostra = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('ativo'); mostra.unobserve(e.target); } });
+    }, { threshold: 0.25 });
+    slides.forEach(function (s) { mostra.observe(s); });
+  } else {
+    slides.forEach(function (s) { s.classList.add('ativo'); });
+  }
+  marcar(0);
+})();
+</script>
+</body>
+</html>
