@@ -147,10 +147,13 @@
   .caixas-slide > .parede { position: absolute; inset: -20px; opacity: .3; filter: saturate(.85); --col: 6; }
   @media (min-width: 900px) { .caixas-slide > .parede { --col: 12; } }
   .caixas-slide::after { content: ""; position: absolute; inset: 0; z-index: 1; background: radial-gradient(90% 70% at 50% 50%, rgba(40, 4, 4, .55), rgba(40, 4, 4, .9)); }
-  .mosaico { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+  .mosaico { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; }
+  .mosaico .polaroid { grid-column: span 2; }
+  .mosaico .polaroid:nth-child(4) { grid-column: 2 / 4; }
+  .mosaico .polaroid:nth-child(5) { grid-column: 4 / 6; }
   .mosaico .polaroid { padding-bottom: 7px; }
   .mosaico .polaroid:nth-child(2), .mosaico .polaroid:nth-child(5) { margin-top: 26px; }
-  .mosaico .polaroid:nth-child(4), .mosaico .polaroid:nth-child(5), .mosaico .polaroid:nth-child(6) { margin-top: -6px; }
+  .mosaico .polaroid:nth-child(4), .mosaico .polaroid:nth-child(5) { margin-top: -6px; }
   .caixas-slide .rotulo { color: var(--sol); }
 
   /* ---------- 8. a galera ---------- */
@@ -321,7 +324,6 @@
         <figure class="polaroid sobe" style="--g:-1deg; --a:.22s"><img src="/passos/img/caixas-3.webp" alt="Moça sorrindo encostada na parede de caixas" width="760" height="839" loading="lazy" decoding="async"></figure>
         <figure class="polaroid sobe" style="--g:2deg; --a:.28s"><img src="/passos/img/caixas-4.webp" alt="Duas amigas na parede de caixas" width="564" height="806" loading="lazy" decoding="async"></figure>
         <figure class="polaroid sobe" style="--g:-2deg; --a:.34s"><img src="/passos/img/caixas-5.webp" alt="Moça de vestido marrom na parede de caixas" width="900" height="898" loading="lazy" decoding="async"></figure>
-        <figure class="polaroid sobe" style="--g:1deg; --a:.4s"><img src="/passos/img/vip.webp" alt="Moça com o braço pra cima em frente ao palco" width="531" height="779" loading="lazy" decoding="async"></figure>
       </div>
     </div>
   </section>
