@@ -221,7 +221,7 @@
 <div class="progresso" id="progresso" aria-hidden="true"></div>
 <header class="topo">
   <a href="/" aria-label="Site do Cê Tá Bão Fest"><img src="/img/logo-horizontal.webp" alt="Cê Tá Bão Fest" width="243" height="96"></a>
-  <span class="contador" id="contador" aria-hidden="true"><b>01</b> / 10</span>
+  <span class="contador" id="contador" aria-hidden="true"><b>01</b> / 08</span>
 </header>
 <nav class="pontos" id="pontos" aria-label="Partes da apresentação"></nav>
 <button class="proximo" id="proximo" type="button" aria-label="Próxima parte"><svg aria-hidden="true"><use href="#i-seta"/></svg></button>
@@ -238,19 +238,6 @@
       <img class="logo sobe" src="/img/logo.webp" alt="Cê Tá Bão Fest">
       <h1 id="s1" class="sobe" style="--a:.1s">Como foi o Cê Tá Bão Fest em <mark>Passos</mark></h1>
       <p class="sub sobe" style="--a:.2s">1ª edição · Passos-MG · 28/11/2026</p>
-    </div>
-  </section>
-
-  <!-- 2. PASSOS TREMEU -->
-  <section class="slide tremeu" data-nome="Passos tremeu" aria-labelledby="s2">
-    <div class="tremeu-foto" aria-hidden="true">
-      <img src="/passos/img/fogos.webp" alt="" width="464" height="764" loading="lazy" decoding="async">
-      <img src="/passos/img/fogos-2.webp" alt="" width="469" height="786" loading="lazy" decoding="async">
-    </div>
-    <div class="miolo">
-      <p class="rotulo sobe">Sábado, 28 de novembro de 2026</p>
-      <h2 id="s2" class="titulo" aria-label="Passos tremeu!">Passos tremeu!</h2>
-      <p class="texto sobe" style="--a:.2s">Fogos, Palco 360° e uma noite inteira de festa no <strong>Parque de Exposições de Passos</strong>.</p>
     </div>
   </section>
 
@@ -348,21 +335,6 @@
     </div>
   </section>
 
-  <!-- 8. A GALERA -->
-  <section class="slide fundo-vermelho" data-nome="A galera" aria-labelledby="s8">
-    <div class="miolo centro">
-      <p class="rotulo sobe">A galera</p>
-      <h2 id="s8" class="titulo sobe" style="--a:.05s">Do fim de tarde <mark>à madrugada</mark></h2>
-      <p class="texto sobe" style="--a:.1s">Os portões abriram com sol e a festa foi noite adentro, com o público junto do começo ao fim.</p>
-      <div class="galera">
-        <figure class="polaroid sobe" style="--g:-2deg; --a:.12s"><img src="/passos/img/fim-de-tarde.webp" alt="Moça chegando ao palco no fim de tarde" width="385" height="547" loading="lazy" decoding="async"><figcaption>16h</figcaption></figure>
-        <figure class="polaroid sobe" style="--g:1.5deg; --a:.2s"><img src="/passos/img/palco-dia.webp" alt="Moça de vestido preto em frente ao palco, de dia" width="532" height="806" loading="lazy" decoding="async"><figcaption>Fim de tarde</figcaption></figure>
-        <figure class="polaroid sobe" style="--g:-1.5deg; --a:.28s"><img src="/passos/img/amigas.webp" alt="Amigas de chapéu de cowboy no lounge" width="532" height="761" loading="lazy" decoding="async"><figcaption>Lounges</figcaption></figure>
-        <figure class="polaroid sobe" style="--g:2deg; --a:.36s"><img src="/passos/img/publico-1.webp" alt="Público cantando de braço pra cima à noite" width="472" height="766" loading="lazy" decoding="async"><figcaption>Noite adentro</figcaption></figure>
-      </div>
-    </div>
-  </section>
-
   <!-- 9. AFTER MOVIE -->
   <section class="slide fundo-noite" data-nome="After movie" aria-labelledby="s9">
     <div class="miolo duas">
@@ -402,9 +374,6 @@
   var dois = function (n) { return (n < 10 ? '0' : '') + n; };
   var calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  // "Passos tremeu!": cada letra num span pra tremer
-  var h2 = document.getElementById('s2'), k = 0;
-  h2.innerHTML = h2.textContent.split(' ').map(function (p) { return '<span aria-hidden="true">' + p.split('').map(function (c) { return '<span style="--i:' + (k++) + '">' + c + '</span>'; }).join('') + '</span>'; }).join(' ');
 
   slides.forEach(function (s, i) {
     var b = document.createElement('button');
