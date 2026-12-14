@@ -81,8 +81,7 @@
 
   /* ---------- 1. capa ---------- */
   .capa { text-align: center; align-items: end; padding-bottom: 40px; }
-  .capa-fundo { position: absolute; inset: 0; background: #000 url(/passos/img/aerea-noite.webp) center / cover no-repeat; }
-  @media (min-width: 900px) { .capa-fundo { background-image: url(/passos/img/cidade.webp); } }
+  .capa-fundo { position: absolute; inset: 0; background: #000 url(/passos/img/cidade.webp) center / cover no-repeat; } /* mesma foto no celular e no computador (Lucas, 14/12) */
   .capa-fundo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0, 26, 71, .35) 0%, rgba(0, 26, 71, .55) 40%, var(--ceu-noite) 92%); }
   .capa .logo { width: min(300px, 70vw, 32vh); height: auto; margin: 0 auto; filter: drop-shadow(0 6px 18px rgba(0, 0, 0, .5)); }
   .capa h1 { margin-top: 18px; font-size: clamp(34px, 9vw, 74px); text-shadow: 0 5px 0 rgba(0, 0, 0, .35); }
