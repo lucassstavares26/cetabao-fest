@@ -36,7 +36,7 @@
     --lado: clamp(20px, 5vw, 64px);
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  html { background: var(--ceu-noite); scroll-snap-type: y proximity; scroll-behavior: smooth; -webkit-text-size-adjust: 100%; touch-action: pan-x pan-y; }
+  html { background: var(--ceu-noite); scroll-behavior: smooth; -webkit-text-size-adjust: 100%; touch-action: pan-x pan-y; }
   body { color: #fff; font: 400 17px/1.55 var(--texto); -webkit-font-smoothing: antialiased; overflow-x: clip; }
   img, video { display: block; max-width: 100%; height: auto; }
   h1, h2, h3 { font-family: var(--placa); font-weight: 400; line-height: 1.02; text-wrap: balance; }
@@ -62,7 +62,19 @@
   @media (min-width: 900px) { .pontos { display: flex; } .proximo { right: 50px; bottom: 26px; } }
 
   /* ---------- slide ---------- */
-  .slide { position: relative; min-height: 100vh; min-height: 100svh; scroll-snap-align: start; display: grid; align-items: center; padding: 84px var(--lado) 90px; overflow: hidden; }
+  .slide { position: relative; min-height: 100vh; min-height: 100svh; display: grid; align-items: center; padding: 84px var(--lado) 90px; overflow: hidden; }
+  /* 14/12 (Lucas): telas mais curtas, sem sobrar espaço; só a de início ocupa a tela toda */
+  .slide:not(.capa) { min-height: 0; padding: 64px var(--lado) 52px; }
+  @media (min-width: 900px) { .slide:not(.capa) { padding: 80px var(--lado) 70px; } }
+
+  /* faixa de cores entre as telas (azul, amarelo, vermelho), correndo em loop; uma vai pra direita, a outra pra esquerda */
+  .faixa-cores { position: relative; z-index: 3; height: 10px; background: repeating-linear-gradient(90deg, #1a5fd8 0 100px, #ffc61a 100px 200px, #e3262d 200px 300px); background-size: 300px 100%; }
+  @media (prefers-reduced-motion: no-preference) {
+    .faixa-cores { animation: faixa-dir 5s linear infinite; }
+    .faixa-cores.esq { animation-name: faixa-esq; }
+    @keyframes faixa-dir { from { background-position: 0 0; } to { background-position: 300px 0; } }
+    @keyframes faixa-esq { from { background-position: 0 0; } to { background-position: -300px 0; } }
+  }
   .miolo { position: relative; z-index: 2; width: 100%; max-width: 1120px; margin-inline: auto; }
   .duas { display: grid; gap: 34px; align-items: center; }
   @media (min-width: 900px) { .duas { grid-template-columns: 1fr 1.05fr; gap: 60px; } .duas.invertido > :first-child { order: 2; } }
@@ -242,6 +254,8 @@
     </div>
   </section>
 
+  <div class="faixa-cores" aria-hidden="true"></div>
+
   <!-- 3. O FESTIVAL -->
   <section class="slide fundo-azul" data-nome="O festival" aria-labelledby="s3">
     <div class="miolo duas">
@@ -259,6 +273,8 @@
       </div>
     </div>
   </section>
+
+  <div class="faixa-cores esq" aria-hidden="true"></div>
 
   <!-- 4. ATRAÇÕES -->
   <section class="slide fundo-noite" data-nome="Atrações" aria-labelledby="s4">
@@ -282,6 +298,8 @@
       </div>
     </div>
   </section>
+
+  <div class="faixa-cores" aria-hidden="true"></div>
 
   <!-- 10. FIM -->
   <section class="slide fim fundo-azul" data-nome="Próxima edição" aria-labelledby="s10">
