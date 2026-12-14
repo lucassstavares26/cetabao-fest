@@ -88,6 +88,24 @@
   .capa h1 mark { background: none; color: var(--sol); }
   .capa .sub { margin-top: 14px; font: 800 clamp(17px, 2.4vw, 22px)/1.2 var(--estreita); letter-spacing: .12em; text-transform: uppercase; color: var(--ceu-texto); }
   .capa .pilha { --largura: min(440px, 52vh); margin-top: 30px; }
+  /* vídeo oficial na tela de início (Lucas, 14/12): no celular ocupa a tela toda; no computador fica num quadro à direita */
+  .capa-video { position: absolute; inset: 0; z-index: 1; background: #000; }
+  .capa-video video { width: 100%; height: 100%; object-fit: cover; }
+  .capa-video::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(180deg, rgba(0, 26, 71, .25) 0%, rgba(0, 26, 71, 0) 22%, rgba(0, 26, 71, 0) 45%, rgba(0, 26, 71, .8) 72%, var(--ceu-noite) 96%); }
+  .capa-video .som { top: 66px; right: var(--lado); z-index: 2; }
+  .capa .logo { display: none; }
+  .capa h1 { font-size: clamp(30px, 8.4vw, 74px); }
+  .capa .pilha { --largura: 250px; margin-top: 22px; }
+  @media (min-width: 900px) {
+    .capa { align-items: center; text-align: left; padding-bottom: 90px; }
+    .capa .miolo { padding-right: calc(min(600px, 100svh - 180px) * 9 / 16 + 60px); }
+    .capa .logo { display: block; margin: 0; width: min(240px, 26vh); }
+    .capa h1 { font-size: clamp(34px, 5.2vw, 66px); }
+    .capa .pilha { --largura: min(380px, 40vh); margin: 26px 0 0; }
+    .capa-video { inset: auto; top: 50%; right: max(var(--lado), calc((100vw - 1120px) / 2)); transform: translateY(-50%); height: min(600px, 100svh - 180px); aspect-ratio: 9 / 16; border-radius: 18px; overflow: hidden; border: 4px solid var(--sol); box-shadow: 0 6px 0 var(--sol-sombra), 0 20px 40px rgba(0, 0, 0, .5); }
+    .capa-video::after { display: none; }
+    .capa-video .som { top: 10px; right: 10px; }
+  }
 
   /* ---------- 2. Passos tremeu ---------- */
   .tremeu { padding: 0; align-items: end; }
@@ -212,6 +230,10 @@
   <!-- 1. CAPA -->
   <section class="slide capa" data-nome="Capa" aria-labelledby="s1">
     <div class="capa-fundo" aria-hidden="true"></div>
+    <div class="capa-video">
+      <video id="video-oficial" data-auto src="/passos/video/video-oficial.mp4" poster="/passos/img/video-oficial-capa.webp" autoplay muted loop playsinline preload="auto" aria-label="Vídeo oficial do Cê Tá Bão Fest em Passos-MG"></video>
+      <button class="som" type="button" data-video="video-oficial" aria-pressed="false"><span aria-hidden="true">🔇</span><b>Ativar som</b></button>
+    </div>
     <div class="miolo">
       <img class="logo sobe" src="/img/logo.webp" alt="Cê Tá Bão Fest">
       <h1 id="s1" class="sobe" style="--a:.1s">Como foi o Cê Tá Bão Fest em <mark>Passos</mark></h1>
@@ -351,8 +373,8 @@
         <p class="texto sobe" style="--a:.1s">Um gostinho do que foi a primeira edição. Liga o som.</p>
       </div>
       <div class="video sobe" style="--a:.15s">
-        <video id="aftermovie" src="/video/aftermovie.mp4" poster="/img/aftermovie-poster.webp" muted loop playsinline preload="none" aria-label="After movie do Cê Tá Bão Fest em Passos-MG"></video>
-        <button class="som" type="button" id="som" aria-pressed="false"><span aria-hidden="true">🔇</span><b>Ativar som</b></button>
+        <video id="aftermovie" data-auto src="/video/aftermovie.mp4" poster="/img/aftermovie-poster.webp" muted loop playsinline preload="none" aria-label="After movie do Cê Tá Bão Fest em Passos-MG"></video>
+        <button class="som" type="button" data-video="aftermovie" aria-pressed="false"><span aria-hidden="true">🔇</span><b>Ativar som</b></button>
       </div>
     </div>
   </section>
@@ -408,14 +430,19 @@
     else if (e.key === 'End') { e.preventDefault(); ir(total - 1); }
   });
 
-  var video = document.getElementById('aftermovie'), som = document.getElementById('som');
-  som.addEventListener('click', function () {
-    video.muted = !video.muted;
-    som.setAttribute('aria-pressed', String(!video.muted));
-    som.querySelector('span').textContent = video.muted ? '🔇' : '🔊';
-    som.querySelector('b').textContent = video.muted ? 'Ativar som' : 'Som ligado';
-    var p = video.play(); if (p && p.catch) p.catch(function () {});
+  // botões de som: cada um liga/desliga o som do seu vídeo
+  var tocar = function (v) { var p = v.play(); if (p && p.catch) p.catch(function () {}); };
+  [].forEach.call(document.querySelectorAll('.som[data-video]'), function (som) {
+    var video = document.getElementById(som.getAttribute('data-video'));
+    som.addEventListener('click', function () {
+      video.muted = !video.muted;
+      som.setAttribute('aria-pressed', String(!video.muted));
+      som.querySelector('span').textContent = video.muted ? '🔇' : '🔊';
+      som.querySelector('b').textContent = video.muted ? 'Ativar som' : 'Som ligado';
+      tocar(video);
+    });
   });
+  var videos = [].slice.call(document.querySelectorAll('video[data-auto]'));
 
   function marcar(i) {
     atual = i;
@@ -423,8 +450,8 @@
     progresso.style.setProperty('--p', (i + 1) / total);
     [].forEach.call(botoes, function (b, j) { b.setAttribute('aria-current', j === i ? 'true' : 'false'); });
     proximo.hidden = i === total - 1;
-    var noVideo = slides[i].contains(video);
-    if (noVideo) { var p = video.play(); if (p && p.catch) p.catch(function () {}); } else if (!video.paused) video.pause();
+    // só toca o vídeo da tela que está aberta
+    videos.forEach(function (v) { if (slides[i].contains(v)) tocar(v); else if (!v.paused) v.pause(); });
   }
 
   if ('IntersectionObserver' in window) {
