@@ -80,7 +80,7 @@
   .polaroid figcaption { position: absolute; left: 0; right: 0; bottom: 8px; text-align: center; font: 800 13px/1 var(--estreita); letter-spacing: .12em; text-transform: uppercase; color: var(--tinta-suave); }
 
   /* ---------- 1. capa ---------- */
-  .capa { text-align: center; align-items: end; padding-bottom: 40px; }
+  .capa { text-align: center; align-items: end; padding-bottom: 84px; } /* 14/12: sem as caixas, texto mais embaixo (pedido do Lucas) */
   .capa-fundo { position: absolute; inset: 0; background: #000 url(/passos/img/cidade.webp) center / cover no-repeat; } /* mesma foto no celular e no computador (Lucas, 14/12) */
   .capa-fundo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0, 26, 71, .35) 0%, rgba(0, 26, 71, .55) 40%, var(--ceu-noite) 92%); }
   .capa .logo { width: min(300px, 70vw, 32vh); height: auto; margin: 0 auto; filter: drop-shadow(0 6px 18px rgba(0, 0, 0, .5)); }
@@ -97,7 +97,7 @@
   .capa h1 { font-size: clamp(30px, 8.4vw, 74px); }
   .capa .pilha { --largura: 250px; margin-top: 22px; }
   @media (min-width: 900px) {
-    .capa { align-items: center; text-align: left; padding-bottom: 90px; }
+    .capa { align-items: end; text-align: left; padding-bottom: 110px; }
     .capa .miolo { padding-right: calc(min(600px, 100svh - 180px) * 9 / 16 + 60px); }
     .capa .logo { display: block; margin: 0; width: min(240px, 26vh); }
     .capa h1 { font-size: clamp(34px, 5.2vw, 66px); }
@@ -238,7 +238,6 @@
       <img class="logo sobe" src="/img/logo.webp" alt="Cê Tá Bão Fest">
       <h1 id="s1" class="sobe" style="--a:.1s">Como foi o Cê Tá Bão Fest em <mark>Passos</mark></h1>
       <p class="sub sobe" style="--a:.2s">1ª edição · Passos-MG · 28/11/2026</p>
-      <div class="pilha" data-pilha="a z a|v a z v"></div>
     </div>
   </section>
 
